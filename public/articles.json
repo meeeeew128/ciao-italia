@@ -1,0 +1,236 @@
+{
+  "articles": [
+    {
+      "id": "torinofilmlab",
+      "date": "2026-11-29T13:42:00+01:00",
+      "category": "cinema",
+      "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/11/29/torinofilmlab-assegnati-214.500-euro-a-film-e-serie-tv-900-incontri-in-tre-giorni_f5694bad-24ff-416d-b3c8-4910c25a9e20.html",
+      "source": "ANSA",
+      "ja": {
+        "title": "トリノで映画・ドラマ企画に21万4,500ユーロ",
+        "summary": "トリノ国立映画博物館のTorinoFilmLabが共同製作の商談会を開催。2026年には36カ国の映画関係者が参加し、50の企画を育てた。"
+      },
+      "it": {
+        "title": "TorinoFilmLab premia i progetti di cinema e tv",
+        "summary": "Il mercato di coproduzione si è concluso con 214.500 euro di premi. Nel 2026 il laboratorio ha accompagnato 50 progetti con professionisti da 36 paesi."
+      },
+      "tags": [
+        "Torino",
+        "トリノ",
+        "TorinoFilmLab",
+        "Museo Nazionale del Cinema"
+      ]
+    },
+    {
+      "id": "consulta",
+      "date": "2026-11-29T06:30:00+01:00",
+      "category": "news",
+      "source": "la Repubblica",
+      "url": "https://www.repubblica.it/politica/2026/11/29/news/schlein_conte_consulta_la_russa-425758289/",
+      "ja": {
+        "title": "選挙法案をめぐり、野党が憲法裁判所を擁護",
+        "summary": "選挙法案への首相候補名の明記をめぐる上院議長の発言に、野党のエリー・シュライン氏やジュゼッペ・コンテ氏が反発した。"
+      },
+      "it": {
+        "title": "Legge elettorale, l’opposizione difende la Consulta",
+        "summary": "Elly Schlein e Giuseppe Conte hanno criticato le parole del presidente del Senato sull’eventuale giudizio della Corte costituzionale."
+      },
+      "tags": [
+        "Elly Schlein",
+        "Giuseppe Conte",
+        "Consulta",
+        "politica"
+      ]
+    },
+    {
+      "id": "non-una-di-meno",
+      "date": "2026-11-28T15:38:00+01:00",
+      "category": "life",
+      "url": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/torna-in-piazza-non-una-di-meno-rivendichiamo-il-futuro_545a55d2-603f-4aa4-bef5-baed169341da.html",
+      "source": "ANSA",
+      "ja": {
+        "title": "女性への暴力に抗議、ローマで全国デモ",
+        "summary": "国際デーに合わせた一週間の活動の締めくくりに、市民運動「Non Una Di Meno」がローマで行進した。"
+      },
+      "it": {
+        "title": "Non Una Di Meno sfila a Roma",
+        "summary": "Il corteo nazionale ha chiuso una settimana di mobilitazione in occasione della giornata contro la violenza sulle donne."
+      },
+      "tags": [
+        "Roma",
+        "ローマ",
+        "Non Una Di Meno",
+        "diritti"
+      ]
+    },
+    {
+      "id": "luiss",
+      "date": "2026-11-28T12:53:00+01:00",
+      "category": "tech",
+      "source": "ANSA",
+      "url": "https://www.ansa.it/ansacom/notizie/economia/luiss-anno-accademico/2026/11/28/lai-al-centro-del-nuovo-anno-accademico-luiss-per-unire-formazione_7d228420-9991-43c1-a6b5-263c81d85ec2.html",
+      "ja": {
+        "title": "ローマのルイス大学、AI教育を新年度の柱に",
+        "summary": "ルイス大学は新年度の式典で、企業で活用できる技術を学生が身につけられるよう、AI教育を重視する方針を示した。"
+      },
+      "it": {
+        "title": "La Luiss punta sulla formazione in intelligenza artificiale",
+        "summary": "All’apertura dell’anno accademico la Luiss Guido Carli ha sottolineato il ruolo dell’IA nel preparare gli studenti al lavoro nelle imprese."
+      },
+      "tags": [
+        "Roma",
+        "ローマ",
+        "Luiss Guido Carli",
+        "intelligenza artificiale"
+      ]
+    },
+    {
+      "id": "art-days",
+      "date": "2026-11-28T11:43:00+01:00",
+      "category": "art",
+      "url": "https://www.ansa.it/campania/notizie/2026/11/28/art-days-a-napoli-89-eventi-darte-tra-mostre-proiezioni-e-installazioni_46ae4400-6a6a-45e0-90fd-186f51d5e429.html",
+      "source": "ANSA",
+      "ja": {
+        "title": "ナポリのArt Days、街なかで89のアート企画",
+        "summary": "展覧会や上映、インスタレーションが市内各所で開かれる。ペルーのアンドレア・フェレロは、老舗チョコレート店での滞在制作から生まれた作品を発表する。"
+      },
+      "it": {
+        "title": "Napoli ospita 89 appuntamenti per Art Days",
+        "summary": "Tra mostre, proiezioni e installazioni c’è un progetto di Andrea Ferrero, nato durante una residenza nella cioccolateria Gay-Odin."
+      },
+      "tags": [
+        "Napoli",
+        "ナポリ",
+        "Andrea Ferrero",
+        "Gay-Odin",
+        "Art Days"
+      ]
+    },
+    {
+      "id": "cosmetica",
+      "date": "2026-11-28T10:19:00+01:00",
+      "category": "style",
+      "source": "ANSA",
+      "url": "https://videoembed.ansa.it/sito/notizie/cultura/moda/2026/11/28/imprese-cosmesi-79-energia-da-fonti-rinnovabili-e-95-punta-sul-packaging-green_da168b84-c5c1-4b92-99c9-79698772ef5e.html",
+      "ja": {
+        "title": "イタリアの化粧品業界、再生可能エネルギーの利用進む",
+        "summary": "業界団体Cosmetica Italiaなどの調査によると、調査対象の化粧品業界で利用するエネルギーの79％が再生可能エネルギー由来だった。"
+      },
+      "it": {
+        "title": "L’energia rinnovabile nella cosmetica italiana",
+        "summary": "Secondo l’Osservatorio promosso da Cosmetica Italia con Ergo, il 79% dell’energia rilevata proviene da fonti rinnovabili."
+      },
+      "tags": [
+        "Cosmetica Italia",
+        "Ergo",
+        "sostenibilità"
+      ]
+    },
+    {
+      "id": "shorto",
+      "date": "2026-11-26T12:40:00+01:00",
+      "category": "cinema",
+      "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/11/26/shorto-film-market-a-torino-tre-giorni-dedicati-al-futuro-del-cortometraggio_c57d9314-21f6-4dc0-8405-11019d281bc2.html",
+      "source": "ANSA",
+      "ja": {
+        "title": "短編映画の商談会、トリノで3日間",
+        "summary": "ShorTO Film Marketが11月28日から30日まで開催。最終日にはヴェネツィアの国際批評家週間で紹介された短編を一般上映する。"
+      },
+      "it": {
+        "title": "Tre giorni di cortometraggi a Torino",
+        "summary": "Lo ShorTO Film Market si svolge dal 28 al 30 novembre e si chiude con una proiezione pubblica al Cinema Lux."
+      },
+      "tags": [
+        "Torino",
+        "トリノ",
+        "cortometraggi",
+        "Venezia"
+      ]
+    },
+    {
+      "id": "dolomiti",
+      "date": "2026-11-25T10:48:00+01:00",
+      "category": "travel",
+      "url": "https://www.ansa.it/veneto/notizie/2026/11/25/al-via-il-28-novembre-la-stagione-invernale-di-dolomiti-superski_1b6cad3f-075b-49be-9fbd-346c77d9cc54.html",
+      "source": "ANSA",
+      "ja": {
+        "title": "ドロミーティのスキーシーズンが開幕",
+        "summary": "コルティナ・ダンペッツォなどのエリアが11月28日から順次営業。ほかのエリアは12月4日の営業開始を予定している。"
+      },
+      "it": {
+        "title": "La stagione dello sci riparte sulle Dolomiti",
+        "summary": "Cortina d’Ampezzo è tra le località che aprono il 28 novembre. Gli altri comprensori sono attesi dal 4 dicembre."
+      },
+      "tags": [
+        "Dolomiti",
+        "ドロミーティ",
+        "Cortina d’Ampezzo",
+        "Dolomiti Superski"
+      ]
+    },
+    {
+      "id": "metro",
+      "date": "2026-11-13T14:45:00+01:00",
+      "category": "design",
+      "url": "https://www.ansa.it/piemonte/notizie/2026/11/13/restructura-presentato-alloval-il-progetto-per-la-metro-2-di-torino_6e774544-111d-4d8e-8a3d-0b59923af83a.html",
+      "source": "ANSA",
+      "ja": {
+        "title": "トリノ地下鉄2号線、設計を公開",
+        "summary": "建築見本市Restructuraで、オランダの建築家ベン・ファン・ベルケルがトリノの新しい地下鉄路線の計画を紹介した。"
+      },
+      "it": {
+        "title": "Il progetto della metro 2 di Torino a Restructura",
+        "summary": "L’architetto olandese Ben van Berkel ha illustrato il progetto della seconda linea della metropolitana all’Oval del Lingotto."
+      },
+      "tags": [
+        "Torino",
+        "トリノ",
+        "Ben van Berkel",
+        "Restructura"
+      ]
+    },
+    {
+      "id": "polito",
+      "date": "2026-11-03T17:05:00+01:00",
+      "category": "tech",
+      "url": "https://videoembed.ansa.it/piemonte/notizie/2026/11/03/polito-cinema-dall11-novembre-la-rassegna-cinematografica-che-lega-cinema-e-scienza_e8c5dda8-a9b5-4fa2-a955-2b4313c0c177.html",
+      "source": "ANSA",
+      "ja": {
+        "title": "トリノ工科大、映画で科学と社会を考える上映会",
+        "summary": "2026年11月から翌年6月まで、大学の講堂で科学や技術をテーマにした映画8本が上映される。"
+      },
+      "it": {
+        "title": "Scienza e società sullo schermo al Politecnico di Torino",
+        "summary": "Da novembre 2026 a giugno 2027 l’ateneo ospita otto film per discutere di scienza, tecnologia e società."
+      },
+      "tags": [
+        "Torino",
+        "トリノ",
+        "Politecnico di Torino",
+        "cinema"
+      ]
+    },
+    {
+      "id": "milano-beauty",
+      "date": "2026-09-16",
+      "category": "style",
+      "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/09/16/alla-beauty-week-il-cinema-incontra-la-cosmetica-italiana_6746c062-b109-4d25-86f8-9f38634f2d68.html",
+      "source": "ANSA",
+      "ja": {
+        "title": "ミラノ・ビューティー・ウィークで美容を描く短編上映",
+        "summary": "ミラノの映画館Anteoで、イタリアの化粧品業界と協力して制作された短編を上映。カミッラ・フランチーニ監督の新作『Elisir』が紹介された。"
+      },
+      "it": {
+        "title": "Cosmetica italiana e cortometraggi alla Milano Beauty Week",
+        "summary": "Al cinema Anteo sono stati presentati cortometraggi realizzati con Cosmetica Italia, tra cui il nuovo Elisir di Camilla Francini."
+      },
+      "tags": [
+        "Milano",
+        "ミラノ",
+        "Cosmetica Italia",
+        "Camilla Francini",
+        "cortometraggi"
+      ]
+    }
+  ]
+}

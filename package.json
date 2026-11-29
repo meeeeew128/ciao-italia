@@ -1,0 +1,9 @@
+{
+  "name": "ciao-italia",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "python3 -u scripts/serve.py",
+    "test": "node --check public/app.js && node --check public/sw.js && python3 -m unittest discover -s scripts"
+  }
+}
