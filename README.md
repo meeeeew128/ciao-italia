@@ -27,7 +27,7 @@ python3 -m venv .venv
 .venv/bin/python scripts/update_news.py
 ```
 
-初回は[MITライセンスのM2M100モデル](https://huggingface.co/gn64/M2M100_418M_CTranslate2)をダウンロードします。CTranslate2でイタリア語から日本語へ直接翻訳します。APIキーは不要です。機械翻訳は固有名詞や専門用語を誤訳する場合があります。
+初回は[MITライセンスのM2M100モデル](https://huggingface.co/gn64/M2M100_418M_CTranslate2)をダウンロードします。CTranslate2でイタリア語から日本語へ直接翻訳します。APIキーは不要です。反復や原文の数字の欠落を検出した場合は別の翻訳候補を試し、見出しなど必須項目を検証できない記事は掲載を見送ります。機械翻訳は固有名詞や専門用語を誤訳する場合があります。
 
 ## 公開・毎朝の更新
 

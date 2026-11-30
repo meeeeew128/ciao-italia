@@ -17,7 +17,7 @@ import unicodedata
 import xml.etree.ElementTree as ET
 
 from news_sources import SOURCES, source_items
-from translation import translator
+from translation import translation_issue, translator
 
 DATA = Path(__file__).resolve().parents[1] / "public" / "articles.json"
 TOPICS = {
@@ -184,13 +184,14 @@ def translated(articles, translate):
     for article in articles:
         copy = article["it"]
         japanese = {key: translate(copy[key]).strip() if copy[key] else "" for key in ("title", "summary")}
-        has_japanese = r"[ぁ-ゟァ-ヿ一-鿿]"
-        if not all(re.search(has_japanese, value) for key, value in japanese.items() if copy[key]):
-            print(f"Article skipped (incomplete Japanese translation): {article['id']}")
+        required_results = (translation_issue(copy[key], value) for key, value in japanese.items() if copy[key])
+        issue = next(filter(None, required_results), "")
+        if issue:
+            print(f"Article skipped ({issue}): {article['id']}")
             continue
         if copy.get("detail"):
             detail = translate(copy["detail"]).strip()
-            if re.search(has_japanese, detail) and detail != japanese["summary"]:
+            if detail != japanese["summary"] and not translation_issue(copy["detail"], detail):
                 japanese["detail"] = detail
         yield {**article, "ja": japanese}
 

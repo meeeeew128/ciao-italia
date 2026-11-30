@@ -5,6 +5,7 @@ import json
 import unittest
 
 from news_sources import SOURCES
+from translation import translation_issue
 from update_news import DATA, article_copy, canonical, parse_feed, select, translated
 
 
@@ -57,6 +58,17 @@ class NewsPipelineTests(unittest.TestCase):
                 for index, (title, hours, category) in enumerate(
                     [("Ultime notizie", 1, "news"), ("Ancora notizie", 2, "news"), ("Mostra", 30, "art")])]
         self.assertEqual(select(rows, [], 2, now), rows[:2])
+
+    def test_repetitive_or_numerically_incomplete_translations_are_skipped(self):
+        title = "La nuova direttrice vuole trasformare Matera nell’isola dei musei. L’intervista"
+        article = {"id": "matera", "it": {"title": title, "summary": ""}}
+        repeated = "ミュージアム・インタビュー ミュージアム・インタビュー ミュージアム・インタビュー"
+        self.assertEqual(translation_issue(title, repeated), "repeating phrase")
+        self.assertEqual(list(translated([article], lambda _: repeated)), [])
+        self.assertEqual(translation_issue(title, "新館長がマテーラを美術館の街にする構想"), "")
+        self.assertEqual(translation_issue("Vino da 2.800 euro", "２，８００ユーロのワイン"), "")
+        self.assertEqual(translation_issue("Vino da 2.800 euro", "８００ユーロのワイン"), "number missing or changed")
+        self.assertEqual(translation_issue("8 anni e 7 mesi", "８年７か月"), "")
 
     def test_detail_is_optional_and_bounded(self):
         self.assertNotIn("detail", article_copy("Titolo", "Una frase."))

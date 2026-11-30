@@ -2,6 +2,8 @@
 from hashlib import sha256
 from pathlib import Path
 import os
+import re
+import unicodedata
 from tempfile import TemporaryDirectory
 from urllib.request import urlopen
 
@@ -37,6 +39,28 @@ def model_dir():
     return destination
 
 
+def numbers(text):
+    normalized = unicodedata.normalize("NFKC", text)
+    normalized = re.sub(r"(?<=\d)[., ](?=\d{3}(?!\d))", "", normalized)
+    return {value.replace(",", ".") for value in re.findall(r"\d+(?:[.,]\d+)?", normalized)}
+
+
+def translation_issue(original, japanese):
+    """Catch visible decoding failures before publishing a machine translation."""
+    text = unicodedata.normalize("NFKC", japanese)
+    if not re.search(r"[ぁ-ゟァ-ヿ一-鿿]", text):
+        return "Japanese text missing"
+    compact = "".join(char.casefold() for char in text if char.isalnum())
+    if re.search(r"(.{4,}?)\1{2,}", compact):
+        return "repeating phrase"
+    repeated = re.search(r"(.{6,}?)\1", compact)
+    if repeated and len(repeated[0]) >= len(compact) * 0.7:
+        return "repeating phrase"
+    if numbers(original) - numbers(japanese):
+        return "number missing or changed"
+    return ""
+
+
 def translator():
     import ctranslate2
     import sentencepiece
@@ -47,7 +71,11 @@ def translator():
 
     def translate(text):
         tokens = ["__it__", *tokenizer.encode(text, out_type=str), "</s>"]
-        result = engine.translate_batch([tokens], target_prefix=[["__ja__"]], beam_size=4, max_decoding_length=180)
-        return tokenizer.decode(result[0].hypotheses[0][1:])
+        result, = engine.translate_batch(
+            [tokens], target_prefix=[["__ja__"]], beam_size=5, num_hypotheses=4,
+            no_repeat_ngram_size=3, repetition_penalty=1.15, max_decoding_length=180,
+        )
+        candidates = [tokenizer.decode(hypothesis[1:]) for hypothesis in result.hypotheses]
+        return next((candidate for candidate in candidates if not translation_issue(text, candidate)), candidates[0])
 
     return translate
