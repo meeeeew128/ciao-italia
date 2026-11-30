@@ -8,13 +8,13 @@ const categories = {
 };
 const labels = {
   headline: ['今日のイタリアを、\nひと目から。', 'L’Italia di oggi,\na colpo d’occhio.'],
-  intro: ['アート、デザイン、暮らしから時事まで。\nイタリアのニュースを写真から見つける。', 'Arte, design, società e attualità.\nScopri le notizie italiane attraverso le fotografie.'],
+  intro: ['アート、デザイン、暮らしから時事まで。\n現地のニュースを日本語とイタリア語で。', 'Arte, design, società e attualità.\nLe notizie dall’Italia, in giapponese e in italiano.'],
   latest: ['最新', 'Ultime'], saved: ['お気に入り', 'Preferiti'], archive: ['アーカイブ', 'Archivio'],
   foryou: ['For You', 'Per te'], more: ['さらに読む', 'Mostra altre notizie'],
-  footer: ['記事の出典は各カードに記載。写真は生成したイメージです。', 'Le fonti sono indicate in ogni scheda. Le immagini sono illustrazioni generate.'],
+  footer: ['記事の出典は各カードに記載。', 'Le fonti sono indicate in ogni scheda.'],
   search: ['キーワードを検索', 'Cerca una parola chiave'], month: ['公開月', 'Mese di pubblicazione'],
   save: ['保存', 'Salva'], unsave: ['保存済み', 'Salvato'], original: ['原文を読む', 'Leggi la fonte'],
-  photo: ['記事を開く', 'Apri la notizia'], close: ['閉じる', 'Chiudi'], related: ['関連記事', 'Notizie correlate'],
+  close: ['閉じる', 'Chiudi'], related: ['関連記事', 'Notizie correlate'],
   listen: ['イタリア語を再生', 'Ascolta in italiano'], speed: ['読み上げ速度', 'Velocità di lettura'], stop: ['停止', 'Interrompi'],
   unavailable: ['この端末ではイタリア語の読み上げを利用できません。', 'La lettura in italiano non è disponibile su questo dispositivo.'],
   audioError: ['読み上げを開始できませんでした。', 'Impossibile avviare la lettura.'],
@@ -120,20 +120,15 @@ function textContentFor(a, parent, inDialog) {
     parent.append(bilingual);
   }
 }
-function card(a, index) {
+function card(a) {
   const node = element('article', '', 'card');
-  const photo = button('', () => openStory(a));
-  photo.className = 'photo';
-  photo.setAttribute('aria-label', t('photo') + ' ' + title(a));
-  photo.dataset.category = a.category;
-  photo.style.setProperty('--ratio', [1.25, 1.55, 1.13, 1.5][index % 4]);
   const body = element('div', '', 'card-body');
   body.append(meta(a));
   textContentFor(a, body, false);
   const actions = element('div', '', 'card-tools');
   actions.append(saveButton(a), original(a));
   body.append(actions);
-  node.append(photo, body);
+  node.append(body);
   return node;
 }
 function feed() {
@@ -167,7 +162,7 @@ function render() {
   const count = width <= 370 ? 1 : width <= 720 ? 2 : width <= 1000 ? 3 : 4;
   const columns = Array.from({ length: count }, () => element('div', '', 'column'));
   // Keep each column independent so card heights do not force extra vertical space.
-  result.slice(0, shown).forEach((a, index) => columns[index % count].append(card(a, index)));
+  result.slice(0, shown).forEach((a, index) => columns[index % count].append(card(a)));
   target.replaceChildren(...columns);
 }
 function renderLanguage() {
