@@ -18,7 +18,7 @@ npm run dev
 
 初期記事はANSAとla Repubblicaの報道をもとにした日伊の編集要約です。自動更新では、la Repubblica、RaiNews、Artribune、Istat、AgID、StartupItalia、Domus、Vogue Italia、Gambero Rosso、Cinecittà News、La Biennale di Veneziaを参照します。新規ソースからは見出し・公開日・原文リンクを掲載し、見出しの日本語はオフラインで機械翻訳します。la RepubblicaのRSS抜粋は引き続き表示します。[ANSAのRSS](https://www.ansa.it/sito/static/ansa_rss.html)は掲載条件に従い、RSSリーダーで確認するための参照先です。
 
-自動更新は直近24時間の候補を優先し、件数が足りない場合は直近72時間まで広げます。ジャンルと配信元を分散させながら最大15件追加します。URL、正規化した見出し、媒体内の記事IDで重複を減らします。別媒体で見出しの異なる同一トピックまでは自動統合しません。十分な件数がなければ、その日に見つかった分だけを追加します。
+自動更新は直近24時間の候補を優先し、件数が足りない場合は直近72時間まで広げます。ジャンルと配信元を分散させながら最大30件追加します。URL、正規化した見出し、媒体内の記事IDで重複を減らします。別媒体で見出しの異なる同一トピックまでは自動統合しません。十分な件数がなければ、その日に見つかった分だけを追加します。
 
 ```sh
 python3 scripts/update_news.py --check

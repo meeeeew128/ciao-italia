@@ -224,10 +224,11 @@ def collect(now, fixture_dir=None):
 
 
 def main():
+    daily_limit = 30
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=DATA)
     parser.add_argument("--fixture-dir", type=Path)
-    parser.add_argument("--limit", type=int, choices=range(1, 16), default=15)
+    parser.add_argument("--limit", type=int, choices=range(1, daily_limit + 1), default=daily_limit)
     parser.add_argument("--check", action="store_true", help="Select articles without translating or writing")
     args = parser.parse_args()
     archive = json.loads(args.output.read_text(encoding="utf-8"))["articles"]
