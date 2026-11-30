@@ -14,7 +14,6 @@ const labels = {
   footer: ['記事の出典は各カードに記載。写真は生成したイメージです。', 'Le fonti sono indicate in ogni scheda. Le immagini sono illustrazioni generate.'],
   search: ['キーワードを検索', 'Cerca una parola chiave'], month: ['公開月', 'Mese di pubblicazione'],
   save: ['保存', 'Salva'], unsave: ['保存済み', 'Salvato'], original: ['原文を読む', 'Leggi la fonte'],
-  image: ['イメージ', 'Illustrazione'],
   photo: ['記事を開く', 'Apri la notizia'], close: ['閉じる', 'Chiudi'], related: ['関連記事', 'Notizie correlate'],
   listen: ['イタリア語を再生', 'Ascolta in italiano'], speed: ['読み上げ速度', 'Velocità di lettura'], stop: ['停止', 'Interrompi'],
   unavailable: ['この端末ではイタリア語の読み上げを利用できません。', 'La lettura in italiano non è disponibile su questo dispositivo.'],
@@ -96,6 +95,14 @@ function meta(a) {
   if (a.machine) line.append(element('span', t('machine')));
   return line;
 }
+function appendArticleText(parent, copy, locale, inDialog) {
+  const text = inDialog ? (copy.detail || copy.summary) : copy.summary;
+  for (const paragraph of text.split('\n\n')) {
+    const node = element('p', paragraph, inDialog ? 'story-paragraph' : 'summary');
+    node.lang = locale;
+    parent.append(node);
+  }
+}
 function textContentFor(a, parent, inDialog) {
   const heading = element(inDialog ? 'h2' : 'h3', '', 'card-title');
   if (inDialog) {
@@ -104,13 +111,12 @@ function textContentFor(a, parent, inDialog) {
   } else heading.append(button(title(a), () => openStory(a)));
   heading.lang = language === 'it' ? 'it' : 'ja';
   parent.append(heading);
-  const summary = element('p', a[language === 'it' ? 'it' : 'ja'].summary, 'summary');
-  summary.lang = heading.lang;
-  parent.append(summary);
+  appendArticleText(parent, a[heading.lang], heading.lang, inDialog);
   if (language === 'both') {
     const bilingual = element('div', '', 'secondary');
     bilingual.lang = 'it';
-    bilingual.append(element('strong', a.it.title), element('p', a.it.summary, 'summary'));
+    bilingual.append(element('strong', a.it.title));
+    appendArticleText(bilingual, a.it, 'it', inDialog);
     parent.append(bilingual);
   }
 }
@@ -120,7 +126,6 @@ function card(a, index) {
   photo.className = 'photo';
   photo.setAttribute('aria-label', t('photo') + ' ' + title(a));
   photo.dataset.category = a.category;
-  photo.append(element('span', t('image'), 'image-label'));
   photo.style.setProperty('--ratio', [1.25, 1.55, 1.13, 1.5][index % 4]);
   const body = element('div', '', 'card-body');
   body.append(meta(a));
@@ -218,7 +223,7 @@ function openStory(a) {
     const voices = synth.getVoices();
     const voice = voices.find(item => /^it[-_]/i.test(item.lang) || item.lang === 'it');
     if (voices.length && !voice) { status.textContent = t('unavailable'); return; }
-    const utterance = new SpeechSynthesisUtterance([a.it.title, a.it.summary].filter(Boolean).join('. '));
+    const utterance = new SpeechSynthesisUtterance([a.it.title, a.it.detail || a.it.summary].filter(Boolean).join('. '));
     utterance.lang = 'it-IT';
     utterance.rate = rate;
     if (voice) utterance.voice = voice;

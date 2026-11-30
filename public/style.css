@@ -6,7 +6,7 @@ a{color:inherit}
 button,input,select{font:inherit;color:inherit}
 button,select{cursor:pointer}
 button{background:none;border:1px solid var(--rule);border-radius:24px;padding:.45rem .85rem}
-button:hover{background:#e7ebdc}
+button:not(.photo):hover{background:#e7ebdc}
 :focus-visible{outline:2px solid #ad673b;outline-offset:3px}
 .wrap{width:min(92%,1240px);margin:auto}
 .mast{border-bottom:1px solid var(--rule)}
@@ -42,8 +42,7 @@ h2{font:600 1.55rem var(--serif);margin:0}
 .masonry{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;align-items:start}
 .column{display:grid;gap:1rem;min-width:0}
 .card{border:1px solid var(--rule);border-radius:10px;background:#fffcf4;overflow:hidden}
-.photo{position:relative;width:100%;display:block;border:0;border-radius:0;aspect-ratio:var(--ratio,1.4);padding:0}
-.photo:hover{filter:brightness(.93)}
+.photo{width:100%;display:block;border:0;border-radius:0;aspect-ratio:var(--ratio,1.4);padding:0}
 .card-body{padding:.85rem}
 .meta{display:flex;flex-wrap:wrap;column-gap:.55rem;margin:0 0 .38rem}
 .card-title{font:700 1.16rem/1.4 var(--serif);margin:0}
@@ -66,6 +65,7 @@ dialog::backdrop{background:#10241ec4}
 @media(max-width:720px){.masonry{grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}.column{gap:.6rem}.hero{grid-template-columns:1.25fr .75fr}.card-body{padding:.65rem}.card-title{font-size:1.04rem}#install{font-size:.75rem}}
 @media(max-width:370px){.masonry{grid-template-columns:1fr}.hero{grid-template-columns:1fr}.hero-photo{min-height:100px}}
 .hero-copy h1,.hero-copy p{white-space:pre-line}
-button.photo:hover{background-color:#b8a485}
 
-.image-label{position:absolute;right:.45rem;bottom:.45rem;padding:.12rem .36rem;border-radius:4px;background:#19392de8;color:white;font-size:.75rem}
+
+.story-paragraph{margin:.8rem 0;line-height:1.75}
+#story-content .secondary{border-top:1px solid var(--rule);margin-top:1rem;padding-top:1rem}

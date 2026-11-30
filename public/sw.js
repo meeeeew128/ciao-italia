@@ -1,4 +1,4 @@
-const cacheName = 'ciao-italia-v1';
+const cacheName = 'ciao-italia-v2';
 const scope = self.registration.scope;
 const shell = ['./', './index.html', './app.js', './style.css', './manifest.webmanifest',
   './icon.svg', './icon-192.png', './icon-512.png', './art.jpg', './design.jpg', './style.jpg', './life.jpg', './travel.jpg', './cinema.jpg',

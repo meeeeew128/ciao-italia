@@ -4,7 +4,7 @@ from html import escape
 import json
 import unittest
 
-from update_news import DATA, canonical, parse_feed, select, translated
+from update_news import DATA, article_copy, canonical, parse_feed, select, translated
 
 
 class NewsPipelineTests(unittest.TestCase):
@@ -29,6 +29,17 @@ class NewsPipelineTests(unittest.TestCase):
         self.assertTrue(article["url"].endswith("example-123456789"))
         self.assertEqual(list(translated([article], lambda _: "トリノ"))[0]["ja"]["title"], "トリノ")
         self.assertEqual(list(translated([article], lambda s: s)), [])
+
+    def test_detail_is_optional_and_bounded(self):
+        self.assertNotIn("detail", article_copy("Titolo", "Una frase."))
+        copy = article_copy("Titolo", "Una frase. " + ("Seguita da altri dettagli. " * 30))
+        self.assertEqual(copy["summary"], "Una frase.")
+        self.assertLessEqual(len(copy["detail"]), 280)
+        article = {"id": "sample", "it": copy}
+        translations = {"Titolo": "見出し", "Una frase.": "概要", copy["detail"]: "記事の詳細"}
+        self.assertEqual(list(translated([article], translations.get))[0]["ja"]["detail"], "記事の詳細")
+        translations[copy["detail"]] = "Untranslated"
+        self.assertNotIn("detail", list(translated([article], translations.get))[0]["ja"])
 
     def test_selection_deduplicates_url_title_and_publisher_id(self):
         now = datetime.now(UTC).isoformat()

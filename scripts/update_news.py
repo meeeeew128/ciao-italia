@@ -89,11 +89,20 @@ def keywords(text):
     return tags
 
 
-def short_excerpt(text):
-    first = re.split(r"(?<=[.!?])\s+(?=[A-ZÀ-Ü])", text, maxsplit=1)[0]
-    if len(first) <= 185:
-        return first
-    return first[:182].rsplit(" ", 1)[0] + "…"
+def excerpt(text, limit):
+    if len(text) <= limit:
+        return text
+    return text[:limit - 1].rsplit(" ", 1)[0] + "…"
+
+
+def article_copy(title, description):
+    first = re.split(r"(?<=[.!?])\s+(?=[A-ZÀ-Ü])", description, maxsplit=1)[0]
+    summary = excerpt(first, 185)
+    detail = excerpt(description, 280)
+    copy = {"title": title, "summary": summary}
+    if len(detail) > len(summary):
+        copy["detail"] = detail
+    return copy
 
 
 def parse_feed(payload, default, now):
@@ -123,7 +132,7 @@ def parse_feed(payload, default, now):
         text = f"{title} {summary} {section}"
         yield {
             "id": sha256(url.encode()).hexdigest()[:24], "date": date.isoformat(), "url": url,
-            "source": SOURCE, "category": classify(text, default), "it": {"title": title, "summary": short_excerpt(summary)},
+            "source": SOURCE, "category": classify(text, default), "it": article_copy(title, summary),
             "tags": keywords(text), "machine": True,
         }
 
@@ -163,10 +172,16 @@ def select(candidates, archive, limit):
 
 def translated(articles, translate):
     for article in articles:
-        japanese = {key: translate(value).strip() for key, value in article["it"].items()}
-        if not all(re.search(r"[ぁ-ゟァ-ヿ一-鿿]", value) for value in japanese.values()):
+        copy = article["it"]
+        japanese = {key: translate(copy[key]).strip() for key in ("title", "summary")}
+        has_japanese = r"[ぁ-ゟァ-ヿ一-鿿]"
+        if not all(re.search(has_japanese, value) for value in japanese.values()):
             print(f"Article skipped (incomplete Japanese translation): {article['id']}")
             continue
+        if copy.get("detail"):
+            detail = translate(copy["detail"]).strip()
+            if re.search(has_japanese, detail) and detail != japanese["summary"]:
+                japanese["detail"] = detail
         yield {**article, "ja": japanese}
 
 
