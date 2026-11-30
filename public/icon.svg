@@ -1,1 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192"><rect width="192" height="192" rx="38" fill="#19392d"/><text x="96" y="117" text-anchor="middle" font-family="Georgia,serif" font-size="62" font-style="italic" fill="#f7f4e9">CI.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
+  <rect width="192" height="192" fill="#31572a"/>
+  <circle cx="75" cy="78" r="46" fill="#e4eedb"/>
+  <path d="M70 155H158V67Z" fill="#e85641"/>
+  <rect x="119" y="116" width="28" height="28" fill="#fff"/>
+</svg>

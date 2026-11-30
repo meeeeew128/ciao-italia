@@ -1,7 +1,7 @@
-const cacheName = 'ciao-italia-v4';
+const cacheName = 'ciao-italia-v9';
 const scope = self.registration.scope;
 const shell = ['./', './index.html', './app.js', './style.css', './manifest.webmanifest',
-  './icon.svg', './icon-192.png', './icon-512.png', './articles.json'];
+  './icon.svg', './icon-192.png', './icon-512.png', './articles.json', './hero-milano.webp', './fonts/josefin-sans.woff2', './fonts/jetbrains-mono.woff2'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(cacheName).then(cache => cache.addAll(shell)).then(() => self.skipWaiting()));
 });

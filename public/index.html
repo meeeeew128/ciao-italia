@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#19392d">
+<meta name="theme-color" content="#4c7f37">
 <meta name="description" content="イタリアのニュースを、日本語とイタリア語で。">
 <title>CIAO, ITALIA.</title>
 <link rel="manifest" href="manifest.webmanifest">
@@ -14,7 +14,7 @@
 </head>
 <body>
 <header class="mast"><div class="wrap top">
-<a class="brand" href="./">CIAO, <i>ITALIA.</i></a>
+<a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span>CIAO, ITALIA.</a>
 <div class="settings">
 <select id="language" aria-label="表示言語"><option value="ja">日本語</option><option value="both">日本語 ＋ Italiano</option><option value="it">Italiano</option></select>
 <button id="install" hidden>ホーム画面に追加</button>
@@ -25,7 +25,7 @@
 <p class="eyebrow" data-i="edition">DALL’ITALIA, OGNI GIORNO</p>
 <h1 data-i="headline">今日のイタリアを、<br>ひと目から。</h1>
 <p data-i="intro">アート、デザイン、暮らしから時事まで。<br>現地のニュースを日本語とイタリア語で。</p>
-</div></section>
+</div><div class="hero-art"><img src="hero-milano.webp" width="1440" height="960" alt="" fetchpriority="high"></div></section>
 <nav id="views" aria-label="フィード">
 <button data-view="latest" data-i="latest">最新</button>
 <button data-view="foryou" data-i="foryou">For You</button>
@@ -33,16 +33,17 @@
 <button data-view="archive" data-i="archive">アーカイブ</button>
 </nav>
 <div class="filters">
-<input id="search" type="search" placeholder="キーワードを検索" aria-label="キーワードを検索">
-<input id="month" type="month" aria-label="公開月" hidden>
+<div class="filter-field"><label for="search" data-i="searchLabel">記事検索</label><input id="search" type="search" placeholder="キーワードを検索"></div>
+<div id="month-field" class="filter-field" hidden><label for="month" data-i="month">公開月</label><input id="month" type="month"></div>
 <div id="categories" aria-label="ジャンル"></div>
 </div>
 <div class="feed-heading"><h2 id="feed-title"></h2><p id="count" aria-live="polite"></p></div>
-<section id="feed" class="masonry" aria-label="記事一覧"></section>
-<p id="empty" role="status"></p>
+<div id="loading" class="news-grid" aria-hidden="true" hidden><div class="skeleton"></div><div class="skeleton"></div></div>
+<section id="feed" class="news-grid" aria-label="記事一覧"></section>
+<div id="empty-state" hidden><p id="empty" role="status"></p><button id="empty-action" type="button"></button></div>
 <button id="more" data-i="more" hidden>さらに読む</button>
 <noscript>記事一覧にはJavaScriptが必要です。</noscript>
 </main>
-<footer class="wrap footer"><span>CIAO, <i>ITALIA.</i></span><small data-i="footer">記事の出典は各カードに記載。</small></footer>
+<footer class="wrap footer"><a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span>CIAO, ITALIA.</a></footer>
 <dialog id="story" aria-labelledby="story-title"><button id="close-story" type="button" aria-label="閉じる">×</button><div id="story-content"></div></dialog>
 </body></html>

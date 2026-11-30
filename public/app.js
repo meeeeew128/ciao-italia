@@ -11,8 +11,7 @@ const labels = {
   intro: ['アート、デザイン、暮らしから時事まで。\n現地のニュースを日本語とイタリア語で。', 'Arte, design, società e attualità.\nLe notizie dall’Italia, in giapponese e in italiano.'],
   latest: ['最新', 'Ultime'], saved: ['お気に入り', 'Preferiti'], archive: ['アーカイブ', 'Archivio'],
   foryou: ['For You', 'Per te'], more: ['さらに読む', 'Mostra altre notizie'],
-  footer: ['記事の出典は各カードに記載。', 'Le fonti sono indicate in ogni scheda.'],
-  search: ['キーワードを検索', 'Cerca una parola chiave'], month: ['公開月', 'Mese di pubblicazione'],
+  searchLabel: ['記事検索', 'Cerca notizie'], search: ['キーワードを検索', 'Cerca una parola chiave'], month: ['公開月', 'Mese di pubblicazione'],
   save: ['保存', 'Salva'], unsave: ['保存済み', 'Salvato'], original: ['原文を読む', 'Leggi la fonte'],
   close: ['閉じる', 'Chiudi'], related: ['関連記事', 'Notizie correlate'],
   listen: ['イタリア語を再生', 'Ascolta in italiano'], speed: ['読み上げ速度', 'Velocità di lettura'], stop: ['停止', 'Interrompi'],
@@ -20,6 +19,7 @@ const labels = {
   audioError: ['読み上げを開始できませんでした。', 'Impossibile avviare la lettura.'],
   miss: ['条件に合う記事がありません。', 'Nessuna notizia corrispondente.'],
   noSaved: ['保存した記事がここに表示されます。', 'Le notizie salvate appariranno qui.'],
+  clear: ['絞り込みを解除', 'Azzera i filtri'], retry: ['再読み込み', 'Ricarica'],
   fallback: ['記事一覧を読み込めませんでした。再読み込みしてください。', 'Impossibile caricare le notizie. Ricarica la pagina.'],
   machine: ['RSS抜粋・自動翻訳', 'Estratto RSS'],
   machineTitle: ['見出しの自動翻訳', 'Titolo della fonte'],
@@ -36,6 +36,7 @@ if (!['ja', 'it', 'both'].includes(language)) language = 'ja';
 let saved = new Set(storage('saved', []));
 let history = storage('history', []);
 let rate = storage('rate', 1);
+let loading = true;
 let articles = [], view = 'latest', category = 'all', shown = 24, current = null, failed = false;
 let installPrompt;
 const dialog = $('story');
@@ -92,7 +93,7 @@ function meta(a) {
   const line = element('p', '', 'meta');
   const time = element('time', dateText(a.date));
   time.dateTime = a.date;
-  line.append(element('span', tr(categories[a.category])), time, element('span', a.source));
+  line.append(element('span', tr(categories[a.category]), 'topic'), time, element('span', a.source));
   if (a.machine) line.append(element('span', t(a.it.summary ? 'machine' : 'machineTitle')));
   return line;
 }
@@ -124,6 +125,7 @@ function textContentFor(a, parent, inDialog) {
 }
 function card(a) {
   const node = element('article', '', 'card');
+  node.dataset.category = a.category;
   const body = element('div', '', 'card-body');
   body.append(meta(a));
   textContentFor(a, body, false);
@@ -154,18 +156,18 @@ function feed() {
 function render() {
   const result = feed();
   $('feed-title').textContent = t(view);
-  $('month').hidden = view !== 'archive';
-  $('count').textContent = failed ? '' : (language === 'it' ? result.length + ' notizie' : result.length + '件');
-  $('empty').textContent = failed ? t('fallback') : result.length ? '' : t(view === 'saved' && !saved.size ? 'noSaved' : 'miss');
+  $('month-field').hidden = view !== 'archive';
+  $('count').textContent = failed || loading ? '' : (language === 'it' ? result.length + ' notizie' : result.length + '件');
+  const noSaved = view === 'saved' && !saved.size;
+  $('loading').hidden = !loading;
+  $('empty-state').hidden = loading || result.length > 0;
+  $('empty').textContent = loading || result.length ? '' : t(failed ? 'fallback' : noSaved ? 'noSaved' : 'miss');
+  $('empty-action').textContent = t(failed ? 'retry' : noSaved ? 'latest' : 'clear');
+  $('empty-action').hidden = !failed && !noSaved && category === 'all' && !$('search').value &&
+    (view !== 'archive' || !$('month').value);
   document.querySelectorAll('[data-view]').forEach(node => node.setAttribute('aria-pressed', node.dataset.view === view));
   $('more').hidden = result.length <= shown;
-  const target = $('feed');
-  const width = window.innerWidth;
-  const count = width <= 370 ? 1 : width <= 720 ? 2 : width <= 1000 ? 3 : 4;
-  const columns = Array.from({ length: count }, () => element('div', '', 'column'));
-  // Keep each column independent so card heights do not force extra vertical space.
-  result.slice(0, shown).forEach((a, index) => columns[index % count].append(card(a)));
-  target.replaceChildren(...columns);
+  $('feed').replaceChildren(...result.slice(0, shown).map(card));
 }
 function renderLanguage() {
   document.documentElement.lang = language === 'it' ? 'it' : 'ja';
@@ -173,8 +175,6 @@ function renderLanguage() {
     if (labels[node.dataset.i]) node.textContent = t(node.dataset.i);
   });
   $('search').placeholder = t('search');
-  $('search').setAttribute('aria-label', t('search'));
-  $('month').setAttribute('aria-label', t('month'));
   $('close-story').setAttribute('aria-label', t('close'));
   $('install').textContent = t('install');
   renderCategories();
@@ -274,7 +274,20 @@ $('views').addEventListener('click', event => {
 });
 $('search').oninput = $('month').onchange = () => { shown = 24; render(); };
 $('more').onclick = () => { shown += 24; render(); };
-for (const width of [370, 720, 1000]) matchMedia('(max-width: ' + width + 'px)').addEventListener('change', render);
+$('empty-action').onclick = () => {
+  if (failed) {
+    window.location.reload();
+    return;
+  }
+  if (view === 'saved' && !saved.size) view = 'latest';
+  category = 'all';
+  shown = 24;
+  $('search').value = '';
+  $('month').value = '';
+  renderCategories();
+  render();
+  $('views').querySelector('[aria-pressed="true"]').focus();
+};
 window.addEventListener('beforeinstallprompt', event => {
   event.preventDefault();
   installPrompt = event;
@@ -289,7 +302,6 @@ $('install').onclick = async () => {
 if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(console.error);
 $('feed').setAttribute('aria-busy', 'true');
 renderLanguage();
-$('empty').textContent = '';
 try {
   const response = await fetch('./articles.json');
   if (!response.ok) throw new Error('HTTP ' + response.status);
@@ -298,5 +310,6 @@ try {
   console.error(error);
   failed = true;
 }
+loading = false;
 $('feed').removeAttribute('aria-busy');
 render();
