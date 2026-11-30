@@ -22,6 +22,7 @@ const labels = {
   noSaved: ['保存した記事がここに表示されます。', 'Le notizie salvate appariranno qui.'],
   fallback: ['記事一覧を読み込めませんでした。再読み込みしてください。', 'Impossibile caricare le notizie. Ricarica la pagina.'],
   machine: ['RSS抜粋・自動翻訳', 'Estratto RSS'],
+  machineTitle: ['見出しの自動翻訳', 'Titolo della fonte'],
   install: ['ホーム画面に追加', 'Aggiungi alla schermata Home']
 };
 function storage(key, fallback) {
@@ -92,11 +93,12 @@ function meta(a) {
   const time = element('time', dateText(a.date));
   time.dateTime = a.date;
   line.append(element('span', tr(categories[a.category])), time, element('span', a.source));
-  if (a.machine) line.append(element('span', t('machine')));
+  if (a.machine) line.append(element('span', t(a.it.summary ? 'machine' : 'machineTitle')));
   return line;
 }
 function appendArticleText(parent, copy, locale, inDialog) {
   const text = inDialog ? (copy.detail || copy.summary) : copy.summary;
+  if (!text) return;
   for (const paragraph of text.split('\n\n')) {
     const node = element('p', paragraph, inDialog ? 'story-paragraph' : 'summary');
     node.lang = locale;

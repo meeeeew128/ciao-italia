@@ -4,6 +4,7 @@ from html import escape
 import json
 import unittest
 
+from news_sources import SOURCES
 from update_news import DATA, article_copy, canonical, parse_feed, select, translated
 
 
@@ -29,6 +30,33 @@ class NewsPipelineTests(unittest.TestCase):
         self.assertTrue(article["url"].endswith("example-123456789"))
         self.assertEqual(list(translated([article], lambda _: "トリノ"))[0]["ja"]["title"], "トリノ")
         self.assertEqual(list(translated([article], lambda s: s)), [])
+
+    def test_domus_dated_listing_and_title_translation(self):
+        now = datetime(2026, 11, 30, 23, tzinfo=UTC)
+        html = b'<a href="/it/notizie/2026/11/30/example.html"><span class="inject-title">Una mostra</span></a>'
+        article, = parse_feed(html, "design", now, SOURCES["domus"])
+        self.assertEqual(article["date"], "2026-11-30")
+        self.assertEqual(article["source"], "Domus")
+        self.assertEqual(article["it"]["summary"], "")
+        self.assertEqual(list(translated([article], lambda _: "展覧会"))[0]["ja"],
+                         {"title": "展覧会", "summary": ""})
+
+    def test_localized_rss_timestamp_and_source_validation(self):
+        now = datetime(2026, 11, 30, 23, tzinfo=UTC)
+        valid = self.item("https://www.labiennale.org/it/news/mostra", now)
+        unrelated = self.item("https://unrelated.example/it/news/mostra", now)
+        payload = f"<rss><channel>{valid}{unrelated}</channel></rss>".replace("Mon,", "Lun,").encode()
+        article, = parse_feed(payload, "art", now, SOURCES["biennale"])
+        self.assertEqual(article["source"], "La Biennale di Venezia")
+        self.assertEqual(article["it"]["summary"], "")
+
+    def test_selection_prefers_last_day(self):
+        now = datetime(2026, 11, 30, 23, tzinfo=UTC)
+        rows = [{"url": f"https://example.org/{index}", "it": {"title": title},
+                 "date": (now - timedelta(hours=hours)).isoformat(), "category": category}
+                for index, (title, hours, category) in enumerate(
+                    [("Ultime notizie", 1, "news"), ("Ancora notizie", 2, "news"), ("Mostra", 30, "art")])]
+        self.assertEqual(select(rows, [], 2, now), rows[:2])
 
     def test_detail_is_optional_and_bounded(self):
         self.assertNotIn("detail", article_copy("Titolo", "Una frase."))
@@ -60,7 +88,8 @@ class NewsPipelineTests(unittest.TestCase):
         self.assertEqual(len({a["id"] for a in data}), len(data))
         for article in data:
             self.assertTrue(canonical(article["url"]))
-            self.assertTrue(article["ja"]["title"] and article["it"]["summary"])
+            self.assertTrue(article["ja"]["title"] and article["it"]["title"])
+            self.assertEqual(bool(article["ja"]["summary"]), bool(article["it"]["summary"]))
             self.assertTrue(article["source"])
             datetime.fromisoformat(article["date"])
 

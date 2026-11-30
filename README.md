@@ -16,9 +16,9 @@ npm run dev
 
 ## 記事と画像
 
-初期記事はANSAとla Repubblicaの報道をもとにした日伊の編集要約です。自動更新の記事は、[la Repubblicaの公開RSS](https://www.repubblica.it/static/servizi/rss/)から見出しと短い冒頭抜粋を取得し、日本語はオフラインで機械翻訳します。公開日と原文リンクを各記事で確認できます。
+初期記事はANSAとla Repubblicaの報道をもとにした日伊の編集要約です。自動更新では、la Repubblica、RaiNews、Artribune、Istat、AgID、StartupItalia、Domus、Vogue Italia、Gambero Rosso、Cinecittà News、La Biennale di Veneziaを参照します。新規ソースからは見出し・公開日・原文リンクを掲載し、見出しの日本語はオフラインで機械翻訳します。la RepubblicaのRSS抜粋は引き続き表示します。[ANSAのRSS](https://www.ansa.it/sito/static/ansa_rss.html)は掲載条件に従い、RSSリーダーで確認するための参照先です。
 
-自動更新は直近72時間に公開された記事から、ジャンルを分散させながら最大15件を追加します。URL、正規化した見出し、媒体内の記事IDで重複を減らします。別媒体で見出しの異なる同一トピックまでは自動統合しません。十分な件数がなければ、その日に見つかった分だけを追加します。
+自動更新は直近24時間の候補を優先し、件数が足りない場合は直近72時間まで広げます。ジャンルと配信元を分散させながら最大15件追加します。URL、正規化した見出し、媒体内の記事IDで重複を減らします。別媒体で見出しの異なる同一トピックまでは自動統合しません。十分な件数がなければ、その日に見つかった分だけを追加します。
 
 ```sh
 python3 scripts/update_news.py --check
@@ -33,7 +33,7 @@ python3 -m venv .venv
 
 1. この変更をGitHubの `main` ブランチにpushします。
 2. リポジトリの **Settings → Pages → Build and deployment → Source** で **GitHub Actions** を選びます。
-3. **Actions → Update news and publish → Run workflow** を実行します。初回の収集も試す場合は **Collect and translate new articles before deploying** をオンにします。
+3. **Actions → Update news and publish → Run workflow** を実行します。手動実行は再公開のみです。
 4. デプロイ完了後は **Settings → Pages** に表示されるURLを開きます。
 
 以降は `main` へのpushで公開内容を更新します。毎日午前9時7分（日本時間）を目安にニュースを取得してアーカイブを更新し、同じワークフローでPagesへ再公開します。GitHub Actionsの混雑状況によって実行は遅れることがあります。Vercelで静的サイトとして取り込む場合の公開ディレクトリは `public` です。

@@ -1,6 +1,7 @@
 """Archive a daily selection from the publisher's public RSS distribution."""
 import argparse
-from collections import defaultdict, deque
+from collections import Counter, defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from datetime import UTC, datetime, timedelta
 from zoneinfo import ZoneInfo
 from email.utils import parsedate_to_datetime
@@ -15,14 +16,10 @@ import re
 import unicodedata
 import xml.etree.ElementTree as ET
 
+from news_sources import SOURCES, source_items
 from translation import translator
 
 DATA = Path(__file__).resolve().parents[1] / "public" / "articles.json"
-SOURCE = "la Repubblica"
-FEEDS = {
-    "tecnologia": "tech", "spettacoli": "cinema", "moda-e-beauty": "style", "ambiente": "life",
-    "politica": "news", "economia": "news", "cronaca": "life", "homepage": "news",
-}
 TOPICS = {
     "art": r"mostr[ae]|muse[oi]|galleri[ae]|biennale|arte",
     "design": r"architettura|architett[ioae]|design|arredamento",
@@ -105,34 +102,40 @@ def article_copy(title, description):
     return copy
 
 
-def parse_feed(payload, default, now):
-    root = ET.fromstring(payload)
-    if root.tag != "rss" or root.find("channel") is None:
-        raise ValueError("Expected RSS channel")
-    for item in root.findall("channel/item"):
+def parse_feed(payload, default, now, source=None):
+    source = source or SOURCES["homepage"]
+    domain = urlsplit(source.url).hostname.removeprefix("www.")
+    for raw_title, raw_summary, raw_url, raw_section, published in source_items(payload, source):
         try:
-            date = parsedate_to_datetime(item.findtext("pubDate") or "")
+            day_only = re.fullmatch(r"\d{4}-\d{2}-\d{2}", published)
+            if day_only:
+                date = datetime.fromisoformat(published).replace(tzinfo=ZoneInfo("Europe/Rome"))
+            else:
+                # Some publishers localize the weekday; the remaining timestamp is RFC 2822.
+                date = parsedate_to_datetime(published.split(",", 1)[-1].strip())
             if date.tzinfo is None or not now - timedelta(hours=72) <= date <= now:
                 continue
+            url = canonical(raw_url)
         except (TypeError, ValueError, OverflowError):
             continue
-        title = plain(item.findtext("title"))
-        summary = plain(item.findtext("description"))
-        url = canonical(item.findtext("link") or "")
-        if not title or not summary or not url:
+        title = plain(raw_title)
+        summary = plain(raw_summary)
+        if not title or not url or (source.excerpts and not summary):
             continue
         host = urlsplit(url).hostname or ""
-        if not (host == "repubblica.it" or host.endswith(".repubblica.it")):
+        if not (host == domain or host.endswith("." + domain)):
             continue
-        section = plain(item.findtext("category"))
-        if urlsplit(url).path.split("/")[1:2] in (["commenti"], ["editoriali"], ["opinioni"]):
+        section = plain(raw_section)
+        if re.search(r"\b(?:sport|calcio|esteri|mondo|commenti|editoriali|opinioni|shopping|pubbliredazionale)\b",
+                     section, re.I):
             continue
-        if re.search(r"\b(?:sport|calcio|esteri|mondo|commenti|editoriali|opinioni)\b", section, re.I):
+        if re.match(r"/(?:commenti|editoriali|opinioni|sport|esteri|mondo)/", urlsplit(url).path):
             continue
         text = f"{title} {summary} {section}"
+        copy = article_copy(title, summary) if source.excerpts else {"title": title, "summary": ""}
         yield {
-            "id": sha256(url.encode()).hexdigest()[:24], "date": date.isoformat(), "url": url,
-            "source": SOURCE, "category": classify(text, default), "it": article_copy(title, summary),
+            "id": sha256(url.encode()).hexdigest()[:24], "date": published if day_only else date.isoformat(),
+            "url": url, "source": source.name, "category": classify(text, default), "it": copy,
             "tags": keywords(text), "machine": True,
         }
 
@@ -151,20 +154,27 @@ def source_ids(article):
     return identifiers - {""}
 
 
-def select(candidates, archive, limit):
+def select(candidates, archive, limit, now=None):
     seen = set().union(*(source_ids(article) for article in archive))
-    groups = defaultdict(deque)
+    groups = defaultdict(list)
+    source_counts = Counter()
+    fresh_since = (now or datetime.now(UTC)) - timedelta(hours=24)
     for article in sorted(candidates, key=published_at, reverse=True):
         identifiers = source_ids(article)
         if seen.isdisjoint(identifiers):
             seen.update(identifiers)
-            groups[article["category"]].append(article)
+            groups[(published_at(article) >= fresh_since, article["category"])].append(article)
     selected = []
     while groups and len(selected) < limit:
-        for category in list(groups):
+        fresh = any(key[0] for key in groups)
+        for category in [key for key in groups if key[0] == fresh]:
             if len(selected) >= limit:
                 return selected
-            selected.append(groups[category].popleft())
+            group = groups[category]
+            index = min(range(len(group)), key=lambda i: source_counts[group[i].get("source")])
+            article = group.pop(index)
+            selected.append(article)
+            source_counts[article.get("source")] += 1
             if not groups[category]:
                 del groups[category]
     return selected
@@ -173,9 +183,9 @@ def select(candidates, archive, limit):
 def translated(articles, translate):
     for article in articles:
         copy = article["it"]
-        japanese = {key: translate(copy[key]).strip() for key in ("title", "summary")}
+        japanese = {key: translate(copy[key]).strip() if copy[key] else "" for key in ("title", "summary")}
         has_japanese = r"[ぁ-ゟァ-ヿ一-鿿]"
-        if not all(re.search(has_japanese, value) for value in japanese.values()):
+        if not all(re.search(has_japanese, value) for key, value in japanese.items() if copy[key]):
             print(f"Article skipped (incomplete Japanese translation): {article['id']}")
             continue
         if copy.get("detail"):
@@ -186,27 +196,30 @@ def translated(articles, translate):
 
 
 def collect(now, fixture_dir=None):
-    candidates = []
-    successful = 0
-    for section, category in FEEDS.items():
+    def read_feed(entry):
+        key, source = entry
         try:
             if fixture_dir:
-                path = fixture_dir / f"ciao-{section}.xml"
+                path = fixture_dir / (f"ciao-{key}.html" if key == "domus" else f"ciao-{key}.xml")
                 if not path.exists():
-                    continue
+                    return None
                 payload = path.read_bytes()
             else:
-                request = Request(f"https://www.repubblica.it/rss/{section}/rss2.0.xml",
-                                  headers={"User-Agent": "CiaoItaliaRSS/1.0"})
+                request = Request(source.url, headers={"User-Agent": "CiaoItaliaRSS/1.0"})
                 with urlopen(request, timeout=20) as feed:
-                    payload = feed.read(2_000_000)
-            candidates.extend(list(parse_feed(payload, category, now)))
-            successful += 1
+                    payload = feed.read(8_000_000)
+            rows = list(parse_feed(payload, source.category, now, source))
+            print(f"{source.name} ({key}): {len(rows)} recent candidates")
+            return rows
         except (OSError, ET.ParseError, ValueError) as error:
-            print(f"Feed skipped ({section}): {error}")
-    if not successful:
-        raise RuntimeError("All RSS feeds failed")
-    return candidates
+            print(f"Feed skipped ({key}): {error}")
+            return None
+
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        results = [result for result in pool.map(read_feed, SOURCES.items()) if result is not None]
+    if not results:
+        raise RuntimeError("All sources failed")
+    return [article for rows in results for article in rows]
 
 
 def main():
@@ -217,8 +230,9 @@ def main():
     parser.add_argument("--check", action="store_true", help="Select articles without translating or writing")
     args = parser.parse_args()
     archive = json.loads(args.output.read_text(encoding="utf-8"))["articles"]
-    candidates = collect(datetime.now(UTC), args.fixture_dir)
-    selected = select(candidates, archive, args.limit if args.check else args.limit * 3)
+    now = datetime.now(UTC)
+    candidates = collect(now, args.fixture_dir)
+    selected = select(candidates, archive, args.limit if args.check else args.limit * 3, now)
     print(f"{min(len(selected), args.limit)} new articles targeted from {len(candidates)} feed entries")
     if args.check or not selected:
         return
