@@ -1,6 +1,545 @@
 {
   "articles": [
     {
+      "id": "639d5dcd67958bb8d8b6199a",
+      "date": "2026-12-01T16:51:45+01:00",
+      "url": "https://www.repubblica.it/economia/2026/12/01/news/del_vecchio_delfin_fratelli_guerra-425763820",
+      "source": "la Repubblica",
+      "category": "news",
+      "it": {
+        "title": "Rocco e i suoi fratelli, la guerra dei Del Vecchio per il controllo dell’impero Delfin",
+        "summary": "Al centro del contendere la trasmissione di un usufrutto da parte della madre al figlio avuto con Paolo Basilico che è stata contestata da Lmdv.",
+        "detail": "Al centro del contendere la trasmissione di un usufrutto da parte della madre al figlio avuto con Paolo Basilico che è stata contestata da Lmdv. E poi rimangiata dopo quattro anni dallo stesso genitore"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ロックとその兄弟たち、デルフィン帝国の支配のための古い戦争",
+        "summary": "主張の中心には、母親から息子にパウロ・バシリコと共にあったユーザーフルーツを送信し、Lmdvによって議論されました。",
+        "detail": "母親から息子のパウロ・バシリコと共に生まれたユーズフルーツの転送を訴え、Lmdvによって議論され、その後4年後に同じ父親によって残された。"
+      }
+    },
+    {
+      "id": "7a9c8cc775dddf5738256b46",
+      "date": "2026-12-01T15:50:19+00:00",
+      "url": "https://cinecittanews.it/il-mio-nemico-immaginario-fabio-volo-lasciamo-spazio-alla-magia",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "‘Il mio nemico immaginario’, Fabio Volo: “Lasciamo spazio alla magia”",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ファビオ・ヴォーロ「私の想像の敵」「魔法にスペースを置きなさい」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "9c400e288594e0c5d53ec445",
+      "date": "2026-12-01T16:49:33+01:00",
+      "url": "https://bologna.repubblica.it/cronaca/2026/12/01/news/omicidio_paganelli_motivazioni_assoluzione_dassilva-425763819",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Caso Paganelli, muffa sul Dna, Manuela Bianchi “inattendibile”: ecco perché è stato assolto Dassilva",
+        "summary": "Depositate le motivazioni della sentenza di primo grado dello scorso giugno sulla morte della 78enne colpita con 29 coltellate nell’ottobre del 2023 in via del Ciclamino a Rimini"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "パガネリ事件、DNAのムーフ、マヌエラ・ホワイト「予期せぬ」:ここでダシルヴァが逮捕された理由",
+        "summary": "過去6月の第1裁判の理由を提出し、2023年10月にリミニでサイクラミノを通じて29発で負傷した78歳の女性の死について"
+      }
+    },
+    {
+      "id": "53146fb5be19848530db0b7f",
+      "date": "2026-12-01T15:41:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/piazza-affari-sale-trainata-da-energia-tecnologia-e-banche-terzo-rialzo-consecutivo-per-il-nasdaq-967d1474-e2d4-4111-ab3f-b8c3cf287747.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Piazza Affari sale trainata da energia, tecnologia e banche",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "エネルギー、テクノロジー、銀行によって動かされたビジネス広場",
+        "summary": ""
+      }
+    },
+    {
+      "id": "7e937e9558a0f7c309430a40",
+      "date": "2026-12-01T15:30:09+00:00",
+      "url": "https://cinecittanews.it/audiovisivo-sbarigia-apa-subito-norma-per-i-diritti-dei-produttori-e-tax-credit",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Audiovisivo, Sbarigia (APA): “Subito norma per i diritti dei produttori e tax credit”",
+        "summary": ""
+      },
+      "tags": [
+        "diritti"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "オーディオビジョン、スバリジア(APA):「生産者の権利と税金信用に関する規則の下」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "2c364cf3dbed7a8f650c227f",
+      "date": "2026-12-01T15:22:45+00:00",
+      "url": "https://cinecittanews.it/dorico-ff-con-fatih-akin-e-liliana-cavani",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Dorico FF con Fatih Akin e Liliana Cavani",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ドリコ・FF、ファティフ・アキンとリリアナ・カヴァニ",
+        "summary": ""
+      }
+    },
+    {
+      "id": "00effc714fe6ecbc7377143b",
+      "date": "2026-12-01T15:17:00+00:00",
+      "url": "https://www.rainews.it/maratona/2026/12/mondiali-nuoto-vasca-corta-pechino-curtis-razzetti-ceccon-martinenghi-quadarella-pilato-cerasuolo-aggiornamenti-2ba0c5ff-7f54-46bf-88e2-fe011a65bc34.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Mondiali di nuoto in vasca corta: Razzetti di bronzo, record europeo per Curtis",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "短水泳ワールドカップ:ブロンズラケット、クルティスのヨーロッパ記録",
+        "summary": ""
+      }
+    },
+    {
+      "id": "027af9d22f37b11f7a2ba792",
+      "date": "2026-12-01T15:14:43+00:00",
+      "url": "https://cinecittanews.it/voltron-il-trailer-del-film-amazon-tratto-dalla-serie-anni-80",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "‘Voltron’: il trailer del film Amazon tratto dalla serie anni ’80",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "『ヴォルトロン』:アマゾン映画『80年代シリーズ』のトレーラー",
+        "summary": ""
+      }
+    },
+    {
+      "id": "ae79146060448302e81aff7c",
+      "date": "2026-12-01T15:04:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/studenti-violentati-e-segregati-accademia-arresti-roma-e-avellino-ba98bd13-eb64-4018-a41a-b3539a79783a.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Studenti violentati in Accademia, 5 arresti. Il gip: Quadro drammatico\"",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "大学院で暴力を受けた学生、5人の逮捕:ギップ:劇的な絵画」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "225b37207d9861b9da42d678",
+      "date": "2026-12-01T15:03:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/libri-usati-comprati-in-massa-il-sospetto-che-finiscano-in-pasto-allintelligenza-artificiale-416e553a-54f0-44b9-b504-145f6752c889.html",
+      "source": "RaiNews",
+      "category": "tech",
+      "it": {
+        "title": "Libri usati comprati in massa: il sospetto che finiscano in pasto all'intelligenza artificiale",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ",
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "マッサージで購入された使用書籍:人工知能の食事に終わる疑い",
+        "summary": ""
+      }
+    },
+    {
+      "id": "8fd5ffad3e45b31dc281b7c5",
+      "date": "2026-12-01T15:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/2026/12/musee-paul-belmondo-parigi",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Il padre di Jean-Paul Belmondo era uno scultore: Parigi c’è un museo tutto dedicato a lui",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ジャン・ポール・ベルモンドの父親は彫刻家で、パリには彼に専念する博物館があります。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "9e8d8dbf9865c95c39fc6d43",
+      "date": "2026-12-01T15:00:00+00:00",
+      "url": "https://www.vogue.it/gallery/matrimonio-a-roma-giulio-cesare-delettrez-fendi-e-sara-sbaffi-abito-da-sposa-vintage",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Il matrimonio a Roma da sogno di Giulio Cesare Delettrez Fendi e Sara Sbaffi",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "夢のローマでの結婚式 Giulio Cesare Delettrez FendiとSara Sbaffi",
+        "summary": ""
+      }
+    },
+    {
+      "id": "e5ab736604ce2fb48df80a69",
+      "date": "2026-12-01T15:00:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/2027-il-colore-dellanno-e-aqua-splash-un-tuffo-nel-blu-tra-voglia-di-liberta-e-rinascita-pantone-cc397951-28f2-4ab1-ad47-4250ded7178c.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Il colore dell'anno è Aqua Splash: un tuffo nel blu tra voglia di libertà e rinascita",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "年間の色はアクアスプラシュ:自由と復活の欲求の間の青い流れ",
+        "summary": ""
+      }
+    },
+    {
+      "id": "16b020c71b092aa09bec2d70",
+      "date": "2026-12-01T15:53:48+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/11/30/news/rubati_ia_dati_carte_pagamento_italiane-425761270",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Rubati con agenti IA i dati di 737mila carte di pagamento, oltre 18 mila italiane",
+        "summary": "Campagna criminale contro i servizi che elaborano i pagamenti online.",
+        "detail": "Campagna criminale contro i servizi che elaborano i pagamenti online. Gli attaccanti hanno impiegato software autonomi progettati per verificare la sicurezza informatica degli obiettivi"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "737万枚のカードデータを盗み、イタリア人は18万枚以上。",
+        "summary": "オンライン支払いを処理するサービスに対する犯罪キャンペーン。",
+        "detail": "オンライン支払いを処理するサービスに対する犯罪キャンペーン 攻撃者は、ターゲットのサイバーセキュリティを検証するために設計された独立したソフトウェアを使用しました"
+      }
+    },
+    {
+      "id": "bf33687b990e4c8c96f08863",
+      "date": "2026-12-01T15:53:31+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/01/news/gta_6_aggiornamento_corregge_bug_come_si_scarica_cosa_risolve-425763712",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "GTA 6, nuovo aggiornamento corregge numerosi bug: come si scarica e cosa risolve",
+        "summary": "Grand Theft Auto VI riceve la patch 01.003.000 su PS5 e Xbox Series X|S.",
+        "detail": "Grand Theft Auto VI riceve la patch 01.003.000 su PS5 e Xbox Series X|S. Ecco i problemi risolti, le dimensioni del download e come fare l’installazione"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "GTA 6 新しいアップデートは多くのバグを修正します:ダウンロード方法と何が解決するか",
+        "summary": "Grand Theft Auto VI は PS5 および Xbox Series X に 01.003.000 のパッチを受け取ります。",
+        "detail": "Grand Theft Auto VI は PS5 および Xbox Series X に 01.003.000 のパッチを受け取ります. これが解決された問題、ダウンロードサイズ、インストール方法です。"
+      }
+    },
+    {
+      "id": "57165fd58d6d4efe50f8a772",
+      "date": "2026-12-01T14:15:05+00:00",
+      "url": "https://www.vogue.it/vogue-talents/article/made-in-italy-who-is-on-next-2021-profili-dei-12-finalisti",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Made in Italy e Who is On Next? 2021: i profili degli 11 finalisti",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "Made in Italy and Who is On Next? 2021:11人のファイナリストのプロフィール",
+        "summary": ""
+      }
+    },
+    {
+      "id": "f82b6c47c9486c6f2f8d2d8a",
+      "date": "2026-12-01T13:41:20+00:00",
+      "url": "https://www.vogue.it/article/pamela-anderson-british-fashion-awards-2026-look",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Pamela Anderson ai British Fashion Awards 2026, una diva dal caschetto biondo à la Marilyn e l'abito a sirena drapé",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "パメラ・アンダーソンは2026年のイギリスファッション賞で、ピンクの帽子とシレーナドレープのドレスを着たディヴァ。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "cfa69768a4486ed26bb406fa",
+      "date": "2026-12-01T13:36:10+00:00",
+      "url": "https://www.vogue.it/article/colore-pantone-2027-aqua-splash-tendenza",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Il colore Pantone 2027 è una sfumatura acquatica fresca e rigenerante. Scopri la tonalità di tendenza del prossimo anno",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "パントン2027の色は、新鮮で再生可能な水底です。来年のトレンドの色を知る",
+        "summary": ""
+      }
+    },
+    {
+      "id": "348f721c6c4cbf9e857bd202",
+      "date": "2026-12-01T13:00:00+00:00",
+      "url": "https://www.artribune.com/professioni-e-professionisti/who-is-who/2026/12/li-xianting-shuai-yin-intervista-2",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Un libro e una mostra in Cina per scoprire la figura del critico e curatore Li Xianting",
+        "summary": ""
+      },
+      "tags": [
+        "Venezia",
+        "ヴェネツィア"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "中国で、批評家とクライアントのリ・シアンティングの姿を発見するための本と展覧会",
+        "summary": ""
+      }
+    },
+    {
+      "id": "109b45076ac8cbc6e19c8805",
+      "date": "2026-12-01T12:30:00+00:00",
+      "url": "https://www.artribune.com/attualita/2026/12/spirit-de-milan-riapre-ex-macello-milano",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Lo Spirit de Milan riapre a Milano in un tendone da circo (ma solo per questo inverno)",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ミラノのスピリット・デ・ミランは、サーカスのテントンで再開します(しかし、この冬のみ)",
+        "summary": ""
+      }
+    },
+    {
+      "id": "2358600cc1bf45baddb6a371",
+      "date": "2026-12-01T11:54:25+00:00",
+      "url": "https://www.istat.it/comunicato-stampa/bambini-e-ragazzi-con-certificazione-di-disabilita-anno-2024",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Bambini e ragazzi con certificazione di disabilità – Anno 2024",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "障害者証明書を取得した児童・少年(2024年)",
+        "summary": ""
+      }
+    },
+    {
+      "id": "515450ab8330282d1a907f81",
+      "date": "2026-12-01T11:32:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/oxford-sceglie-slopaganda-come-parola-del-2026-lera-della-propaganda-spazzatura-dellia-2f550d56-32a2-4cef-b216-43afb3bf800f.html",
+      "source": "RaiNews",
+      "category": "tech",
+      "it": {
+        "title": "Oxford sceglie 'Slopaganda' come parola del 2026: la propaganda generata con l’IA",
+        "summary": ""
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "オックスフォードは「スロバガンダ」を2026年の単語として選んだ。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "f5043c2f8f6bd8ddd021b551",
+      "date": "2026-12-01T11:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/2026/12/valore-sociale-fondazioni-arte-private",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Le fondazioni d’arte sono in crescita, ma quale valore reale generano? Riflessioni",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "芸術財団は成長しているが、実際にどのような価値を生み出すのか?",
+        "summary": ""
+      }
+    },
+    {
+      "id": "e0ae932fc8c096e8631c4848",
+      "date": "2026-12-01T10:00:45+00:00",
+      "url": "https://www.istat.it/comunicato-stampa/prezzi-alla-produzione-dei-servizi-iii-trimestre-2026",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Prezzi alla produzione dei servizi – III trimestre 2026",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "サービス生産価格(2026年第3四半期)",
+        "summary": ""
+      }
+    },
+    {
+      "id": "40d617e71bcae71fd0223a28",
+      "date": "2026-12-01T09:36:29+00:00",
+      "url": "https://www.gamberorosso.it/notizie/attualita/citta-del-messico-boom-ristoranti-gentrificazione",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Perché tutti vogliono aprire un ristorante a Città del Messico",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "なぜ誰もがメキシコの街でレストランをオープンしたいのか",
+        "summary": ""
+      }
+    },
+    {
+      "id": "05bb57e7fb33982b86344ead",
+      "date": "2026-12-01T09:11:14+00:00",
+      "url": "https://www.istat.it/produzione-editoriale/secular-changes-in-the-italian-economy-and-society",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Secular changes in the Italian economy and society",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "イタリア経済と社会における世俗的な変化",
+        "summary": ""
+      }
+    },
+    {
+      "id": "e81b79417e189396a5f5e7b8",
+      "date": "2026-12-01T09:01:15+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/sisina-napoli-chiaia-ristorante-enoteca-piattini-vino",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Il nuovo locale di Napoli dove si mangia bene senza l’impegno di una cena al ristorante",
+        "summary": ""
+      },
+      "tags": [
+        "Napoli",
+        "ナポリ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ナポリの新しい場所では、レストランで夕食を食べることなく美味しく食べることができます。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "30d033d1fa1fb032ac18e20d",
+      "date": "2026-12-01T08:59:35+00:00",
+      "url": "https://www.gamberorosso.it/notizie/vino/degustazioni/migliori-trentodoc-2027-guida",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "I 10 migliori Trentodoc: le bottiglie imperdibili sotto i 30 euro e quelle per le grandi occasioni",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "トレントドックのベスト10:30ユーロ未満の不適切なボトルと大きな機会のためのもの",
+        "summary": ""
+      }
+    },
+    {
+      "id": "97548d6fb869844782bb6643",
+      "date": "2026-12-01T08:52:25+00:00",
+      "url": "https://www.gamberorosso.it/notizie/attualita/francesco-sanapo-futuro-bar-italiano-espresso",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Francesco Sanapo: “Un caffè espresso a meno di due euro non è sostenibile”",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "フランシスコ・サナポ「2ユーロ未満のコーヒーは持続可能ではない」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "04b9085f1fb015287497c248",
+      "date": "2026-12-01",
+      "url": "https://www.domusweb.it/it/notizie/gallery/2026/12/01/gerhard-richter-selldorf-architects-doha-pavilion.html",
+      "source": "Domus",
+      "category": "design",
+      "it": {
+        "title": "Come il grande pittore Gerhard Richter ha trasformato un suo quadro in architettura",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "偉大な画家ジェルハード・リッチャーが彼の絵を建築に変えた方法",
+        "summary": ""
+      }
+    },
+    {
       "id": "torinofilmlab",
       "date": "2026-11-29T13:42:00+01:00",
       "category": "cinema",
