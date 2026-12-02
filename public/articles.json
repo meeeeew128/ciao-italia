@@ -1,6 +1,552 @@
 {
   "articles": [
     {
+      "id": "d4310c9f39a5c2f71bde2efc",
+      "date": "2026-12-02T21:34:06+00:00",
+      "url": "https://www.rainews.it/rubriche/world24/video/2026/12/World24-del-02122026-d32ffde3-14ba-487b-b8c0-062804052d22.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "World24 del 02/12/2026",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ワールド24 02/12/2026",
+        "summary": ""
+      }
+    },
+    {
+      "id": "a791fffeb493217de0f171ec",
+      "date": "2026-12-02T22:29:31+01:00",
+      "url": "https://www.repubblica.it/economia/2026/12/02/news/idroelettrico_bolletta_regioni_nord_contro_manovra-425767772",
+      "source": "la Repubblica",
+      "category": "news",
+      "it": {
+        "title": "“Non svendiamo l’idroelettrico per pochi euro in bolletta”: le Regioni del Nord contro la manovra",
+        "summary": "Lettera al governo dei presidenti di Friuli-Venezia Giulia, Liguria, Lombardia, Piemonte, Valle d'Aosta, Veneto e Trentino: “Compromette la capacità di produrre reddito per le nostre…",
+        "detail": "Lettera al governo dei presidenti di Friuli-Venezia Giulia, Liguria, Lombardia, Piemonte, Valle d'Aosta, Veneto e Trentino: “Compromette la capacità di produrre reddito per le nostre attività”"
+      },
+      "tags": [
+        "Venezia",
+        "ヴェネツィア"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "「数ユーロで水力発電を放棄しない」北部地域対マニュアル",
+        "summary": "フリウル・ヴェネツィア・ジュリア、リグリア、ロンバード、ピエモン、オースタ谷、ベネトナム、トレンティーノの大統領への手紙:「我々の収入を生み出す能力を損なう。",
+        "detail": "フリウル・ヴェネツィアのジュリア、リグリア、ロンバード、ピエモン、オースタ谷、ベネトナム、トレンティーノの大統領への手紙:「我々の事業に収入を生み出す能力を損なう」"
+      }
+    },
+    {
+      "id": "754b29423a6f43afb7fea6a6",
+      "date": "2026-12-02T22:19:28+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/02/news/crans_interrogatorio_jessica_moretti_sicurezza-425765404",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Crans, Jessica Moretti scarica il marito Jacques: “Si occupava lui di sicurezza al Constellation”",
+        "summary": "La titolare del bar torna davanti ai pm: “Io mi occupavo di contabilità”.",
+        "detail": "La titolare del bar torna davanti ai pm: “Io mi occupavo di contabilità”. Gli avvocati: “Sconcertante”. La rabbia delle madri delle vittime: “Spiega perché sei scappata”. I sopravvissuti la interrompono in aula: “Sei andata via senza avvertirci”"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ジェシカ・モレッティが夫ジャックを解雇し、「彼はコンステラションのセキュリティに取り組んでいた」",
+        "summary": "バーのオーナーはPMの前に戻ってきて、「私は会計に取り組んでいた」と話した。",
+        "detail": "バーのオーナーは午前中に戻ってきて、「私は会計に取り組んでいた」と弁護士たちは「驚くべき」と言った。被害者の母親の怒りは「あなたが逃げ出した理由を教えてください。"
+      }
+    },
+    {
+      "id": "3c2446add5086900edf0edcc",
+      "date": "2026-12-02T22:12:49+01:00",
+      "url": "https://www.repubblica.it/economia/2026/12/02/news/manovra_ecco_il_condono_del_governo_due_anni_ai_comuni_per_chiudere_le_vecchie_pratiche-425766118",
+      "source": "la Repubblica",
+      "category": "news",
+      "it": {
+        "title": "Condono, c’è l’accordo nel centrodestra. Il silenzio-assenso dei Comuni pietra tombale sugli abusi",
+        "summary": "Fino a 16 mesi agli enti locali per smaltire le pratiche, poi anche senza requisiti le irregolarità saranno sanate.",
+        "detail": "Fino a 16 mesi agli enti locali per smaltire le pratiche, poi anche senza requisiti le irregolarità saranno sanate. La maggioranza teme un intervento del Quirinale"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "右側に合意があると非難され、市町村の沈黙協定は虐待に関する墓石",
+        "summary": "16ヶ月まで、地方自治体は実践を廃止し、その後も要求なしで不規則性が回復されます。",
+        "detail": "16か月まで地元の機関は、実践を廃止し、その後も要求なしで不規則が回復されます。"
+      }
+    },
+    {
+      "id": "2ed5baa3a4754cbc0dc56add",
+      "date": "2026-12-02T21:00:00+00:00",
+      "url": "https://www.artribune.com/arti-performative/cinema/2026/12/fuksas-da-tutta-la-vita-film-elisa-fuksas",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Elisa Fuksas racconta in un film il suo famoso papà architetto",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "エリザ・フクサスが映画で父親のアーキテクチャーを語る。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "472f0b2174bd144dad656d4f",
+      "date": "2026-12-02T20:52:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/caso-garlasco-commissione-carabinieri-verifica-gli-accertamenti-del-ris-di-parma-07dcac3e-d8f6-4fdb-8e8c-b02757efb27f.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Caso Garlasco: commissione dell'Arma verifica gli accertamenti del Ris di Parma",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ガラスコ事件:軍事委員会がパルマのリズの調査を検討",
+        "summary": ""
+      }
+    },
+    {
+      "id": "742e23563722d3fc064bb842",
+      "date": "2026-12-02T20:34:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/tg1-garlasco-villosio-ora-i-carabinieri-indagano-sui-ris-di-garlasco-05a44423-994c-4bcf-a838-5092fe8836a5.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "L'Arma avvia verifiche sull'operato del Ris nel caso Garlasco",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "武装部隊がガラスコ事件におけるリス作戦の調査を開始",
+        "summary": ""
+      }
+    },
+    {
+      "id": "92eefcfded6c717cc30244e3",
+      "date": "2026-12-02T20:33:36+00:00",
+      "url": "https://www.vogue.it/article/olivia-dean-chanel-metiers-d-art-2027-roma-look-foto",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Olivia Dean per Chanel Métiers d'Art 2027 ricorda una diva rétro, ma (anche) una limoncello girl",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "オリビア・ディーン Chanel Métiers d'Art 2027は、後ろのディバを思い出しますが(また)レモンケーキの女の子",
+        "summary": ""
+      }
+    },
+    {
+      "id": "58c576ea8f3583f69e2db43e",
+      "date": "2026-12-02T20:25:16+00:00",
+      "url": "https://www.vogue.it/article/vittoria-ceretti-chanel-metiers-d-art-2027-roma-diva",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Vittoria Ceretti per Chanel Métiers d’art 2027 è una vera diva in stile Anni '60, tra frange e dettagli gioiello",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "Chanel Métiers d'art 2027は、フレーズとジュエリーの細部の間で60年代スタイルの真のディバです。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "a6bb42e0cf8db9f62919185f",
+      "date": "2026-12-02T20:19:29+00:00",
+      "url": "https://www.vogue.it/article/maxi-eyeliner-anni-60-tendenza-trucco-sfilata-chanel-metiers-d-art-2027-roma",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Il ritorno del maxi eyeliner anni 60 alla sfilata Chanel Métiers D'Art 2027: tre varianti grafiche che raccontano la bellezza italiana",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "Chanel Métiers D'Art 2027:イタリアの美しさを語る3つのグラフィックバージョンの60年代マクシーの復帰",
+        "summary": ""
+      }
+    },
+    {
+      "id": "a2508d2c9e4a8318f3eefae3",
+      "date": "2026-12-02T21:13:25+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/02/news/da_contorno_a_brusca_i_custodi_dei_segreti_d_italia_cosa_fanno_e_dove_sono_i_pentiti_di_mafia-425766178",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Da Contorno a Brusca, i custodi dei segreti d’Italia: cosa fanno e dove sono i pentiti di mafia",
+        "summary": "L'inchiesta di Caltanissetta e il caso De Gennaro riaccendono i riflettori sui protagonisti di Cosa nostra.",
+        "detail": "L'inchiesta di Caltanissetta e il caso De Gennaro riaccendono i riflettori sui protagonisti di Cosa nostra. Testimoni chiave che potrebbero essere richiamati a raccontare ciò che sanno sui depistaggi"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "イタリアの秘密の守護者:何をしているのか、どこにマフィアの悔い改めがあるのか",
+        "summary": "Caltanissettaの捜査とDe Gennaro事件は、私たちの何を主人公に考えることを再開します。",
+        "detail": "Caltanissettaの調査とDe Gennaro事件は、私たちの何の主人公について再開します。"
+      }
+    },
+    {
+      "id": "7190bee7eef60328401f380f",
+      "date": "2026-12-02T20:10:26+00:00",
+      "url": "https://www.vogue.it/article/gigliola-cinquetti-chanel-metiers-d-art-2027-roma-look",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Gigliola Cinquetti per Chanel Métiers d'Art 2027 sceglie boxy jacket e bottoni gioiello",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "Chanel Métiers d'Art 2027 ボクシージャケットと宝石ボタンを選択",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6e4e695c925f3c502bd566ce",
+      "date": "2026-12-02T19:19:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/guerra-ucraina-russia-estonia-chiusura-frontiere-confini-cyber-attacchi-hacker-informatici-mosca-vladimir-putin-tallinn-video-ee27c041-3019-4719-8b4c-8252b658fa5e.html",
+      "source": "RaiNews",
+      "category": "tech",
+      "it": {
+        "title": "L’Estonia si prepara ai cyber attacchi russi: “La vendetta di Mosca non tarderà”",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "エストニアがロシアのサイバー攻撃に備えている「モスクワの復<unk>は遅れない」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "ea64232aafe97ca7ec25f559",
+      "date": "2026-12-02T19:15:10+00:00",
+      "url": "https://cinecittanews.it/vision-distribution-tra-idee-forti-centralita-della-sala-e-strategie-distributive",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Vision Distribution tra idee forti, centralità della sala e strategie distributive",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ビジョン 強力なアイデア、ホールの中心性と配布戦略の間の配布",
+        "summary": ""
+      }
+    },
+    {
+      "id": "b08813615146979bd7584eb2",
+      "date": "2026-12-02T19:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/man-ray-rovigo",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Dalle sperimentazioni tecniche agli autoritratti vino al cinema: a Rovigo in mostra tutto Man Ray",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "テクニカル実験から映画へのワインの権威化へ:ロヴィゴではすべてマンレイが展示される",
+        "summary": ""
+      }
+    },
+    {
+      "id": "8f0d3bf64d423eb962898847",
+      "date": "2026-12-02T19:06:20+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/02/news/apple_music_replay__26_novita_all_time-425767152",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Apple Music Replay ’26, il riepilogo di fine anno ora racconta tutta la nostra vita musicale",
+        "summary": "La retrospettiva diventa una narrazione per immagini e porta una novità attesa da tempo: All Time, una dashboard sempre consultabile con l’intera cronologia di ascolto, dal primo…",
+        "detail": "La retrospettiva diventa una narrazione per immagini e porta una novità attesa da tempo: All Time, una dashboard sempre consultabile con l’intera cronologia di ascolto, dal primo brano in streaming fino a oggi. In Italia il pezzo dell’anno è “Ossessione” di Samurai Jay"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "Apple Music Replay ’26, 年末年始のリリースは今、私たちの音楽生活全体を語っています。",
+        "summary": "リトロスペクティブは画像のストーリーとなり、長い間待ち望んでいたニュースをもたらす: All Time、常に聴くことができるダッシュボードで、最初から聴く時間全体を含む。",
+        "detail": "レトロスペクティブは画像の物語となり、長い間待ち望んでいたニュースをもたらす: All Time、全聴時間と常に調べられるダッシュボード、最初のストリーミング曲から今日まで。"
+      }
+    },
+    {
+      "id": "c9b832a13250ddb78dbab454",
+      "date": "2026-12-02T18:47:43+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/02/news/annunci_mirati_chat_google_gemini-425767076",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Annunci mirati sulle conversazioni, il piano di Google per Gemini svelato da un'offerta di lavoro",
+        "summary": "Un annuncio di lavoro di Google DeepMind rivela il progetto di inserire pubblicità nell’assistente IA e di individuare nelle chat le intenzioni di acquisto degli utenti.",
+        "detail": "Un annuncio di lavoro di Google DeepMind rivela il progetto di inserire pubblicità nell’assistente IA e di individuare nelle chat le intenzioni di acquisto degli utenti. Dopo le domande dei giornalisti, l'azienda ha tolto la parola Ads dal titolo dell'offerta, lasciandone..."
+      },
+      "tags": [
+        "lavoro"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "会話に焦点を当てた広告、Googleの双子計画が発表された雇用オファー",
+        "summary": "Google DeepMindの広告は、AIアシスタントに広告を入力し、チャットでユーザーの購入意図を確認するプロジェクトを明らかにします。",
+        "detail": "Google DeepMindの仕事広告は、AIアシスタントに広告を入力し、チャットでユーザーの購入意図を検出するプロジェクトを明らかにします。"
+      }
+    },
+    {
+      "id": "f613c0c19ee48c41990d544a",
+      "date": "2026-12-02T17:20:46+00:00",
+      "url": "https://cinecittanews.it/apulia-digital-experience-con-asterix-capatonda-e-matano",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Apulia Digital Experience con Asterix, Capatonda e Matano",
+        "summary": ""
+      },
+      "tags": [
+        "Bari",
+        "バーリ",
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "Apulia Digital Experience アステリックス、カパトンダ、マタノ",
+        "summary": ""
+      }
+    },
+    {
+      "id": "65adfd0741add6ef804f311c",
+      "date": "2026-12-02T17:11:44+00:00",
+      "url": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/lollobrigida-annuncio-candidatura-unesco-vite-vino",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Lollobrigida vuole fare il bis Unesco: “Italia pronta a guidare la candidatura della vite e del vino”",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ルロブリギダはユネスコに「イタリアはワインとワインの候補を指導する準備ができている」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "2339d54600e53d379c0861e7",
+      "date": "2026-12-02T17:00:25+00:00",
+      "url": "https://cinecittanews.it/tff-2026-vince-lespece-explosive-di-sarah-arnold",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "TFF 2026, vince ‘L’Espèce Explosive’ di Sarah Arnold",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "TFF2026 サラ・アーノルドの『爆発物』",
+        "summary": ""
+      }
+    },
+    {
+      "id": "0237f1f2da497e0074fb45d7",
+      "date": "2026-12-02T16:56:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/rome-museum-exhibition-i-musei-ripensano-il-rapporto-con-i-propri-pubblici-d111badf-d28c-4425-859b-da1805096bef.html",
+      "source": "RaiNews",
+      "category": "art",
+      "it": {
+        "title": "Ro.Me Museum Exhibition, i musei ripensano il rapporto con i propri pubblici",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "Ro.Me Museum Exhibition、博物館は公衆との関係を再検討",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6bbf911164633134c6430648",
+      "date": "2026-12-02T16:11:59+00:00",
+      "url": "https://www.gamberorosso.it/notizie/attualita/tartufo-legge-coltiva-italia-mattarella-raccolta-boschi",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Cercare tartufi nei boschi potrebbe diventare più difficile. Perché è intervenuto Mattarella",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "森の中のカエルを探すことは、より困難になるかもしれない。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "f5facb1f48ad3a0d7fff3ea5",
+      "date": "2026-12-02T14:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/architettura/2026/12/ministero-della-cultura-acquisto-villa-giacomelli-budrio",
+      "source": "Artribune",
+      "category": "design",
+      "it": {
+        "title": "Il Ministero della Cultura acquista la verdiana Villa Giacomelli di Budrio. Un nuovo capitolo di “Giuli compra tutto”",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "文化省がバドリオのヴィラ・ジャコメリー(Villa Giacomelli di Budrio)を購入し、「ジュリはすべてを買う」という新章",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5c10eccf4aa1062a5199ef9b",
+      "date": "2026-12-02T13:11:47+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/classifiche/migliori-panettoni-supermercato-natale-2026-classifica",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Abbiamo assaggiato 17 panettoni del supermercato. Ecco i 6 migliori, a partire da 5 euro",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "私たちは17のスーパーマーケットパネトンを味わいました. ここで最高の6は、5ユーロから",
+        "summary": ""
+      }
+    },
+    {
+      "id": "c9caa08456843a5ec7ca0688",
+      "date": "2026-12-02T12:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/design/2026/12/alessi-nuova-campagna-pubblicitaria-ia-polemiche",
+      "source": "Artribune",
+      "category": "design",
+      "it": {
+        "title": "Il brand Alessi usa l’intelligenza artificiale per la campagna di Natale e piovono critiche e polemiche",
+        "summary": ""
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "クリスマスキャンペーンのために人工知能を使用するブランドアレシは、批判と議論の雨を降らせる",
+        "summary": ""
+      }
+    },
+    {
+      "id": "e328c9d8425c771bb2f04d9d",
+      "date": "2026-12-02T11:43:39+00:00",
+      "url": "https://www.agid.gov.it/it/notizie/intelligenza-artificiale-e-accessibilita-digitale-il-nuovo-webinar-agid-il-9-dicembre",
+      "source": "AgID",
+      "category": "tech",
+      "it": {
+        "title": "Intelligenza Artificiale e Accessibilità Digitale: il nuovo webinar AgID il 9 dicembre",
+        "summary": ""
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "人工知能とデジタルアクセシビリティ:新ウェビナール AgID 12月9日",
+        "summary": ""
+      }
+    },
+    {
+      "id": "d4ba5e163e6ad3e475f3d19c",
+      "date": "2026-12-02T09:34:02+00:00",
+      "url": "https://www.istat.it/bando-di-gara/cig-bda1c4f600-servizio-di-rassegna-stampa-informatizzata",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "CIG BDA1C4F600 – Servizio di rassegna stampa informatizzata",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "CIG BDA1C4F600 - コンピュータ化印刷レコーディングサービス",
+        "summary": ""
+      }
+    },
+    {
+      "id": "650f36bf682aeb5c6bc9539d",
+      "date": "2026-12-02T08:59:48+00:00",
+      "url": "https://www.istat.it/comunicato-stampa/occupati-e-disoccupati-dati-provvisori-ottobre-2026",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Occupati e disoccupati (dati provvisori)- Ottobre 2026",
+        "summary": ""
+      },
+      "tags": [
+        "lavoro"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "雇用と失業者(暫定データ) - 2026年10月",
+        "summary": ""
+      }
+    },
+    {
+      "id": "4b52d7dfd25b2fcfa467eebe",
+      "date": "2026-12-02T08:40:42+00:00",
+      "url": "https://www.istat.it/notizia/programma-e-relatori-cns16",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Programma e Relatori 16a Conferenza nazionale di statistica",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "第16回国立統計会議",
+        "summary": ""
+      }
+    },
+    {
+      "id": "c936f70f36674e52dcac7827",
+      "date": "2026-12-02",
+      "url": "https://www.domusweb.it/it/notizie/2026/12/02/kanal-bruxelles-museo-arte-architettura-ex-garage-citroen.html",
+      "source": "Domus",
+      "category": "art",
+      "it": {
+        "title": "L’ex garage Citroën di Bruxelles è diventato uno dei più grandi musei europei dedicati ad arte e architettura",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ブリュッセルの元Citroënガレージは、芸術と建築に専念するヨーロッパ最大の博物館の一つとなっています。",
+        "summary": ""
+      }
+    },
+    {
       "id": "639d5dcd67958bb8d8b6199a",
       "date": "2026-12-01T16:51:45+01:00",
       "url": "https://www.repubblica.it/economia/2026/12/01/news/del_vecchio_delfin_fratelli_guerra-425763820",
