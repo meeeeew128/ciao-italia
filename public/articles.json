@@ -1,6 +1,548 @@
 {
   "articles": [
     {
+      "id": "e1e4088a47ffc844342952c5",
+      "date": "2026-12-04T01:00:00+01:00",
+      "url": "https://www.repubblica.it/economia/2026/12/04/news/crittografia_ia_chat_conti_sistemi_informatici-425770558",
+      "source": "la Repubblica",
+      "category": "news",
+      "it": {
+        "title": "Domande e risposte: cosa è la crittografia che difende conti, chat e sistemi informatici",
+        "summary": "La minaccia non è imminente ma neanche così lontana.",
+        "detail": "La minaccia non è imminente ma neanche così lontana. La corsa ad aggiornare i sistemi di protezione di pc e aziende"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "質問と回答:アカウント、チャット、およびコンピュータシステムを保護する暗号化とは何ですか?",
+        "summary": "脅威は近いものではなく、遠くにもない。",
+        "detail": "脅威は近いものではなく、それほど遠くにもない。PCや企業のセキュリティシステムを更新するためのレース"
+      }
+    },
+    {
+      "id": "dd100172465eafe19d28a106",
+      "date": "2026-12-04T01:00:00+01:00",
+      "url": "https://www.repubblica.it/economia/2026/12/04/news/allarme_cyber_intelligenza_artificiale_computer_quantistici_intelligence-425770547",
+      "source": "la Repubblica",
+      "category": "news",
+      "it": {
+        "title": "La minaccia dei super computer agita l’intelligence europea: “Vulnerabilità serie”",
+        "summary": "Vertici di urgenza fra i Servizi, insospettiti negli ultimi giorni dalla fretta delle società tecnologiche ad aggiornare i software.",
+        "detail": "Vertici di urgenza fra i Servizi, insospettiti negli ultimi giorni dalla fretta delle società tecnologiche ad aggiornare i software. Crosetto: “Non dobbiamo aspettare, bisogna cambiare presto le nostre serrature digitali”"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "スーパーコンピュータの脅威がヨーロッパの情報機関を揺るがす:「深刻な破壊性」",
+        "summary": "サービス間の緊急線は、テクノロジー企業がソフトウェアを更新するために急いで最近数日間にわたって疑わしくない。",
+        "detail": "テクノロジー企業がソフトウェアのアップデートに急いで、サービス間の緊急線は、最近数日で疑わしくない。Crosetto: “私たちは待つ必要はありません、すぐに私たちのデジタルロックを変更する必要があります”"
+      }
+    },
+    {
+      "id": "a09fcd069edaa49fdda9d9b3",
+      "date": "2026-12-04T01:00:00+01:00",
+      "url": "https://www.repubblica.it/economia/2026/12/04/news/vitelli_azimut_altagamma_formazione_universita_ia_lavoro_manuale-425770536",
+      "source": "la Repubblica",
+      "category": "news",
+      "it": {
+        "title": "Vitelli: “La formazione tecnica non è un ripiego. Il 60% delle nostre aziende non trova figure”",
+        "summary": "La presidente di Altagamma ha scritto alla premier Meloni per affrontare il nodo: “Va superata la contrapposizione tra lavoro manuale e intellettuale”"
+      },
+      "tags": [
+        "lavoro"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "テクニカル・トレーニングは報酬ではない、我々の企業の60%が数字を見つけることができない」",
+        "summary": "アルタガマ大統領はメロニ首相に「手動と知的作業の対立を乗り越えなければならない」と書いた。"
+      }
+    },
+    {
+      "id": "f14a3e0931d6f4ed59309f3b",
+      "date": "2026-12-03T23:43:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/del-monaco-tebaldi-e-warren-la-notte-in-cui-otello-entro-nella-leggenda-7cdd20e1-21a7-4ec7-a81d-bc4c6aa8be0c.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Del Monaco, Tebaldi e Warren: la notte in cui Otello entrò nella leggenda",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "モナコ、テバルディ、ウォーレン:オトロが伝説に入った夜",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3d34f9596b407c23c3cadc97",
+      "date": "2026-12-03T22:21:00+00:00",
+      "url": "https://www.rainews.it/maratona/2026/12/medio-oriente-guerre-gaza-iran-israele-cisgiordania-coloni-incendiano-tre-chiese-condanna-eisenkot-accordo-governo-97b9b577-c64b-49b2-96d0-d10dbac07315.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Eisenkot serra le fila per il nuovo governo, Bennett scaricato dai suoi deputati",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "エイゼンコットが新しい政府のためのラインを閉じ、ベネットは議員から撤退",
+        "summary": ""
+      }
+    },
+    {
+      "id": "2ca1d68358a04764cc626f59",
+      "date": "2026-12-03T22:15:23+00:00",
+      "url": "https://www.vogue.it/article/succedera-questa-notte-recensione-film-nanni-moretti",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Succederà questa notte, recensione del film di Nanni Moretti: le seconde occasioni in amore non vanno mai perse",
+        "summary": ""
+      },
+      "tags": [
+        "Venezia",
+        "ヴェネツィア"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ナニ・モレッティの映画「恋に落ちる二度目のチャンスは決して失われない」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "115131b7906d4f13859e9165",
+      "date": "2026-12-03T21:30:57+00:00",
+      "url": "https://cinecittanews.it/il-biglietto-doro-cinecitta-2026-al-regista-de-la-notte-delle-fragole",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Il Biglietto d’Oro Cinecittà 2026 al regista de ‘La notte delle fragole’",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "2026年『ゴールデン・シネシティ』監督のチケット",
+        "summary": ""
+      }
+    },
+    {
+      "id": "9011c52366be295115b3b87b",
+      "date": "2026-12-03T20:02:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/intelligenza-artificiale-il-monito-di-mattarella-prima-il-fattore-umano-non-delegare-decisioni-alle-macchine-73cba5ea-dc72-491e-9bdc-330c2196c510.html",
+      "source": "RaiNews",
+      "category": "tech",
+      "it": {
+        "title": "AI, Mattarella: \"Interrogativi sulla capacità di governarla, l'umanità sceglie come usarla\"",
+        "summary": ""
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "AI、Mattarella:「それを支配する能力についての質問では、人類はそれをどのように使用するかを選択します」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "f320004aec1e7c2a876d8731",
+      "date": "2026-12-03T20:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/zaza-nuova-sede-milano-viale-tunisia-50",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "La galleria zaza’ apre una seconda sede a Milano in Viale Tunisia e a Napoli si concentrerà su residenze e progetti speciali",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ",
+        "Napoli",
+        "ナポリ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ザザ・ギャラリーはミラノ、チュニジアのヴァイエルで2番目の拠点を開設し、ナポリでは住宅や特別プロジェクトに焦点を当てます。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "ed94ca323fd952ad0709bb08",
+      "date": "2026-12-03T19:39:35+00:00",
+      "url": "https://cinecittanews.it/ostia-film-festival-italiano-con-piotta-e-pooh",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Ostia Film Festival Italiano con Piotta e Pooh",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "オスティア・イタリア・フィルム・フェスティバル(Pyotta and Pooh)",
+        "summary": ""
+      }
+    },
+    {
+      "id": "38555f15b53b3302f96535d6",
+      "date": "2026-12-03T19:37:32+00:00",
+      "url": "https://www.vogue.it/article/una-piccola-formalita-rai-serie-tv-pilar-fogliati-trama-episodi",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Una piccola formalità, sulla Rai la serie milanese con Pilar Fogliati in versione giornalista di moda (a caccia di grandi storie e di se stessa)",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "小さな形式、RaiのミラノシリーズでPilar Fogliatiのファッションジャーナリスト版(大きなストーリーと自分自身を追いかける)",
+        "summary": ""
+      }
+    },
+    {
+      "id": "8158ccda7201168e8dd15262",
+      "date": "2026-12-03T19:30:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/archeologia-arte-antica/2026/12/ministero-cultura-acquisisce-ex-ospedale-santo-spirito-ventimiglia-futuro-museo",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Il Ministero della Cultura acquisisce l’ex ospedale Santo Spirito di Ventimiglia. Diventerà un polo museale archeologico",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "文化省が旧聖霊ヴェンティミグリア病院を買収し、考古学博物館となる。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "7dfd9c7765b3adb738582d5c",
+      "date": "2026-12-03T19:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/karen-kilimnik-alex-ayed-pecci-prato",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Al Centro Pecci di Prato due artisti trasformano gli oggetti in altri mondi. La recensione",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "2人のアーティストが物体を他の世界に変える。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "9d9c157243477e256c2d394b",
+      "date": "2026-12-03T18:02:06+00:00",
+      "url": "https://cinecittanews.it/lucky-red-da-helen-mirren-allamleto-di-andrew-scott",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Lucky Red: da Helen Mirren all’Amleto di Andrew Scott",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "「ラッキー・レッド」 ヘレン・ミーレン アンドリュー・スコット",
+        "summary": ""
+      }
+    },
+    {
+      "id": "26f8c253a43c8d3e7b4e4f05",
+      "date": "2026-12-03T18:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/2026/12/codex-pasqua-siem-londra",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Stracci e reperti immaginari riscrivono la storia al femminile in questa mostra a Londra",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ストレッチと想像力の記録が、ロンドンのこの展覧会で女性の物語を再現する",
+        "summary": ""
+      }
+    },
+    {
+      "id": "93f9f9d2ca1ad2e532146d42",
+      "date": "2026-12-03T17:55:06+00:00",
+      "url": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-46-posti-di-tecnologo-di-iii-livello-professionale-a-tempo-indeterminato-cod-tec-iii-2025",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Concorso pubblico a 46 posti di tecnologo di III livello professionale a tempo indeterminato (cod",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "無期限のプロフェッショナルレベルの46テクノロジー職場での公開コンテスト(コード)",
+        "summary": ""
+      }
+    },
+    {
+      "id": "17e1fba0bb4f408a00af8f13",
+      "date": "2026-12-03T17:45:46+00:00",
+      "url": "https://cinecittanews.it/piperfilm-tra-comunicazione-non-convenzionale-e-nuove-scommesse-cinematografiche",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "PiperFilm, tra comunicazione non convenzionale e nuove scommesse cinematografiche",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "PiperFilm、非伝統的なコミュニケーションと新しい映画の賭け",
+        "summary": ""
+      }
+    },
+    {
+      "id": "7d603068a881905efefeb2d5",
+      "date": "2026-12-03T17:40:36+00:00",
+      "url": "https://www.istat.it/evento-territoriale/analisi-statistica-del-disagio-socio-economico-nella-citta-di-bari-strumenti-e-opportunita-per-la-policy-locale",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Analisi statistica del disagio socio-economico nella Città di Bari",
+        "summary": ""
+      },
+      "tags": [
+        "Bari",
+        "バーリ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "バリ市における社会経済不快感の統計分析",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3c567ab03dccf194a597c6e3",
+      "date": "2026-12-03T17:38:14+00:00",
+      "url": "https://cinecittanews.it/wanted-cinema-accompagnare-i-film-e-coltivare-la-curiosita-del-pubblico",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Wanted Cinema, accompagnare i film e coltivare la curiosità del pubblico",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "Wanted Cinema、映画を伴い、観客の好奇心を育てる",
+        "summary": ""
+      }
+    },
+    {
+      "id": "b88dfc32d20f872133716aa5",
+      "date": "2026-12-03T17:26:10+00:00",
+      "url": "https://www.istat.it/evento/sicurezza-stradale-e-territori-dati-e-strumenti-per-le-decisioni",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Sicurezza stradale e territori. Dati e strumenti per le decisioni",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "道路安全と領土:決定のためのデータとツール",
+        "summary": ""
+      }
+    },
+    {
+      "id": "025430b048f5dc08382c22c4",
+      "date": "2026-12-03T18:25:25+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/03/news/intelligenza_artificiale_zootecnia_agricoltura_progresso_professioni-425768776",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "L’Ia entra in stalla: dal benessere degli animali alla certificazione Dop. Le sfide di oggi e domani",
+        "summary": "L’intelligenza artificiale aiuta gli allevatori nel loro lavoro monitorando in tempo reale gli ambienti, la salute delle mucche, riducendo gli errori e soprattutto il tempo dedicato a…",
+        "detail": "L’intelligenza artificiale aiuta gli allevatori nel loro lavoro monitorando in tempo reale gli ambienti, la salute delle mucche, riducendo gli errori e soprattutto il tempo dedicato a mansioni collaterali come la burocrazia"
+      },
+      "tags": [
+        "intelligenza artificiale",
+        "lavoro"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "動物の福祉から認証に至るまで、今日の課題と明日の挑戦",
+        "summary": "人工知能は、飼育者をリアルタイムで環境、牛の健康を監視し、ミスを減らすことによって、特に飼育に費やされた時間をサポートします。",
+        "detail": "人工知能は、飼育者をリアルタイムで環境や牛の健康を監視し、ミスを減らし、特に官僚などの副任務に時間を費やすことに役立ちます。"
+      }
+    },
+    {
+      "id": "648cc0e5ddf92e7554cbe75c",
+      "date": "2026-12-03T17:13:05+00:00",
+      "url": "https://www.istat.it/microdati/indagine-sulle-spese-delle-famiglie-uso-pubblico",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Indagine sulle spese delle famiglie: microdati ad uso pubblico",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "家庭支出調査:公共用途のマイクロデータ",
+        "summary": ""
+      }
+    },
+    {
+      "id": "26de4f7de6b4cfc6da29d91f",
+      "date": "2026-12-03T17:10:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/borse-europee-poco-mosse-milano-la-peggiore-06-appesantita-da-stellantis-e-banche-0380f925-b4c2-438a-8a83-a968bcafbcfd.html",
+      "source": "RaiNews",
+      "category": "tech",
+      "it": {
+        "title": "Borse europee poco mosse, Milano la peggiore (-0,6%) appesantita da Stellantis e banche",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ",
+        "Stellantis",
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ヨーロッパの証券取引所が低下し、ミラノは最悪(0.6%)でスタランティスと銀行に圧倒",
+        "summary": ""
+      }
+    },
+    {
+      "id": "eecbd2792cd2ed8d1a44d74d",
+      "date": "2026-12-03T16:58:39+00:00",
+      "url": "https://www.vogue.it/article/sfilata-chanel-metiers-dart-2027-dettagli-strabilianti-borse-fiori-di-vetro-e-set-calcio",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Alla sfilata Chanel Metiers d'Art 2027 dettagli strabilianti, anche fiori di vetro e set da calcio chic",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "Chanel Metiers d'Art 2027のパレードで驚くべき詳細、ガラスの花やシックサッカーセットも含まれています。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "0490424449cfe68940fdf1a4",
+      "date": "2026-12-03T16:38:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/consorzio-suonatori-indipendenti-in-tour-giovanni-lindo-ferretti-il-palco-dei-csi-mi-e-facile-099de33c-a354-4c22-a4ef-d75b02e08593.html",
+      "source": "RaiNews",
+      "category": "travel",
+      "it": {
+        "title": "Consorzio Suonatori Indipendenti in tour, Giovanni Lindo Ferretti: \"Il palco dei CSI mi è facile\"",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "独立演奏者コンソーシアムツアー、ジョヴァン・リンド・フェレティ「CSIの舞台は私にとって簡単だ」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "9af78d85bad1bbf9fb5310ca",
+      "date": "2026-12-03T16:25:39+00:00",
+      "url": "https://www.vogue.it/article/virginia-burlina-biografia-completa",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Chi è Virginia Burlina, la nuova direttrice creativa di Alexander McQueen",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "バージニア・バーリナ、アレクサンダー・マクウィンのクリエイティブディレクター",
+        "summary": ""
+      }
+    },
+    {
+      "id": "17494e03b129d115d8f798ff",
+      "date": "2026-12-03T16:15:54+00:00",
+      "url": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/previsioni-bilanci-2026-cantine-italiane",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "“Vino, niente illusioni: indietro non si torna”. Le previsioni 2027 di quattro top manager",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "「来て、幻想はない:後ろには戻ってこない」4つのトップマネージャーの2027予測",
+        "summary": ""
+      }
+    },
+    {
+      "id": "e89fa6e6a832c54810d5d058",
+      "date": "2026-12-03T14:54:02+00:00",
+      "url": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/cammini-abbazia-franciacorta",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Alla scoperta di chiostri, vini e vigneti: in Franciacorta nasce Cammini d’Abbazia",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "井戸、ワインとワインの発見:フランシアコルタで生まれたアバジアの道",
+        "summary": ""
+      }
+    },
+    {
+      "id": "de3b1afe5a14e1390aeea777",
+      "date": "2026-12-03T14:33:37+00:00",
+      "url": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/brunello-montalcino-intervista-tommaso-squarcia-castello-tricerchi",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "“Benvenuto Brunello rischia di essere zoppo senza i big: c’è bisogno di tutti”. Parla il vignaiolo millennial di Montalcino",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "「ブリュネロはビッグなしでスープになる可能性があります:誰もが必要です」 モンタルチーノのミレニアムワイン",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5c96e9fc7c1f0fa06cbcaaa0",
+      "date": "2026-12-03T13:51:59+00:00",
+      "url": "https://www.istat.it/notizia/nuove-modalita-di-accesso-alla-classificazione-ateco",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Nuove modalità di accesso alla classificazione ATECO",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ATECO分類への新たなアクセス方法",
+        "summary": ""
+      }
+    },
+    {
       "id": "d4310c9f39a5c2f71bde2efc",
       "date": "2026-12-02T21:34:06+00:00",
       "url": "https://www.rainews.it/rubriche/world24/video/2026/12/World24-del-02122026-d32ffde3-14ba-487b-b8c0-062804052d22.html",
