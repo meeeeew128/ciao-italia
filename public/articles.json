@@ -1,6 +1,556 @@
 {
   "articles": [
     {
+      "id": "614cd6930a6b90a36693ccbf",
+      "date": "2026-12-05T07:33:43+00:00",
+      "url": "https://cinecittanews.it/afrodite-shorts-si-conclude-con-il-corto-di-francesca-comencini",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Afrodite Shorts si conclude con il corto di Francesca Comencini",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ",
+        "cortometraggi"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "アフロディテ・ショートズがフランシスカ・コメンチーニの短編で終了",
+        "summary": ""
+      }
+    },
+    {
+      "id": "9c7dab27a9723a0df981838d",
+      "date": "2026-12-05T08:06:00+01:00",
+      "url": "https://www.repubblica.it/green-and-blue/2026/12/05/news/valle_limosa_davide_aldi_veterinario_uccelli_migratori-425773570",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Valle Limosa, l’oasi creata da un veterinario per gli uccelli migratori",
+        "summary": "Davide Aldi ha comperato da solo un terreno nel Mantovano sottraendolo al cemento: una zona umida per accogliere le specie migratorie. “La più grande sorpresa è stata la nidificazione…",
+        "detail": "Davide Aldi ha comperato da solo un terreno nel Mantovano sottraendolo al cemento: una zona umida per accogliere le specie migratorie. “La più grande sorpresa è stata la nidificazione della marzaiola, un’anatra che sverna a sud del Sahara, un evento raro in Italia”"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "リモサ谷、移民鳥のための獣医によって作られたオアシス",
+        "summary": "デイヴィッド・アルディはマンタバノで土地を購入し、それをコンテンツに渡した:移民の種を受け入れるための湿地。",
+        "detail": "デイヴィッド・アルディは、マントバノで土地を購入し、それをコンテンツに置き換えました:移民の種を受け入れるための湿地です. 「最大の驚きは、マルザイオラの巣立ち、サハラ南部に広がるアナトラであり、イタリアでは珍しいイベントでした」"
+      }
+    },
+    {
+      "id": "a2a7da65fef0e43c523c545b",
+      "date": "2026-12-05T07:05:33+00:00",
+      "url": "https://www.rainews.it/video/2026/12/cina-auto-ferme-allimbocco-della-galleria-di-jikeng-dopo-il-rogo-9c3f7913-b682-4524-83b0-d63686c2b29a.html",
+      "source": "RaiNews",
+      "category": "art",
+      "it": {
+        "title": "Cina, auto ferme all'imbocco della galleria di Jikeng dopo il rogo",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "中国、ジケンギャラリーで車を止め",
+        "summary": ""
+      }
+    },
+    {
+      "id": "0b81fcc360ac782acf7b44ba",
+      "date": "2026-12-05T07:05:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/sarov-dove-nacque-la-bomba-atomica-sovietica-ed-e-avvenuto-il-misterioso-incidente-il-giallo-f9219f77-f493-49d5-8a12-265b34a30926.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Sarov, dove nacque la bomba atomica sovietica ed è avvenuto il misterioso incidente",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ソビエトの原子爆弾が発生し、神秘的な事故が起こった。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "69357f1dc64dd43f59f951c8",
+      "date": "2026-12-05T06:48:00+00:00",
+      "url": "https://www.rainews.it/photogallery/2026/12/fotorassegna-stampa-le-prime-pagine-dei-quotidiani-di-sabato-5-dicembre-02fc2b30-7626-4834-8e76-d8e40f47462a.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Fotorassegna stampa, le prime pagine dei quotidiani di sabato 5 dicembre",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "12月5日(土曜日)の新聞記事一覧",
+        "summary": ""
+      }
+    },
+    {
+      "id": "034d2f5abefa6f5120b5d2b1",
+      "date": "2026-12-05T06:41:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/stoccolma-si-illumina-per-il-nobel-arte-nel-buio-invernale-c75ab413-28a2-4eb6-9d6f-affca4ca73ee.html",
+      "source": "RaiNews",
+      "category": "art",
+      "it": {
+        "title": "Stoccolma si illumina per il Nobel: arte nel buio invernale",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ノーベル賞:冬の暗闇における芸術",
+        "summary": ""
+      }
+    },
+    {
+      "id": "234910e3f8163b1a5969b87f",
+      "date": "2026-12-05T05:45:00+00:00",
+      "url": "https://www.vogue.it/article/carrie-bradshaw-look-invernali-sex-and-the-city",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Carrie Bradshaw i look invernali da replicare per essere cool al freddo",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "Carrie Bradshaw 冬の見た目は、冷たいにクールになるために反応する",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6ed7aead46b31ce8746b51bf",
+      "date": "2026-12-05T05:38:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/acn-invita-a-rafforzare-i-sistemi-digitali-protetti-dalla-crittografia-e8e4f5f8-3be4-4d1e-8b96-a5d24afd407d.html",
+      "source": "RaiNews",
+      "category": "tech",
+      "it": {
+        "title": "ACN invita a rafforzare i sistemi digitali protetti dalla crittografia",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ",
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ACNは、暗号化から保護されたデジタルシステムを強化するよう呼びかけている。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "bee1e038f62c850cb23faf30",
+      "date": "2026-12-05T05:30:00+00:00",
+      "url": "https://www.vogue.it/oroscopo/article/oroscopo-oggi-toro",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Oroscopo di oggi del Toro: cosa ti riservano le stelle?",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "今日の星座「星は何を守っているの?」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "4f3bb56b3b08678d517dd469",
+      "date": "2026-12-05T05:30:00+00:00",
+      "url": "https://www.vogue.it/oroscopo/article/oroscopo-oggi-gemelli",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Oroscopo di oggi dei Gemelli: cosa ti riservano le stelle?",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "今日の双子のホロスコープ:星は何を保有していますか?",
+        "summary": ""
+      }
+    },
+    {
+      "id": "7bfb0d3b80978cb9340bc09d",
+      "date": "2026-12-05T05:30:00+00:00",
+      "url": "https://www.vogue.it/gallery/matrimonio-ad-arezzo-frida-dahl-abito-da-sposa-scultura-bottega-veneta",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Matrimonio ad Arezzo. Un sogno: tra gli abiti da sposa una scultura Bottega Veneta",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "アレッツォの結婚式 夢:花嫁の服の中にはボテガ・ヴェネタの彫刻",
+        "summary": ""
+      }
+    },
+    {
+      "id": "4b472c24ff422720b207d1a4",
+      "date": "2026-12-05T05:00:00+01:00",
+      "url": "https://www.repubblica.it/economia/2026/12/05/news/immacolata_ponte_sulla_neve_prezzi_hotel-425773226",
+      "source": "la Repubblica",
+      "category": "news",
+      "it": {
+        "title": "Immacolata, ponte sulla neve ma prezzi bollenti: hotel più cari del 20%",
+        "summary": "L’indagine dell’osservatorio Snowit rileva invece aumenti più contenuti per gli skipass.",
+        "detail": "L’indagine dell’osservatorio Snowit rileva invece aumenti più contenuti per gli skipass. Forti differenze anche tra località: oltre mille euro tra Bardonecchia e Ortisei"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "スノー・ブリッジ、雪の上の橋ですが、価格は低い:ホテルが20%高くなる",
+        "summary": "Snowit Observatoryの調査では、スカイパスの増加が示されている。",
+        "detail": "スノイット観測所の調査では、船乗りへの増加がさらに大きくなります。"
+      }
+    },
+    {
+      "id": "0e61b6d9e6a56a5936b666e2",
+      "date": "2026-12-05T03:00:00+01:00",
+      "url": "https://www.repubblica.it/economia/diritti-e-consumi/fisco/2026/12/05/news/rottamazione_ultima_chiamata_per_le_rate_scadute_a_novembre_termini_di_pagamento_e_decadenza-425773232",
+      "source": "la Repubblica",
+      "category": "news",
+      "it": {
+        "title": "Rottamazione, ultima chiamata per le rate scadute a novembre. Termini di pagamento e decadenza",
+        "summary": "Il 7 dicembre è infatti il termine consentito per poter considerare il versamento in regola applicando i cinque giorni di tolleranza previsti dalla legge a cui si aggiunge l'ulteriore…",
+        "detail": "Il 7 dicembre è infatti il termine consentito per poter considerare il versamento in regola applicando i cinque giorni di tolleranza previsti dalla legge a cui si aggiunge l'ulteriore slittamento dovuto ai giorni festivi"
+      },
+      "tags": [
+        "diritti"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "平成30年11月 最終期限の支払いと終了期限",
+        "summary": "12月7日は、法律で定められた5日間の許容期間を適用して支払いを検討するための許可された期限です。",
+        "detail": "12月7日は、法律で定められた5日間の許容期間を適用し、休日による追加スライドを加えることによって支払いを検討することが可能な期限です。"
+      }
+    },
+    {
+      "id": "67e0d9ddcf2ce2b278da11bb",
+      "date": "2026-12-05T00:50:03+00:00",
+      "url": "https://www.rainews.it/rubriche/tv7/video/2026/12/Tv7---Puntata-del-04122026-82b5c197-36c4-4809-bd33-bc414cb5d052.html",
+      "source": "RaiNews",
+      "category": "design",
+      "it": {
+        "title": "Tv7 - Puntata del 04/12/2026",
+        "summary": ""
+      },
+      "tags": [
+        "Stellantis"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "TV7 - 投稿日 04/12/2026",
+        "summary": ""
+      }
+    },
+    {
+      "id": "64fc0f9a2c6d0c3dbe3d0422",
+      "date": "2026-12-05T01:00:00+01:00",
+      "url": "https://www.repubblica.it/economia/2026/12/05/news/artex_ia_hacker_anthropic_openai-425773474",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Allarme su Artex: l’IA che difendeva le reti ora attacca le aziende",
+        "summary": "La preoccupazione del dg dell’Agenzia per la cybersicurezza.",
+        "detail": "La preoccupazione del dg dell’Agenzia per la cybersicurezza. E intanto Bruxelles apre un’indagine su Anthropic e OpenAI"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "アーテックスの警告:ネットワークを守るAIが企業を攻撃",
+        "summary": "サイバーセキュリティ局の関心事。",
+        "detail": "サイバーセキュリティ機関(Cybersecurity Agency)の議長が懸念し、ブリュッセルはAnthropicとOpenAIに関する調査を開始した。"
+      }
+    },
+    {
+      "id": "93b5280f4031d6a59d99abc0",
+      "date": "2026-12-05T00:05:00+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/05/news/serenella_sala_rendere_sicure_le_sostanze_e_sostenibili_i_prodotti_fin_dalla_progettazione_beautiful_minds-425768746",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Serenella Sala: rendere sicure le sostanze e sostenibili i prodotti, fin dalla progettazione",
+        "summary": "Al Joint Research Centre della Commissione europea, sul Lago Maggiore a Ispra, la scienziata milanese guida l'unità dedicata a filiere sostenibili e bioeconomia.",
+        "detail": "Al Joint Research Centre della Commissione europea, sul Lago Maggiore a Ispra, la scienziata milanese guida l'unità dedicata a filiere sostenibili e bioeconomia. Partita col desiderio di fare il medico, è diventata una leader come “medico dell’ambiente”, tra sostenibilità ed..."
+      },
+      "tags": [
+        "sostenibilità"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "Serenella Sala:設計から物質を安全にし、製品を持続可能にする",
+        "summary": "ヨーロッパ委員会の共同研究センター(Joint Research Centre)で、ミラノの科学者は、持続可能な分野とバイオ経済に専念するユニットを率いています。",
+        "detail": "ヨーロッパ委員会の共同研究センター(Joint Research Centre)で、イスプラ湖にあるミラノの科学者は、持続可能な分野とバイオ経済に専念するユニットを率いています。"
+      }
+    },
+    {
+      "id": "3c5c5a4194e1120179342fc5",
+      "date": "2026-12-04T22:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/design/2026/12/jean-blanchaert-galleria-milano-illustrazioni-mostra-varese",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "La galleria di Milano che da 70 anni promuove arti decorative e alto artigianato (e il suo geniale gallerista Jean Blanchaert)",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ミラノのギャラリーは70年間、装飾芸術と高工芸を促進してきました(そしてその天才ギャレーリストジャン・ブランチャート)",
+        "summary": ""
+      }
+    },
+    {
+      "id": "9400c601bf9ad502777f6e0c",
+      "date": "2026-12-04T21:00:00+00:00",
+      "url": "https://www.artribune.com/arti-performative/cinema/2026/12/isabelle-huppert-nuovo-film-vampiri-blood-countess",
+      "source": "Artribune",
+      "category": "cinema",
+      "it": {
+        "title": "L’attrice Isabelle Huppert dai vampiri a Dario Argento: l’irresistibile richiamo dell’horror",
+        "summary": ""
+      },
+      "tags": [
+        "Torino",
+        "トリノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "女優のイザベル・ハッペルトがヴァンパイアからダリオ・アルゲントへ:恐ろしさの不可逆的な呼びかけ",
+        "summary": ""
+      }
+    },
+    {
+      "id": "2435e795c3addbb2e93558dc",
+      "date": "2026-12-04T20:30:59+00:00",
+      "url": "https://cinecittanews.it/black-panther-award-2026-a-josephine-di-beth-de-araujo",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Black Panther Award 2026 a ‘Josephine’ di Beth de Araújo",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ブラックパンサー賞2026『ジョセフィン』Beth de Araújo",
+        "summary": ""
+      }
+    },
+    {
+      "id": "a061723845f48617e4cc2f7b",
+      "date": "2026-12-04T20:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/2026/12/mr-chance-nuovo-spazio-roma-giacomo-spinelli",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "A Roma il mitico Folkstudio dove si esibivano i cantautori diventa una galleria con residenze d’artista",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ローマでは、歌手たちが演奏していた神話のフォルクストゥーディオが芸術家の居住地を持つギャラリーになる。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "18f9b4c25c043212a4b73c1b",
+      "date": "2026-12-04T19:00:00+01:00",
+      "url": "https://www.repubblica.it/economia/2026/12/04/news/condono_pratiche_dipendenti_comuni_arretrati-425773076",
+      "source": "la Repubblica",
+      "category": "design",
+      "it": {
+        "title": "Condono: migliaia di pratiche, pochi dipendenti. Da Roma a Bari, Comuni sommersi dagli arretrati",
+        "summary": "La Fp Cgil: “Architetti e ingegneri le professionalità più difficili da assumere e trattenere per gli enti locali”"
+      },
+      "tags": [
+        "Roma",
+        "ローマ",
+        "Bari",
+        "バーリ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "彼らは何千人もの実践者、数少ない従業員を非難し、ローマからバリまで、コミュニティは退職した。",
+        "summary": "Fp Cgil:「建築家やエンジニアは、地元の機関にとって採用し、維持するのに最も困難な職業」"
+      }
+    },
+    {
+      "id": "c06e56c58df7aff3392270db",
+      "date": "2026-12-04T17:58:07+00:00",
+      "url": "https://cinecittanews.it/apa-verdiana-bixio-e-paola-lucisano-nominate-nel-cda-di-apa-service",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Verdiana Bixio e Paola Lucisano nominate nel CdA di APA Service",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ヴェルディアナ・ビクシオとパオラ・ルキサンが、APAサービスのCdAにノミネート",
+        "summary": ""
+      }
+    },
+    {
+      "id": "e4788454c47fb6d9d74d1006",
+      "date": "2026-12-04T17:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/new-media/2026/12/meme-ai-maximalism",
+      "source": "Artribune",
+      "category": "tech",
+      "it": {
+        "title": "Cosa sono questi meme iper-barocchi che prendono in giro l’intelligenza artificiale?",
+        "summary": ""
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "人工知能を巻き込むこれらのハイパーバロックのメームは何ですか?",
+        "summary": ""
+      }
+    },
+    {
+      "id": "a910d9513351fa7f5e796042",
+      "date": "2026-12-04T15:04:24+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/storie/snapdragon-gioco-natale-inglese-uvetta-brandy",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Quando a Natale gli inglesi si divertivano a mangiare uvetta in fiamme",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "クリスマスには、イギリス人が花火でウベットを食べるのを楽しんでいた。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "2df00cdcb2b5f04676639357",
+      "date": "2026-12-04T15:01:13+00:00",
+      "url": "https://www.gamberorosso.it/notizie/attualita/agricoltura-italiana-lavoratori-stranieri-aglio-rosso-proceno",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "I figli hanno scelto altri mestieri. Lei insegna a un ragazzo del Bangladesh a coltivare l’aglio di Proceno",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "子どもたちは他の職業を選び、彼女はバングラデシュの男の子にプロセノの ⁇ を育てることを教える",
+        "summary": ""
+      }
+    },
+    {
+      "id": "9b6acaa1fa330de6390b5e28",
+      "date": "2026-12-04T14:49:53+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/storie/pasta-mista-napoletana-storia-origini-munnezzaglia",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Un tempo si vendeva a prezzo ridotto alle famiglie povere. Come è nata la pasta mista napoletana",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "かつては、貧しい家庭に低価格で売られていたが、ナポレタンの混合パスタが生まれた。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5d951309d5cc8fc792358f80",
+      "date": "2026-12-04T14:42:44+00:00",
+      "url": "https://www.gamberorosso.it/notizie/attualita/dai-broccoli-di-bush-alla-nutella-di-salvini-come-i-politici-usano-il-cibo-per-fare-propaganda",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Dai broccoli di Bush alla Nutella di Salvini. Come i politici usano il cibo per fare propaganda",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ブッシュ・ブロッコルからサルヴィーニ・ヌテラまで、政治家が宣伝するために食べ物をどのように使うか",
+        "summary": ""
+      }
+    },
+    {
+      "id": "52d29de106faa1739de06655",
+      "date": "2026-12-04T13:50:00+00:00",
+      "url": "https://www.istat.it/concorso-o-selezione/concorso-pubblico-a-54-posti-di-ricercatore-di-iii-livello-professionale-a-tempo-indeterminato-cod-ric-iii-2025",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Concorso pubblico a 54 posti di ricercatore di III livello professionale a tempo indeterminato (cod",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "公務員 54名の無期限の職業レベルの研究者(コード)",
+        "summary": ""
+      }
+    },
+    {
+      "id": "9109bece5c6db039c58991cd",
+      "date": "2026-12-04T11:15:16+00:00",
+      "url": "https://www.istat.it/evento/fifth-workshop-on-methodologies-for-official-statistics",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Fifth Workshop on Methodologies for Official Statistics",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "第5回公式統計のための方法論ワークショップ",
+        "summary": ""
+      }
+    },
+    {
+      "id": "eb9965718940c1bb54f0dbc7",
+      "date": "2026-12-04T11:00:57+00:00",
+      "url": "https://www.istat.it/comunicato-stampa/tv-radio-e-informazione-anni-2024-2025",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Tv, radio e informazione – Anni 2024-2025",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "テレビ・ラジオ・情報 - 2024年～2025年",
+        "summary": ""
+      }
+    },
+    {
       "id": "e1e4088a47ffc844342952c5",
       "date": "2026-12-04T01:00:00+01:00",
       "url": "https://www.repubblica.it/economia/2026/12/04/news/crittografia_ia_chat_conti_sistemi_informatici-425770558",
