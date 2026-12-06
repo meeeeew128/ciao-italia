@@ -1,6 +1,557 @@
 {
   "articles": [
     {
+      "id": "9f9f079b6dd81f05e0419016",
+      "date": "2026-12-06T08:17:03+01:00",
+      "url": "https://www.repubblica.it/economia/diritti-e-consumi/diritti-consumatori/domande-e-risposte/2026/12/06/news/difficolta_ad_avere_un_conteggio_estintivo_per_finanziamento_con_cessione_del_quinto_il_contenzioso-425775887",
+      "source": "la Repubblica",
+      "category": "news",
+      "it": {
+        "title": "Difficoltà ad avere un conteggio estintivo per finanziamento con cessione del quinto: il contenzioso",
+        "summary": "Gentile Redazione di Repubblica, desidero sottoporre alla vostra attenzione una vicenda personale che ritengo possa interessare numerosi cittadini e risparmiatori italiani."
+      },
+      "tags": [
+        "diritti"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "第5条 資金調達の手数料を取得する難しさ:議論",
+        "summary": "親愛なる共和国編集部、私は多くのイタリアの市民や貯蓄者に興味をもたらすことができると考える個人的な問題をあなたの注意に置くことを望んでいます。"
+      }
+    },
+    {
+      "id": "767e8260fffb5095f34fbde7",
+      "date": "2026-12-06T08:15:27+01:00",
+      "url": "https://bologna.repubblica.it/cronaca/2026/12/06/news/teatro_carcere_nordio_intervista_paolo_billi-425775877",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Billi, regista del teatro in carcere: “C’è un’umanità forte, da Nordio sconcertanti luoghi comuni”",
+        "summary": "Da quasi 30 anni l’attore e drammaturgo propone laboratori con i detenuti, l’ultimo lavoro con la Compagnia delle Sibilline, che si è formata alla Dozza, è “Crudeltà” di Artaud che…",
+        "detail": "Da quasi 30 anni l’attore e drammaturgo propone laboratori con i detenuti, l’ultimo lavoro con la Compagnia delle Sibilline, che si è formata alla Dozza, è “Crudeltà” di Artaud che sarà presentato il 9 dicembre"
+      },
+      "tags": [
+        "lavoro"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "刑務所の劇場監督であるビリ「人類は強い、ノルディオから混乱する共通の場所がある」",
+        "summary": "ほぼ30年間、俳優とドラマ作家が拘束者との研究室を提案し、最後の仕事はSibilline Companyで、Dozzaに形成され、Artaudの「Crudeltà」です。",
+        "detail": "ほぼ30年間、俳優とドラマ作家は拘束者との実験室を提案し、最後の仕事はSibilline Companyで、Dozzaに形成され、12月9日に発表されるArtaudの「Crudeltà」です。"
+      }
+    },
+    {
+      "id": "0a9dac193343614d0676ccd2",
+      "date": "2026-12-06T07:00:00+00:00",
+      "url": "https://www.vogue.it/article/cotswolds-guida-viaggio-campagna-inglese",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Cotswolds, guida al viaggio nella campagna inglese: itinerario tra borghi da film, cottage da favola, castelli e afternoon tea",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "Cotswolds, イギリスのキャンパスでの旅行ガイド:映画の都市、ファッションハウス、城と午後の茶の間のルート",
+        "summary": ""
+      }
+    },
+    {
+      "id": "aa1e9e17e0e1e630a89e2f56",
+      "date": "2026-12-06T06:54:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/meghan-markle-a-sorpresa-a-roma-il-pranzo-della-duchessa-in-unosteria-e-le-foto-con-i-clienti-3b10b706-2943-4a05-b2c3-763937911352.html",
+      "source": "RaiNews",
+      "category": "travel",
+      "it": {
+        "title": "Meghan Markle a sorpresa a Roma. Il pranzo in una storica trattoria e le foto con i clienti",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "メーガン・マークルはローマで驚き、歴史的なトレクトリアでのランチと顧客との写真",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6128566b83b402a8155edfc8",
+      "date": "2026-12-06T06:46:00+00:00",
+      "url": "https://www.rainews.it/maratona/2026/12/wsj-usa-indagano-sullipotesi-che-sia-stato-il-fuoco-amico-ad-abbattere-lf-16-084506c5-b45a-4960-a65d-2d84a7a3b2f1.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Netanyahu, colpito capo ala militare di Hamas. Sei deputati lasciano Bennett e passano a Eisenkot",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ネタニヤフ、ハマスの軍事部長に襲われ、6人の議員がベネットを去り、アイゼンコットへ移住",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6a2d1f3bbd38173ff40f1a24",
+      "date": "2026-12-06T06:38:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/caso-garlasco-dna-e-dati-nascosti-le-ombre-sul-reparto-deccellenza-dei-carabinieri-omicidio-di-chiara-poggi-omicidio-di-chiara-poggi--edaef5df-d1fb-4b86-9871-5e98812c470b.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Garlasco, consulente Stasi: \"Gli costruirono sopra un disegno da criminale che non meritava\"",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ガラスコ、コンサルタント・スタッシー:「彼らはそれにふさわしくない犯罪者の絵を描いた」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "9fb26214e9b25d0c49eac20c",
+      "date": "2026-12-06T06:35:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/aurora-ramazzotti-in-lacrime-a-ballando-papa-eros-e-mamma-michelle-a-sorpresa-fieri-di-te-fc68fc0f-31f1-473f-bd20-26e7360f3cc5.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Aurora Ramazzotti in lacrime a Ballando, papà Eros con mamma Michelle a sorpresa: \"Fiero di te\"",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "バランドで涙を流すアウロラ・ラマゾッティ、父親エロスと母親ミシェルは驚き、「あなたに誇りを持っている」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "ca58fef36fd03a039ee3d367",
+      "date": "2026-12-06T06:24:00+00:00",
+      "url": "https://www.rainews.it/photogallery/2026/12/fotorassegna-stampa-le-prime-pagine-dei-quotidiani-di-domenica-6-dicembre-2fd61f68-e042-49fb-bee9-c8ac0a58c462.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Fotorassegna stampa, le prime pagine dei quotidiani di domenica 6 dicembre",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "12月6日 日曜日の新聞の最初のページ",
+        "summary": ""
+      }
+    },
+    {
+      "id": "2e1fb05cc31b9b785fbafbcd",
+      "date": "2026-12-06T06:00:00+00:00",
+      "url": "https://www.vogue.it/article/beverly-pepper-scultrice-americana-in-italia",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Beverly Pepper, l'artista americana che ha rivoluzionato la scultura monumentale dall'Italia",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ビーリー・ペッパー、イタリアのモニュメント彫刻を革命させたアメリカ人アーティスト",
+        "summary": ""
+      }
+    },
+    {
+      "id": "840281a1dd7d65b486968df4",
+      "date": "2026-12-06T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/dieta-digiuno-intermittente-come-funziona-schema-benefici-esperienze-pareri",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Digiuno intermittente: come funziona, un'esperienza personale",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "断食:どのように機能するか、個人的な体験",
+        "summary": ""
+      }
+    },
+    {
+      "id": "8567e97ffe0d1ed218c0e3a9",
+      "date": "2026-12-06T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/rubino-pietra-origine-storia-valore",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Il rubino, la pietra più (dura e) affascinante del mondo del gioiello. Dalle Mille e una notte ai jewelry look più celebri con la gemma rosso vermiglio",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "宝石の世界で最も魅力的な(硬い)石であるルービンから、ピンクの赤い宝石で最も有名な宝石に1000と1泊まで",
+        "summary": ""
+      }
+    },
+    {
+      "id": "001f7f74d7b92b74aab740b8",
+      "date": "2026-12-06T05:30:00+00:00",
+      "url": "https://www.vogue.it/oroscopo/article/oroscopo-oggi-acquario",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Oroscopo di oggi dell'Acquario: cosa ti riservano le stelle?",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "今日の水族館ホロスコープ:星は何を保有していますか?",
+        "summary": ""
+      }
+    },
+    {
+      "id": "8c28fcdf44987b5b2ca313ce",
+      "date": "2026-12-06T01:00:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/06/news/previsioni_meteo_freddo_e_venti_da_nord-est_in_arrivo_tra_oggi_e_domani-425775482",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Previsioni meteo, freddo e venti da Nord-Est in arrivo tra oggi e domani",
+        "summary": "Una maggiore variabilità interesserà il medio-basso Adriatico e il Sud, con isolati piovaschi tra la bassa Calabria e la Sicilia orientale"
+      },
+      "tags": [
+        "Sicilia",
+        "シチリア"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "今日と明日の間に北東からの天気予報、寒さと風が来る",
+        "summary": "より大きな多様性は、中低アドリアと南に影響を与え、下カラブリアと東シチリアの間の雨隔離"
+      }
+    },
+    {
+      "id": "0c8100d3615c28df480b69c0",
+      "date": "2026-12-06T01:00:00+01:00",
+      "url": "https://milano.repubblica.it/cronaca/2026/12/06/news/genetista_ugo_ricci_consulente_stasi_garlasco_intervista_errori_smontato_accuse-425775499",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Ugo Ricci, il genetista consulente di Stasi: “Errori evidenti, così ho smontato quelle accuse”",
+        "summary": "L’autore della consulenza che evidenzia 15 anomalie nelle analisi dei Ris del 2007: “Marino si rese conto di un errore: scrivere che c’era il sangue di Chiara Poggi sul pedale.",
+        "detail": "L’autore della consulenza che evidenzia 15 anomalie nelle analisi dei Ris del 2007: “Marino si rese conto di un errore: scrivere che c’era il sangue di Chiara Poggi sul pedale. Non c’era. E nemmeno dna. Questo n on si giustifica”"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "Ugo Ricci、Stasiの遺伝子コンサルタント:「明らかな誤り、私はこれらの告発を解消した」",
+        "summary": "2007年のリス分析で15の異常を明らかにしたコンサルティングの著者は、「マリノは一つの誤りに気づいた:ペダルの上でクリア・ポギの血があったと書く。",
+        "detail": "2007年のリス分析で15の異常を明らかにするコンサルティングの著者は、「マリノは1つのミスを認識しました:ペダルの上でChiara Poggiの血があったと書く。"
+      }
+    },
+    {
+      "id": "c92a2822aa3860dd2a17e261",
+      "date": "2026-12-06T01:00:00+01:00",
+      "url": "https://milano.repubblica.it/cronaca/2026/12/06/news/generale_luciano_garofano_caduta_scena_crimine_passerelle_tv_garlasco-425775560",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Dalla scena del crimine alle passerelle in tv: la caduta del generale Garofano",
+        "summary": "I grandi delitti, la notorietà e poi le consulenze.",
+        "detail": "I grandi delitti, la notorietà e poi le consulenze. Come quella per Sempio che aveva scagionato qualche anno prima"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "犯罪の舞台からテレビの通路まで:ガロファノ将軍の落下",
+        "summary": "偉大な犯罪、有名さ、そしてそれからアドバイス。",
+        "detail": "何年か前から知り合い、知り合った人たちと同様に、数年前のスパイロット・シンガポールのように"
+      }
+    },
+    {
+      "id": "e9c6e8ad62b4211828fcd407",
+      "date": "2026-12-06T01:00:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2026/12/06/news/bambino_gesu_avro_cura_di_te_ubriachi_12_anni-425775358",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "\"Al Pronto soccorso del Bambino Gesù dodicenni intossicati dall’alcol. I ragazzi hanno bisogno di aiuto”",
+        "summary": "Il responsabile Sebastian Cristaldi: “Sono raddoppiate le consulenze psichiatriche, passate da 800 a 1.800”"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "イエス・キリストの救いには、アルコール中毒で12歳の少年が助けを必要としている。",
+        "summary": "セバスチャン・クリスタルディ(Sebastian Cristaldi)長官は、「精神科のアドバイスは800から1800に増加した」と述べた。"
+      }
+    },
+    {
+      "id": "9d09dbce9b050b96f7c7b9f0",
+      "date": "2026-12-05T22:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/2026/12/restauro-aperto-tela-guercino-chiesa-santa-maria-assunta",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "A Forlì si può vedere come si restaura un Guercino. Il cantiere è aperto al pubblico",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "オリジナルタイトル: Forlì you can see how a Guercino is restored. The building is open to the public",
+        "summary": ""
+      }
+    },
+    {
+      "id": "196e2a38491890c71b62c12c",
+      "date": "2026-12-05T21:09:58+01:00",
+      "url": "https://www.repubblica.it/politica/2026/12/05/news/ia_cybersicurezza_autorita_allarme_italia_sistemi_protezione-425774027",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "IA, ministeri sotto attacco, allarme della cybersicurezza: “Rafforzate le protezioni”",
+        "summary": "Nei giorni scorsi colpiti alcuni server istituzionali.",
+        "detail": "Nei giorni scorsi colpiti alcuni server istituzionali. L’Acn avvisa uffici pubblici e aziende per i dati in pericolo: “Transizione rapida a crittografia più efficace”"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "サイバーセキュリティに関する警告、「保護を強化する」",
+        "summary": "過去数日間、いくつかのサーバーが攻撃されました。",
+        "detail": "過去数日間、いくつかの機関のサーバーが衝撃を受けた。Acnは危険なデータに関する公務員や企業に警告しています: 「より効率的な暗号化への迅速な移行」"
+      }
+    },
+    {
+      "id": "68d629bf7e03e42e697e186e",
+      "date": "2026-12-05T18:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/giuseppe-caccavale-torino",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "A Torino un artista si è messo a dialogare con le opere dimenticate della Galleria d’Arte Moderna",
+        "summary": ""
+      },
+      "tags": [
+        "Torino",
+        "トリノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "トリノでアーティストが、現代美術館の忘れられた作品と対話し始めた。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "529df78321aa101051ae9c1e",
+      "date": "2026-12-05T17:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/nathalie-djurberg-hans-berg-milano",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "I desideri umani e una natura incantata si incontrano in una mostra a Milano",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "人間の欲望と魅力的な自然がミラノの展覧会で出会う",
+        "summary": ""
+      }
+    },
+    {
+      "id": "09a56022c65de24702d0926a",
+      "date": "2026-12-05T16:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/2026/12/patrick-tuttofuoco-onement-vernante-installazione",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "“Trasformare un’eredità del passato in nuova presenza”. Intervista a Patrick Tuttofuoco sulla sua nuova opera pubblica",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "「過去の遺産を新しい存在に変える」 パトリック・トゥトフーコへのインタビュー",
+        "summary": ""
+      }
+    },
+    {
+      "id": "e54f150721b0bcb17e3b5c84",
+      "date": "2026-12-05T15:09:06+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/storie/milano-antichi-piatti-dimenticati-storia-cucina-milanese",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Un tempo a Milano si facevano le lasagne con burro e cannella. I piatti dimenticati della città",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "かつてミラノでは、ブドウとカネラでラザニーを作っていた。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "d9fde797150dcd8886f09f1a",
+      "date": "2026-12-05T13:27:43+00:00",
+      "url": "https://cinecittanews.it/tarkovskij-40-a-roma-due-giornate-dedicate-al-periodo-italiano-del-regista",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Tarkovskij 40, a Roma due giornate dedicate al periodo italiano del regista",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "タルコフスキー40、ローマでイタリアの監督時代に2日間",
+        "summary": ""
+      }
+    },
+    {
+      "id": "e6945c37a4f302c2f647d9c3",
+      "date": "2026-12-05T13:15:01+00:00",
+      "url": "https://cinecittanews.it/inland-empire-ventanni-nel-labirinto-digitale-di-david-lynch",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "‘Inland Empire’, vent’anni nel labirinto digitale di David Lynch",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "『インランド・エンパイア』デヴィッド・リンチのデジタルラビリントで20年",
+        "summary": ""
+      }
+    },
+    {
+      "id": "11eccf47432ad528311501e5",
+      "date": "2026-12-05T12:08:52+00:00",
+      "url": "https://cinecittanews.it/oriana-racconta-oriana-al-via-la-mostra-a-palazzo-reale",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Oriana racconta Oriana: al via la mostra a Palazzo Reale",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "オリヤナは「王宮の展覧会」に向かう",
+        "summary": ""
+      }
+    },
+    {
+      "id": "b5bb39139121dbed28bbf4f8",
+      "date": "2026-12-05T11:58:43+00:00",
+      "url": "https://www.gamberorosso.it/notizie/vino/ciro-cantine-caparra-siciliani-zito-vendemmia-solidarieta",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Si rompe l’impianto di refrigerazione in piena vendemmia. Un’altra cantina corre in aiuto",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "冷蔵庫が破壊され、もう一つの屋根が救出される。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "8c36d4899a58bd946a4dfab4",
+      "date": "2026-12-05T11:09:09+00:00",
+      "url": "https://www.gamberorosso.it/notizie/ristoranti/motelombroso-milano-nicola-bonora-menu-pasta",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Sette portate a 95 euro. Come si mangia in uno dei ristoranti più originali di Milano",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "米国で最もオリジナルなレストランの1つで食べる方法 95ユーロ",
+        "summary": ""
+      }
+    },
+    {
+      "id": "e119aaaf38106f4cb9d7c18e",
+      "date": "2026-12-05T10:03:50+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/storie/lavoro-soglia-sacrificio-rivoluzione-nuova-gastronomia",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Lavorare senza sosta è davvero la misura dell’artigianalità? La nuova gastronomia riscrive le regole del sacrificio",
+        "summary": ""
+      },
+      "tags": [
+        "lavoro"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "無休で働くことは本当に芸術性の基準ですか? 新しい料理は犠牲のルールを記録しています。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "bfab53c02eb1afdaf4983218",
+      "date": "2026-12-05T10:41:30+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/05/news/e-commerce_libri_intelligenza_artificiale_dati_2026-425774125",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "E-commerce, le librerie vincono sull’acquisto online. IA e pirateria danneggiano la manualistica",
+        "summary": "Il 57% del mercato dei libri appartiene ancora al negozio fisico e nell’ultimo anno c’è stato addirittura un incremento.",
+        "detail": "Il 57% del mercato dei libri appartiene ancora al negozio fisico e nell’ultimo anno c’è stato addirittura un incremento. L’allarme, lato editori, è per più regolamentazione e controllo sui dati elaborati da Big Tech"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "電子商取引、図書館がオンラインショッピングに勝ちます。AIと海賊行為はマニュアルを損なう",
+        "summary": "書籍市場の57%はまだ物理店に属しており、過去1年間で増加した。",
+        "detail": "書籍市場の57%はまだ物理店に属しており、過去1年間でさらに増加しました。"
+      }
+    },
+    {
+      "id": "197967763d59aa22cf7c9451",
+      "date": "2026-12-05T09:33:59+01:00",
+      "url": "https://www.repubblica.it/politica/2026/12/05/news/ia_deputati_vademecum_fontana_rischi_cyberattacchi_strafalcioni_leggi-425773970",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Rischi di cyberattacchi e strafalcioni: Fontana invia ai deputati il vademecum sull’IA",
+        "summary": "Il presidente della Camera manda agli eletti le linee guida sull’intelligenza artificiale.",
+        "detail": "Il presidente della Camera manda agli eletti le linee guida sull’intelligenza artificiale. Ma c’è già il software per scrivere leggi ed emendamenti: “Usatelo solo come supporto”"
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "サイバー攻撃のリスクと罰金:フォンタナが国会議員にAIに関するVademecumを送る",
+        "summary": "議会の議長は、人工知能に関する指示を選出者に送る。",
+        "detail": "議会の大統領は選挙に人工知能に関するガイドラインを送りますが、すでに法律や修正案を書くためのソフトウェアがあります: 「それをサポートとしてのみ使用してください」"
+      }
+    },
+    {
       "id": "614cd6930a6b90a36693ccbf",
       "date": "2026-12-05T07:33:43+00:00",
       "url": "https://cinecittanews.it/afrodite-shorts-si-conclude-con-il-corto-di-francesca-comencini",
