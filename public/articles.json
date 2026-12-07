@@ -1,6 +1,558 @@
 {
   "articles": [
     {
+      "id": "d5417c464087eb1f72434a24",
+      "date": "2026-12-07T08:50:18+01:00",
+      "url": "https://www.repubblica.it/spettacoli/cinema/2026/12/06/news/avengers_roma_doomsday_sergio_leone_caracalla-425776611",
+      "source": "la Repubblica",
+      "category": "cinema",
+      "it": {
+        "title": "Avengers, Robert Downey Jr. in versione dottor Destino infiamma Caracalla",
+        "summary": "I fan del blockbuster in sala dal 16 dicembre si riuniscono a Roma.",
+        "detail": "I fan del blockbuster in sala dal 16 dicembre si riuniscono a Roma. I registi Joe e Anthony Russo: “Ci siamo ispirati a Sergio Leone”"
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "アベンジャーズ、ロバート・ダウニー・ジュニア ドクター・デスティーノ インフルエンザ・カラカラ",
+        "summary": "ブロックバスターのファンは12月16日からローマで集まります。",
+        "detail": "ブロックバスターのファンは12月16日からローマで集まります 監督ジョーとアンソニー・ルーソ「私たちはセルジオ・レオンにインスピレーションを与えました」"
+      }
+    },
+    {
+      "id": "9160f55ae51116e3fdce9bb8",
+      "date": "2026-12-07T07:42:24+00:00",
+      "url": "https://www.rainews.it/rubriche/mattina24/video/2026/12/Mattina-24---Puntata-del-07122026-0ac84971-b21e-4830-b3b1-9b19f6d10077.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Mattina 24 - Puntata del 07/12/2026",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "午前24日 - 日付 07/12/2026",
+        "summary": ""
+      }
+    },
+    {
+      "id": "759e6dabf4e7342fb5f2e0d9",
+      "date": "2026-12-07T07:18:00+00:00",
+      "url": "https://www.rainews.it/maratona/2026/12/medio-oriente-guerre-israele-gaza-eisenkot-annuncia-governo-minoranza-emergenza-netanyahu-e-fuori-amici-dei-terroristi-47a60707-fe3b-4417-9d9b-b3bf91678864.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Israele, Eisenkot annuncia il suo governo \"di minoranza e di emergenza\". Netanyahu è fuori",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "イスラエル、アイゼンコットは彼の政府を「少数派と緊急」宣言します。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "346cc9dc22e233b7b9cff5ab",
+      "date": "2026-12-07T07:00:00+00:00",
+      "url": "https://www.vogue.it/article/slam-2026-festival-colonne-sonore-triennale-milano",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Slam 2026, il Festival internazionale delle colonne sonore torna a Milano per farci (ri)scoprire le migliori musiche dei film",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "Slam 2026, ミラノに戻る国際サウンドコラムフェスティバルは、映画の最高の音楽を再発見するために",
+        "summary": ""
+      }
+    },
+    {
+      "id": "26f59068530d324162151383",
+      "date": "2026-12-07T08:00:00+01:00",
+      "url": "https://www.repubblica.it/economia/2026/12/07/news/super_dollaro_ecco_chi_vince_e_chi_perde_a_piazza_affari-425771978",
+      "source": "la Repubblica",
+      "category": "news",
+      "it": {
+        "title": "Super dollaro ecco chi vince e chi perde a Piazza Affari",
+        "summary": "Per Intermonte, tra i maggiori beneficiari di un apprezzamento del biglietto verde ci sono St, Intercos, Prysmian ed Eni"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "スーパードルは誰が勝ち、誰が負ける。",
+        "summary": "インターモンテでは、グリーンチケット賞を受賞する最大の受益者は、St、Intercos、PrysmianおよびEniです。"
+      }
+    },
+    {
+      "id": "dcc4478880f3babf038b71c1",
+      "date": "2026-12-07T06:44:00+00:00",
+      "url": "https://www.rainews.it/maratona/2026/12/guerra-russia-ucraina-zelensky-al-g20-hanno-invitato-putin-e-non-me-kallas-contro-kushner-81cca428-6c7b-4159-978e-416bfc2f8b44.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Zelensky: “Al G20 hanno invitato Putin e non me, Trump cambi approccio”",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ゼレンスキー「G20にはプーチンが招待され、私ではなくトランプ氏がアプローチを変えた」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "f5e02a9792800b6db20783db",
+      "date": "2026-12-07T06:31:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/anniversario-delle-donne-in-polizia-67-anni-di-storia-nelle-forze-dellordine-61ba44bd-868c-44ea-b472-a25da158328a.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Anniversario delle donne in Polizia: 67 anni di storia nelle forze dell'ordine",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "警察における女性の記念日:67年の歴史",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5a07c5baed103db13a5e86d6",
+      "date": "2026-12-07T06:30:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/sfregia-un-guido-reni-con-una-chiave-volevo-pulire-una-macchia-e3e78b03-5b32-4f43-b06d-f6c2567ddb34.html",
+      "source": "RaiNews",
+      "category": "art",
+      "it": {
+        "title": "Sfregia un dipinto di Guido Reni con una chiave: \"Volevo pulire una macchia\"",
+        "summary": ""
+      },
+      "tags": [
+        "Bologna",
+        "ボローニャ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "グイド・レニの絵を一つの鍵で描く「私は片付けをしたい」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "61502e4e82dd83548b4b62f8",
+      "date": "2026-12-07T06:00:00+00:00",
+      "url": "https://www.vogue.it/article/guida-a-tallinn-estonia-attraverso-arte-contemporanea",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Guida a Tallinn, la nuova capitale dell'arte contemporanea europea, dove il passato è il punto di partenza per immaginare il futuro",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "タリン、ヨーロッパの現代芸術の新しい首都で、過去は未来を想像するための出発点です。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "c3625648c7ede01f6fb79f4c",
+      "date": "2026-12-07T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/concorsi-moda-2026",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Tutti i concorsi moda 2026/2027, le borse di studio e le iniziative da conoscere, a partire da DAXMI, le scholarship di Domus Academy in collaborazione con il Comune di Milano",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "すべてのファッションコンテスト2026/2027、奨学金および DAXMIから知るためのイニシアチブは、ミラノ市と協力してDomus Academyの奨学金を",
+        "summary": ""
+      }
+    },
+    {
+      "id": "73bfa9423a6ac5a3b1f44d30",
+      "date": "2026-12-07T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/vitamina-c-alimenti-piu-ricchi-per-alzare-difese-immunitarie",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Vitamina C quali sono gli alimenti più ricchi per alzare le difese immunitarie",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ビタミンCは免疫力を高めるための最も豊かな食品です。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "52958cb06cc5f8ed0d036f8f",
+      "date": "2026-12-07T05:30:00+00:00",
+      "url": "https://www.vogue.it/oroscopo/article/oroscopo-oggi-pesci",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Oroscopo di oggi dei Pesci: cosa ti riservano le stelle?",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "今日の魚の天文台:星は何を保有していますか?",
+        "summary": ""
+      }
+    },
+    {
+      "id": "2b709f1ae98c85f8d031d200",
+      "date": "2026-12-07T05:22:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/avengers-doomsday-robert-downey-jr-a-roma-da-iron-man-al-dottor-destino-7d5a6c23-c76c-4f04-b0e3-77a8096b6520.html",
+      "source": "RaiNews",
+      "category": "cinema",
+      "it": {
+        "title": "Avengers: Doomsday. Robert Downey Jr. a Roma, da Iron Man al Dottor Destino",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "アベンジャーズ:ドームズデー ロバート・ダウニー・ジュニア(Robert Downey Jr. in Rome, from Iron Man to Doctor Destiny)",
+        "summary": ""
+      }
+    },
+    {
+      "id": "aa8e35862d5d161df0009e6e",
+      "date": "2026-12-07T05:05:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/avengers-doomsday-i-fratelli-russo-il-progetto-e-nato-intorno-a-robert-downey-jr-9f76f491-f764-4d3f-82d7-e6c0315afa64.html",
+      "source": "RaiNews",
+      "category": "cinema",
+      "it": {
+        "title": "Avengers: Doomsday, i fratelli Russo: \"Il progetto è nato intorno a Robert Downey Jr\"",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "アベンジャーズ:ドームズデイ、ロシアの兄弟たち:「プロジェクトはロバート・ダウニー・ジュニアの周りに生まれた」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "c4908d53347f678074c6373a",
+      "date": "2026-12-07T00:01:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/07/news/meteo_alta_pressione_fino_a_domani_poi_graduale_cambio_di_circolazione-425777202",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Meteo, alta pressione fino a domani. Poi graduale cambio di circolazione",
+        "summary": "La stabilità atmosferica contraddistinguerà la prima parte della settimana con un clima rigido nelle ore notturne e mattutine, prima di un cedimento dell'anticiclone atteso da…",
+        "detail": "La stabilità atmosferica contraddistinguerà la prima parte della settimana con un clima rigido nelle ore notturne e mattutine, prima di un cedimento dell'anticiclone atteso da mercoledì."
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "天気は、明日まで高圧です。その後徐々に循環の変化",
+        "summary": "気候の安定性は、夜と朝の厳しい気候で週の最初の部分を区別し、予想される抗サイクロン放棄が始まる前に。",
+        "detail": "気候の安定性は、夜と朝の厳しい気候で週の最初の部分を区別し、水曜日から予想される抗サイクロン放出前に。"
+      }
+    },
+    {
+      "id": "8c9131e56a03fa0b7ae44f0d",
+      "date": "2026-12-06T22:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/2026/12/spaghettata-torino-arte-contemporanea",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "A Torino nasce un progetto per trasformare gli immobili inutilizzati in spazi espositivi",
+        "summary": ""
+      },
+      "tags": [
+        "Torino",
+        "トリノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "トリノでは、未使用の不動産を展示スペースに変換するプロジェクトが始まります。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "500034ec9ba6aec3a92cb784",
+      "date": "2026-12-06T21:00:00+00:00",
+      "url": "https://www.artribune.com/arti-performative/cinema/2026/12/lultimo-tiziano-film",
+      "source": "Artribune",
+      "category": "cinema",
+      "it": {
+        "title": "Quale fu l’ultimo quadro di Tiziano? Un film segue le tracce di un dipinto restaurato. Al cinema",
+        "summary": ""
+      },
+      "tags": [
+        "Venezia",
+        "ヴェネツィア"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "テジアノの最後の絵は何だったのか? 映画は再生された絵の痕跡を追いかける。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "cea0202e3d0e7cc889609774",
+      "date": "2026-12-06T21:35:25+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/06/news/natale_scuole_circolare_valditara-425777255",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "La circolare di Valditara alle scuole: “Celebrare il Natale con presepe ed albero”",
+        "summary": "Secondo le indicazioni del ministro, gli istituti sono invitati a “riflettere sul significato del Natale” attraverso iniziative simboliche, che si tratti del presepe, dell’albero o di…",
+        "detail": "Secondo le indicazioni del ministro, gli istituti sono invitati a “riflettere sul significato del Natale” attraverso iniziative simboliche, che si tratti del presepe, dell’albero o di canti"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "教科書「クリスマスは木と木で祝う」",
+        "summary": "長官の指示によると、機関は「クリスマスの意味について考える」よう呼びかけられていますが、象徴的なイニシアチブを通じて、それらは木や樹木であろうと・・・。",
+        "detail": "国務長官の指示によると、機関は「クリスマスの意味について考える」よう呼びかけられています。"
+      }
+    },
+    {
+      "id": "d0c08bf6c6f256de6850a1a7",
+      "date": "2026-12-06T21:17:40+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/06/news/garlasco_generale_garofano_diserta_presentazione_libro_le_verita_presunte-425776982",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Garlasco, il generale Garofano diserta la presentazione del libro su “Le verità presunte”",
+        "summary": "La sua presenza era annunciata allo stand Rai di Più libri più liberi insieme al giornalista Alessandro Politi, autore del volume.",
+        "detail": "La sua presenza era annunciata allo stand Rai di Più libri più liberi insieme al giornalista Alessandro Politi, autore del volume. Ma dopo aver appreso dell’indagine a suo carico ha preferito evitare"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ガラスコ、ガロファノ将軍が『仮定の真実』に関する本を発表",
+        "summary": "彼の出席は、雑誌の著者であるジャーナリストアレサンドロ・ポリと共に「もっと自由な本」のライトスタンドで発表された。",
+        "detail": "彼の存在は、雑誌の著者であるアレッサンドロ・ポリと共に「より自由な本」のスタンドで発表されていたが、その調査を学んだ後、彼は避けることを好みました。"
+      }
+    },
+    {
+      "id": "b5ad6db02981cbb3acff8e49",
+      "date": "2026-12-06T20:04:46+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/06/news/ciafani_legambiente_intervista_ambiente_rinnovabili_la_terra_chiamo-425777000",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Stefano Ciafani: “Sul clima il successo è a portata di mano, ma manca la politica”",
+        "summary": "Per il presidente di Legambiente siamo “negli anni della virata”, perché il futuro sarà “meno dipendente dai fossili”.",
+        "detail": "Per il presidente di Legambiente siamo “negli anni della virata”, perché il futuro sarà “meno dipendente dai fossili”. Le imprese “hanno capito che le rinnovabili convengono e non ascoltano Trump o Milei”"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "スティーブン・シアファニ「気候では成功は手元にあるが、政治は欠けている」",
+        "summary": "「未来は化石に依存しない」という意味で、我々は「回転の年」にある。",
+        "detail": "トランプ大統領は「未来は化石に依存していない」と述べ、「企業は、再生可能物質が合意していることを理解し、トラップやミレイに耳を傾けていない。"
+      }
+    },
+    {
+      "id": "a5f4f1b9a738c9920d6d50ca",
+      "date": "2026-12-06T19:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/design/2026/12/mostra-brionvega-parma",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Il marchio che fece cambiare faccia alla radio e alla tv. La storia di Brionvega in mostra a Parma",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ラジオとテレビに顔を変えたブランド パルマで展示されているBrionvegaの物語",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1337de700b8fdef022cef656",
+      "date": "2026-12-06T18:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/fotografia/2026/12/attilio-solzi-polignano-mare",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Un anno davanti a una sedia di plastica. In Puglia una mostra che ci costringe a guardare",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "プラスチックの椅子の前で1年。プーリャでは、私たちを見ることを強制する展示会",
+        "summary": ""
+      }
+    },
+    {
+      "id": "228e430048f648b9e65523cf",
+      "date": "2026-12-06T15:20:43+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/miniguide/migliori-tortellini-in-brodo-bologna-dove-mangiarli",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "I tortellini in brodo più buoni di Bologna si mangiano in queste trattorie",
+        "summary": ""
+      },
+      "tags": [
+        "Bologna",
+        "ボローニャ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ボロニアで一番美味しいブドウのトルテリンは、このトラクトリアで食べられます。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6c5dd002c9de285c08fea93f",
+      "date": "2026-12-06T14:01:15+00:00",
+      "url": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/iano-de-grazia-futuro-vino-italiano",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "“Superate i complessi di inferiorità: per l’Italia è stato un errore sostituire i vitigni autoctoni con gli internazionali”. Parla Iano de Grazia",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "「貧困の複雑さを乗り越えなさい:イタリアにとっては、先住民の犠牲者を国際人と置き換えるのは間違いだった」とヤノ・デ・グラジア氏は述べた。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "dc17c9c8f0d522e38986df82",
+      "date": "2026-12-06T13:08:02+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/in-calabria-ha-aperto-un-ristorante-dove-si-puo-mangiare-direttamente-in-cucina-con-80-euro",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "In Calabria ha aperto un ristorante dove si può mangiare direttamente in cucina con 80 euro",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "カラブリアでは、80ユーロでキッチンで食事をできるレストランがオープンしました。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "9c30d8be909030a65ffae05d",
+      "date": "2026-12-06T13:00:00+00:00",
+      "url": "https://www.artribune.com/editoria/2026/12/new-mountain-magazine",
+      "source": "Artribune",
+      "category": "design",
+      "it": {
+        "title": "C’è una rivista indipendente che racconta il mondo outdoor in chiave culturale",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "独立した雑誌が、文化の鍵としてアウトドアの世界を語っています。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "daf091d886e3974f35d6cccb",
+      "date": "2026-12-06T13:11:32+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/04/news/chatgpt_false_pagine_giornali_repubblica_imitata-425772784",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "ChatGpt crea false prime pagine dei giornali, Repubblica è la testata più imitata",
+        "summary": "NewsGuard ha sottoposto al generatore di immagini di OpenAI 36 richieste basate su notizie false riguardanti politici europei.",
+        "detail": "NewsGuard ha sottoposto al generatore di immagini di OpenAI 36 richieste basate su notizie false riguardanti politici europei. In 33 casi ha ottenuto false pagine di testate reali, alcune con firme e pubblicità inventate"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ChatGptは偽の新聞ページを作成し、共和国が最も模<unk>されたテストです",
+        "summary": "NewsGuardは、EUの政策に関する偽ニュースに基づく36件のリクエストをOpenAIイメージジェネレーターに提出しました。",
+        "detail": "NewsGuardはOpenAIのイメージジェネレーターに、ヨーロッパの政治に関する偽ニュースに基づく36件のリクエストを提出しました。33件で、偽の実際のテストページ、サインや発明された広告を含むいくつかを得ました。"
+      }
+    },
+    {
+      "id": "6bb5ffa6b84332a24bccbc39",
+      "date": "2026-12-06T11:00:00+00:00",
+      "url": "https://www.artribune.com/arti-performative/2026/12/silvia-cassetta-danza-architettura",
+      "source": "Artribune",
+      "category": "design",
+      "it": {
+        "title": "L’esperimento fra danza e architettura della progettista Silvia Cassetta",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "デザイナーシルヴィア・カセッタのダンスとアーキテクチャの間の実験",
+        "summary": ""
+      }
+    },
+    {
+      "id": "a42d877f47931f38378b144a",
+      "date": "2026-12-06T10:30:23+00:00",
+      "url": "https://www.gamberorosso.it/notizie/ristoranti/glam-venezia-donato-ascani-ristorante-bartolini",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Lo chef che va a pescare di notte in Laguna e guida uno dei migliori ristoranti di Venezia",
+        "summary": ""
+      },
+      "tags": [
+        "Venezia",
+        "ヴェネツィア"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "夜にラグナで釣りに行き、ベネチアの最高のレストランの一つをリードする料理人。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "ccb069698928fe6e2b6ceaeb",
+      "date": "2026-12-06T09:11:11+00:00",
+      "url": "https://cinecittanews.it/fuori-dai-binari-mezzo-secolo-di-steadicam",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Fuori dai binari: mezzo secolo di Steadicam",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "バイナリーの外:Steadicamの半世紀",
+        "summary": ""
+      }
+    },
+    {
       "id": "9f9f079b6dd81f05e0419016",
       "date": "2026-12-06T08:17:03+01:00",
       "url": "https://www.repubblica.it/economia/diritti-e-consumi/diritti-consumatori/domande-e-risposte/2026/12/06/news/difficolta_ad_avere_un_conteggio_estintivo_per_finanziamento_con_cessione_del_quinto_il_contenzioso-425775887",
