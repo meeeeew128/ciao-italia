@@ -1,6 +1,555 @@
 {
   "articles": [
     {
+      "id": "fb83a9b7791114fc2d1fa72a",
+      "date": "2026-12-08T11:45:30+01:00",
+      "url": "https://milano.repubblica.it/cronaca/2026/12/08/news/garofano_intervista_tv_indagato_tranquillo_garlasco_stasi-425780250",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Garofano in tv: “Io indagato ma tranquillo: a Garlasco erano quattro gatti, Stasi era il fidanzato”",
+        "summary": "Prima apparizione davanti alle telecamere de “Lo stato delle cose” dopo l’iscrizione come indagato.",
+        "detail": "Prima apparizione davanti alle telecamere de “Lo stato delle cose” dopo l’iscrizione come indagato. L’ex comandante dei Ris scarica le responsabilità: “Lo sbianchettamento delle tabelle del dna sui pedali? Non lo so, io non c’ero”"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ガロファノはテレビで「私は調べたが、静かに:ガラスコには4匹の猫があり、スタシーは恋人だった」",
+        "summary": "最初にカメラの前で現れた「物事の状態」は、調査されたとして登録した後。",
+        "detail": "最初に「物事の状態」のカメラの前で出演した後、受験者として登録されました。Risの元指揮官は責任を下げます: 「ペダルのDNAテーブルのブレイク? 私は知らない、私はそこにはなかった」"
+      }
+    },
+    {
+      "id": "052e49060daac1d82279729e",
+      "date": "2026-12-08T11:38:57+01:00",
+      "url": "https://roma.repubblica.it/cronaca/2026/12/08/news/ultra_estrema_destra_casapound-425779958",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Gli ultrà di Roma e Lazio e CasaPound, il filo che lega le curve alla destra estrema",
+        "summary": "Da Acca Larenzia ai cortei per la remigrazione, romanisti e laziali convocati per le cerimonie delle tartarughe frecciate: tutti gli intrecci tra le tifoserie e i “fascisti del terzo…",
+        "detail": "Da Acca Larenzia ai cortei per la remigrazione, romanisti e laziali convocati per le cerimonie delle tartarughe frecciate: tutti gli intrecci tra le tifoserie e i “fascisti del terzo millennio”"
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ローマとラチオの超音波とCasaPound、極右に曲線を結びつける線",
+        "summary": "エッカ・ラレンジアからリミグレーションのためのコートまで、ロマン主義者やラジヤルは、タンパク質の儀式に招待されました:すべてのテフセリーと「第三のファシスト」の間の衝突。",
+        "detail": "エッカ・ラレンジアからリミグレーションのためのコートまで、ロマニストやラジヤルは、タンパク質の儀式に招待されました:すべてのテフセリーと「第3千年のファシスト」の間の衝突。"
+      }
+    },
+    {
+      "id": "5603e76e051f087919e3f74a",
+      "date": "2026-12-08T10:34:43+00:00",
+      "url": "https://www.vogue.it/article/teatro-alla-scala-la-prima-della-stagione-2026-2027-ospiti",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Teatro alla Scala, la prima della stagione 2026/2027: fra gli ospiti anche Patty Smith e Ghali",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "舞台劇場、2026/2027シーズン初:ゲストの間にはパティ・スミスとガリも",
+        "summary": ""
+      }
+    },
+    {
+      "id": "906bc4b6a00a15c1fa2a044a",
+      "date": "2026-12-08T10:13:40+00:00",
+      "url": "https://www.rainews.it/rubriche/inside24/video/2026/12/Inside-24---Puntata-del-08122026-798c7eac-4514-42bc-8c8d-dabd9bc49da8.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Inside 24 - Puntata del 08/12/2026",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "内部 24 - ポイント 08/12/2026",
+        "summary": ""
+      }
+    },
+    {
+      "id": "342335111c0b565f9a255520",
+      "date": "2026-12-08T11:08:18+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/08/news/disabilita_sesso_benedetta_de_luca_diritto_desiderio-425780056",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Disabilità, il diritto di desiderare e di essere desiderati",
+        "summary": "Le barriere dell'intimità, la solitudine affettiva, i pregiudizi e la rimozione del piacere femminile.",
+        "detail": "Le barriere dell'intimità, la solitudine affettiva, i pregiudizi e la rimozione del piacere femminile. Due testimonianze raccontano una dimensione ancora troppo ignorata dell'autonomia. L’influencer Benedetta De Luca: “La disabilità è una caratteristica del mio corpo, non una..."
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "障害、望む権利と望まれる権利",
+        "summary": "親密さの障壁、感情的な孤独、偏見と女性の喜びの除去。",
+        "detail": "親密さの障壁、感情的な孤独、偏見、そして女性の喜びを除去する2つの証言は、まだあまりにも無視された自立の次元を語ります。"
+      }
+    },
+    {
+      "id": "10b7b3281f4a2e4c58e7ac39",
+      "date": "2026-12-08T10:03:08+00:00",
+      "url": "https://www.rainews.it/rubriche/tg2italia/video/2026/12/TG2-Italia-Europa-del-08122026-3dc85fac-6c6b-4651-a07a-52bd1c637885.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "TG2 Italia Europa del 08/12/2026",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "TG2 イタリア ヨーロッパ 08/12/2026",
+        "summary": ""
+      }
+    },
+    {
+      "id": "348f009703ae2db9f4a0215a",
+      "date": "2026-12-08T10:01:00+00:00",
+      "url": "https://www.rainews.it/maratona/2026/12/guerra-russia-ucraina-zelensky-meloni-e-amica-ma-colpiremo-ancora-navi-russe-incontro-putin-mosca-ci-odia-fe60bdb5-387f-4bc5-9285-ca8c219238af.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Zelensky in Finlandia, vertice internazionale sulla difesa civile",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ゼレンスキー、民間防衛に関する国際サミット",
+        "summary": ""
+      }
+    },
+    {
+      "id": "950e44e10853fdedfce6118a",
+      "date": "2026-12-08T09:49:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/teatro-alla-scala-otello-visto-su-rai-1-da-1-milione-443mila-spettatori-b31aef4f-9cd4-4caa-a795-b3dad74904b1.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Teatro alla Scala, Otello visto su Rai 1 da 1 milione 443mila spettatori",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "レイアウト 1 から 1 百万 443 千人の視聴者",
+        "summary": ""
+      }
+    },
+    {
+      "id": "44afaccefaa9c2710fc8c04c",
+      "date": "2026-12-08T10:38:06+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/08/news/l_universo_sembra_un_dipinto_le_prime_immagini_del_telescopio_roman-425780153",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "L’universo sembra un dipinto: le prime immagini del telescopio Roman",
+        "summary": "Galassie lontane, nubi stellari, panorami sconfinati: la Nasa svela gli scatti dell’osservatorio che studierà l’energia oscura e cercherà nuovi pianeti oltre il Sistema solare"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "宇宙は絵に似ている:ロマン望遠鏡の最初の画像",
+        "summary": "遠い銀河、星雲、無限の景色:NASAは暗黒エネルギーを研究し、太陽系を超える新しい惑星を探す観測所の写真を公開"
+      }
+    },
+    {
+      "id": "c59993b08991b38d9ef358cd",
+      "date": "2026-12-08T09:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/zero-t-reggio-emilia",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "L’indisciplinato processo artistico di Zero-T in mostra a Reggio Emilia",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "Zero-Tの非規律的な芸術プロセスがReggio Emiliaで展示される",
+        "summary": ""
+      }
+    },
+    {
+      "id": "fe1700fa13964cdc0e89a16f",
+      "date": "2026-12-08T08:48:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/borse-europee-in-rialzo-alla-vigilia-della-decisione-fed-9db65f7e-b35a-43fe-931a-c75240ad1412.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Borse europee in rialzo alla vigilia della decisione Fed",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "欧州証券取引所はFEDの決定に直面",
+        "summary": ""
+      }
+    },
+    {
+      "id": "c12d7f21e77043ea236bf6a2",
+      "date": "2026-12-08T09:41:36+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/08/news/disabilita_e_sesso_maximiliano_ulivier_tabu_culturale-425780043",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Disabilità e sesso, Ulivieri: “È un tabù culturale che riguarda tutti”",
+        "summary": "Adulti trattati come bambini, coppie raccontate come eccezioni: il fondatore di LoveGiver, Diversity manager al comune di Bologna, spiega quanto i pregiudizi limitino l’intimità.",
+        "detail": "Adulti trattati come bambini, coppie raccontate come eccezioni: il fondatore di LoveGiver, Diversity manager al comune di Bologna, spiega quanto i pregiudizi limitino l’intimità. Per le donne, una doppia discriminazione"
+      },
+      "tags": [
+        "Bologna",
+        "ボローニャ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "障害とセックス、ウリヴィエリー:「すべての人に影響を及ぼす文化タブー」",
+        "summary": "子供として扱われた成人、例外として語られたカップル:ボローニャ市の多様性マネージャーであるLoveGiverの創設者は、偏見が親密さをどれほど制限するかを説明します。",
+        "detail": "子供として扱われた成人、例外として話されたカップル:ボローニャ市の多様性マネージャーであるLoveGiverの創設者は、偏見が親密さをどれほど制限するかを説明します。"
+      }
+    },
+    {
+      "id": "1a26603611c188c49a5d1f38",
+      "date": "2026-12-08T09:17:08+01:00",
+      "url": "https://www.repubblica.it/economia/2026/12/08/news/vietato_dimenticare_apple_e_amazon_prendono_nota_delle_nostre_conversazioni_ed_e_subito_polemica-425780002",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Vietato dimenticare, Apple e Amazon prendono nota delle nostre conversazioni. Ed è subito polemica",
+        "summary": "L'ultimo Apple Watch e un nuovo braccialetto Amazon utilizzano un software basato sull'intelligenza artificiale per ascoltare e riassumere le conversazioni quotidiane.",
+        "detail": "L'ultimo Apple Watch e un nuovo braccialetto Amazon utilizzano un software basato sull'intelligenza artificiale per ascoltare e riassumere le conversazioni quotidiane. Le nostre parole potrebbero essere registrate da nuovi software installati su dispositivi indossabili"
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "忘れずに、AppleとAmazonは私たちの会話に注意を払います。",
+        "summary": "最新のApple Watchと新しいAmazonブレスレットは、人工知能に基づくソフトウェアを使用して日々の会話を聴き、概要します。",
+        "detail": "最新のApple Watchと新しいAmazonブレスレットは、人工知能に基づくソフトウェアを使用して日常の会話を聴き、概要します。"
+      }
+    },
+    {
+      "id": "46056849713d1391ddb4caf5",
+      "date": "2026-12-08T08:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/2026/12/nicola-benois-mostra",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "In Friuli Villa Manin arriva la mostra su uno dei più grandi scenografi del Novecento",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "Friuli Villa Maninでは、1990年代の最も偉大なシナリオの一つを展示しています。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "cb6f74b8ae6d5ec7c58efe09",
+      "date": "2026-12-08T07:00:00+00:00",
+      "url": "https://www.vogue.it/article/l-amore-non-va-in-vacanza-film-2006",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "L’amore non va in vacanza torna al cinema: 20 anni dopo resta il nostro rifugio romantico più “delusional” di sempre",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "恋愛は休暇に行かない映画館に戻る:20年後、私たちのロマンチックな避難所がこれまでで最も「無駄」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "0b1bd646e348ab1e0406777f",
+      "date": "2026-12-08T06:00:00+00:00",
+      "url": "https://www.vogue.it/article/scarlett-rouge-michele-lamy-mostra-10-corso-como-milano-the-egg-intervista",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Scarlett Rouge e Michèle Lamy si raccontano come madre e figlia, artiste e streghe, in occasione della mostra The Egg a Milano: «L’arte e l’atto di creare la vita sono legati come nemmeno immaginiamo»",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "スカーレット・ルージとミシェリー・ラミーは、ミラノのエッグ展で母親と娘、アーティストと魔法使いとして語り、「人生を創造する芸術と行動は私たちが想像できないように結びついている」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "37b203a2fb110417b74e32ef",
+      "date": "2026-12-08T05:45:00+00:00",
+      "url": "https://www.vogue.it/article/vestirsi-per-la-montagna-senza-sciare-idee-look",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Vestirsi per la montagna senza sciare? Da Barbie a Frozen, i perfetti look da imitare",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "スキーなしで山に着る? バービーからフロゼンまで、完璧な見た目を模<unk>する",
+        "summary": ""
+      }
+    },
+    {
+      "id": "275914875e69597705664785",
+      "date": "2026-12-08T05:30:00+00:00",
+      "url": "https://www.vogue.it/oroscopo/article/oroscopo-oggi-scorpione",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Oroscopo di oggi dello Scorpione: cosa ti riservano le stelle?",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "今日のスコルピオン・ホロスコープ:星は何を保有しているのか?",
+        "summary": ""
+      }
+    },
+    {
+      "id": "f880fa03497f0de489b83021",
+      "date": "2026-12-08T06:00:00+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/08/news/francesca_bria_e_l_ia_non_si_puo_difendere_cio_che_non_si_controlla_album_italian_tech_rischi_ia-425766327",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Francesca Bria e l’IA: «Non si può difendere ciò che non si controlla»",
+        "summary": "Dagli allarmi bomba nelle scuole al software Gotham acquistato dalla Difesa italiana.",
+        "detail": "Dagli allarmi bomba nelle scuole al software Gotham acquistato dalla Difesa italiana. Il colloquio con l’economista sul il rischio di un'IA di Stato in mano a Musk e Thiel: «I governi hanno speso 1,4 miliardi con Palantir. Chi possiede il kill switch decide il nostro futuro»"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "フランシスカ・ブリア「コントロールできないものを守ることはできない」",
+        "summary": "学校での爆弾警報から、イタリア国防が買収したゴッサムソフトウェアへ。"
+      }
+    },
+    {
+      "id": "5fb662b1a237ceba539a34f1",
+      "date": "2026-12-08",
+      "url": "https://www.domusweb.it/it/notizie/gallery/2026/12/08/lume-lampada-robot-faccende-domestiche-syncere.html",
+      "source": "Domus",
+      "category": "design",
+      "it": {
+        "title": "Lume è una lampada robotica che può piegare il bucato e rifare il letto: ma chi se la dovrebbe comprare?",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ルームはロボットのランプで、ベッドをリフレッシュしてリフレッシングすることができますが、誰が買うべきですか?",
+        "summary": ""
+      }
+    },
+    {
+      "id": "83e50e1a638b53bec716b1c8",
+      "date": "2026-12-07T22:00:00+00:00",
+      "url": "https://www.artribune.com/professioni-e-professionisti/mercato/2026/12/art-basel-miami-beach-2026",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "La forza del secondo mercato e ritmi di vendita meno frenetici: ecco com’è andata Art Basel Miami Beach 2026",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "二番目の市場の強さと売上速度が低い: Art Basel Miami Beach 2026",
+        "summary": ""
+      }
+    },
+    {
+      "id": "b8a4672d95f97713cb55af27",
+      "date": "2026-12-07T20:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/2026/12/concorso-di-illustrazione-genp-intervista-irene-martinez-de-la-vega",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Come si racconta la partecipazione dei giovani? Intervista all’illustratrice che ha vinto il concorso per under 35",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "35歳未満の受賞者へのインタビュー",
+        "summary": ""
+      }
+    },
+    {
+      "id": "bcfd15bf9be9b096068faf35",
+      "date": "2026-12-07T19:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/fucina-degli-angeli-venezia-guggenheim-vetro",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Da Picasso a Fontana: il vetro di Murano e l’arte del Novecento in mostra a Venezia",
+        "summary": ""
+      },
+      "tags": [
+        "Venezia",
+        "ヴェネツィア"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ピカソから噴水へ:ヴェネツィアで展示されたムラノのガラスと19世紀の芸術",
+        "summary": ""
+      }
+    },
+    {
+      "id": "aea21ee865d17fca30b03106",
+      "date": "2026-12-07T15:05:27+00:00",
+      "url": "https://cinecittanews.it/golden-globes-dieci-nomination-per-tre-film-della-83-mostra-di-venezia",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Golden Globes, dieci nomination per tre film della 83. Mostra di Venezia",
+        "summary": ""
+      },
+      "tags": [
+        "Venezia",
+        "ヴェネツィア"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ゴールデン・グローブ(Golden Globes)は、ヴェネツィアの83番目の映画3つのノミネート。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "78bca0c031e08410eea31d4b",
+      "date": "2026-12-07T14:41:10+00:00",
+      "url": "https://cinecittanews.it/oscar-su-youtube-dal-2029-ma-lacademy-perde-il-44-sui-diritti-tv",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Gli Oscar saranno trasmessi su YouTube dal 2029",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "オスカーは2029年からYouTubeで放送される。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "b7c368b2fd7743aa0f533ae8",
+      "date": "2026-12-07T14:29:31+00:00",
+      "url": "https://cinecittanews.it/mediawan-e-skydance-siglano-accordo-quinquennale-per-la-produzione-tra-europa-messico-e-australia",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Mediawan e Skydance, accordo quinquennale per la produzione tra Europa, Messico e Australia",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "メディアワンとスカイダンス、ヨーロッパ、メキシコ、オーストラリアの5年生産協定",
+        "summary": ""
+      }
+    },
+    {
+      "id": "d2680a713000db6bb16efe0f",
+      "date": "2026-12-07T14:11:44+00:00",
+      "url": "https://cinecittanews.it/succedera-questa-notte-e-la-notte-delle-fragole-in-vetta-ecco-la-top50",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "‘Succederà questa notte’ e ‘La notte delle fragole’ in vetta. Ecco la Top50",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "「今夜が来る」と「ゴミの夜」は、トップ50です。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5ce956034038edd668e9d81e",
+      "date": "2026-12-07T15:06:51+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/07/news/muse-meta-assistente-ia-come-funziona-425778624",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Abbiamo provato Muse, l’assistente di Meta che vuole diventare “qualcuno”",
+        "summary": "L’agente di intelligenza artificiale di Mark Zuckerberg arriva in Italia.",
+        "detail": "L’agente di intelligenza artificiale di Mark Zuckerberg arriva in Italia. Gli abbiamo affidato alcune delle incombenze della vita quotidiana, dalla gestione degli abbonamenti all’organizzazione di un viaggio. Muse vuole diventare il nostro assistente personale, ma anche un..."
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "メタのアシスタントであるMuseが「誰か」になりたいということを試してみました。",
+        "summary": "マーク・ザッカーバーグの人工知能エージェントがイタリアに到着",
+        "detail": "マーク・ザッカーバーグの人工知能エージェントがイタリアに到着し、サブスクリプション管理から旅行の組織まで、日常生活の困難の一部を彼に委託しました。"
+      }
+    },
+    {
+      "id": "3417246a996ab1f3845b6a47",
+      "date": "2026-12-07T13:36:28+00:00",
+      "url": "https://cinecittanews.it/golden-globe-the-odyssey-guida-le-nomination-fuori-lestranea-di-strippoli",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Golden Globe, ‘The Odyssey’ guida le nomination. Fuori ‘L’Estranea’ di Strippoli",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ゴールデン・グローブ、『オディセイ』がノミネーションをリード。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "397218a8bd21b457592d30a4",
+      "date": "2026-12-07T14:25:24+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/07/news/openai_congettura_poincare-425778563",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "OpenAI sostiene di avere smentito una variante della congettura di Poincaré",
+        "summary": "L’azienda che sviluppa ChatGpt rivendica la scoperta di sfere a quattro dimensioni con strutture geometriche differenti.",
+        "detail": "L’azienda che sviluppa ChatGpt rivendica la scoperta di sfere a quattro dimensioni con strutture geometriche differenti. Una dimostrazione ha superato un controllo informatico esterno in attesa del vaglio dei matematici"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "OpenAIは、ポンカレの封鎖のバージョンを否定したと主張",
+        "summary": "ChatGptを開発する会社は、異なる地質構造を持つ4次元スペースの発見を主張しています。"
+      }
+    },
+    {
       "id": "d5417c464087eb1f72434a24",
       "date": "2026-12-07T08:50:18+01:00",
       "url": "https://www.repubblica.it/spettacoli/cinema/2026/12/06/news/avengers_roma_doomsday_sergio_leone_caracalla-425776611",
