@@ -1,6 +1,534 @@
 {
   "articles": [
     {
+      "id": "6d532c74c87da915b642bca2",
+      "date": "2026-12-09T11:03:37+00:00",
+      "url": "https://www.vogue.it/article/mostra-oriana-fallaci-milano-2026-intervista-nipote-edoardo-perazzi",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "«Un’intervista è come una storia d’amore»: la nuova mostra su Oriana Fallaci a Milano, raccontata dalla curatrice e dal nipote, Edoardo Perazzi",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "「インタビューは恋愛の物語のようなものだ」 ミラノでオリアナ・ファラチ(Oriana Fallaci)の新しい展覧会、クレーターと孫エドルド・ペラジーが話す",
+        "summary": ""
+      }
+    },
+    {
+      "id": "ed3f1f62f75d4719468942ff",
+      "date": "2026-12-09T11:03:00+00:00",
+      "url": "https://www.rainews.it/maratona/2026/12/medio-oriente-guerre-israele-si-rabbini-domani-giuramento-eisenkot-houthi-colpiscono-kingdom-tower-riad-890b4440-04dc-4356-bcf5-b13e95a6f64c.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "La Knesset abolisce una misura cardine della riforma giudiziaria di Netanyahu. Domani giura Eisenkot",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ネタニヤフ政権改革の真剣な措置を取り消し、明日イエゼンコットが誓う。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "50305730ea84a4661951ce9a",
+      "date": "2026-12-09T11:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/archeologia-arte-antica/2026/12/antonio-rocca-direttore-museo-civico-viterbo",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Il futuro del Museo Civico di Viterbo. Il neodirettore Antonio Rocca svela i progetti in questa intervista",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ヴィテルボ市民博物館の未来 アントニオ・ロッカ監督がこのインタビューでプロジェクトを明らかに",
+        "summary": ""
+      }
+    },
+    {
+      "id": "ea21bbf8279590943ff01fd2",
+      "date": "2026-12-09T10:54:40+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/storie/nuvola-ghigo-torino-storia-dolce-natale",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "A Torino c’è un dolce che ha trasformato il pandoro in una Nuvola (ricoperta di crema al burro)",
+        "summary": ""
+      },
+      "tags": [
+        "Torino",
+        "トリノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "トリノには、パンダーを雲に変えた甘いものがある。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "f5621df5d7c1f847b994576d",
+      "date": "2026-12-09T10:26:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/james-taylor-salvo-incendio-distrugge-la-sua-abitazione-a-lenox-nel-massachusetts-f7a769d1-d9f7-4b27-97a2-dc024224a6da.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "James Taylor, un incendio distrugge la sua casa nel Massachusetts: danni catastrofici",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ジェームズ・テイラー、マサチューセッツ州の自宅を破壊した火災",
+        "summary": ""
+      }
+    },
+    {
+      "id": "a4f6de407adfec35793aaaf4",
+      "date": "2026-12-09T10:19:00+00:00",
+      "url": "https://www.rainews.it/maratona/2026/12/guerra-russia-ucraina-zelensky-sfida-non-abbiamo-piu-linee-rosse-da-rispettare-1caea349-978d-4796-9eaa-11905411aa2c.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Zelensky: \"Trump non vuole che l'Ucraina vinca la guerra contro la Russia\"",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ゼレンスキー「トランプ氏はウクライナがロシアとの戦争を勝ち取ることを望んでいない」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "bd718d328f6c7784698de833",
+      "date": "2026-12-09T10:06:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/sedicenne-accoltellato-vicino-di-casa-mio-figlio-aggredito-2-volte-1300d3bb-3d9c-45a4-85ed-3bb5aa39b857.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Sedicenne accoltellato a morte, il vicino di casa: \"Mio figlio aggredito 2 volte\"",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "17歳、隣人が殺害され、「息子が2回襲われた」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "821f651e5e6b59bd6d75f156",
+      "date": "2026-12-09T10:03:53+00:00",
+      "url": "https://www.rainews.it/rubriche/inside24/video/2026/12/Inside-24---Puntata-del-09122026-028e16a4-cece-4870-8c6f-5c69cce7387b.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Inside 24 - Puntata del 09/12/2026",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "内部 24 - ポイント 09/12/2026",
+        "summary": ""
+      }
+    },
+    {
+      "id": "cf74dcadd29682a2bf3e770d",
+      "date": "2026-12-09T09:59:56+00:00",
+      "url": "https://www.rainews.it/rubriche/tg2italia/video/2026/12/TG2-Italia-Europa-del-09122026-79311e24-e50a-4c22-81c3-4bf40a88bcc7.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "TG2 Italia Europa del 09/12/2026",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "TG2 イタリア ヨーロッパ 09/12/2026",
+        "summary": ""
+      }
+    },
+    {
+      "id": "97a61cb5f450ef0ef1bfcefd",
+      "date": "2026-12-09T09:58:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/milano-i-carabninieri-perlustrano-il-parco-dove-e-stato-trovato-il-16enne-accoltellato-11914892-5b8d-4e7d-8331-59302c2f76fc.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Milano, i Carabinieri nel parco dove è stato trovato il 16enne accoltellato",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ミラノ、16歳の男が捕らえられた公園で銃撃された。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "7edc774f262d19e717a22322",
+      "date": "2026-12-09T09:20:49+00:00",
+      "url": "https://cinecittanews.it/godzilla-e-kong-supernova-la-minaccia-arriva-dalle-stelle-nel-trailer",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "‘Godzilla e Kong – Supernova’, la minaccia arriva dalle stelle nel trailer",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "『ゴジラとコング:スーパーノヴァ』 トレイラーのスターからの脅威",
+        "summary": ""
+      }
+    },
+    {
+      "id": "e0592f5d8bd89f1aa2bb65fd",
+      "date": "2026-12-09T09:03:23+00:00",
+      "url": "https://cinecittanews.it/paladino-doro-2026-giorgio-pasotti-miglior-attore",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Paladino d’Oro 2026, Giorgio Pasotti miglior attore",
+        "summary": ""
+      },
+      "tags": [
+        "Palermo",
+        "パレルモ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ゴールデン・パラディーノ2026 ジョルジオ・パソティ 最優秀俳優",
+        "summary": ""
+      }
+    },
+    {
+      "id": "521902049f9d9e787ba2e0e8",
+      "date": "2026-12-09T09:00:00+00:00",
+      "url": "https://www.vogue.it/article/oro-toscano-giardini-di-toscana-profumo-iris",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Oro Toscano di Giardini di Toscana è la fragranza che ci insegna il valore del tempo (e dell'attesa)",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ゴールド トスカナの庭園は、私たちに時間(そして待機)の価値を教える香りです。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "dd6202e7f0bc0b2e66b1201c",
+      "date": "2026-12-09T09:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/fotografia/2026/12/remember-me-collezione-pinault-parigi",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Il meglio della fotografia della Collezione Pinault va in mostra a Parigi",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "Pinaultコレクションの最高の写真がパリで展示される",
+        "summary": ""
+      }
+    },
+    {
+      "id": "364b4acb25af6405457a9c18",
+      "date": "2026-12-09T08:55:41+00:00",
+      "url": "https://www.gamberorosso.it/notizie/attualita/timbro-pane-personalizzato-terracotta-regalo-natale",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "A Natale regalate un timbro per il pane. E altre idee per chi è davvero appassionato di cucina",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "クリスマスにはパンにチンブルをプレゼントし、キッチンの愛好家である人々のための他のアイデア",
+        "summary": ""
+      }
+    },
+    {
+      "id": "88a40418e8d443887110cb3a",
+      "date": "2026-12-09T08:47:41+00:00",
+      "url": "https://cinecittanews.it/harry-potter-e-la-pietra-filosofale-il-trailer-ufficiale",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "‘Harry Potter e la Pietra Filosofale’, il trailer ufficiale",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "『ハリー・ポッターと哲学の石』公式トレーラー",
+        "summary": ""
+      }
+    },
+    {
+      "id": "51a3bf666eeb81619981dcff",
+      "date": "2026-12-09T08:47:00+00:00",
+      "url": "https://www.gamberorosso.it/notizie/attualita/tartufo-basilicata-dna-tracciabilita-valle-serrapotamo",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "La Basilicata studia il DNA dei tartufi per smascherare quelli venduti con una falsa provenienza",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "バシリカタはクジラのDNAを研究し、偽りの出身で売られたものを隠す。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "9dd5c9b1224138b845de60be",
+      "date": "2026-12-09T08:41:58+00:00",
+      "url": "https://www.gamberorosso.it/notizie/ristoranti/pietra-piana-praiano-ristorante-pietro-rossi-costiera-amalfitana",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Un imprenditore veneziano ha costruito un albergo nella roccia della Costiera Amalfitana. Oggi ai fornelli c’è un trentenne",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ベネズエラの起業家がアマルフィタン海岸の岩にホテルを建てた。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "f0e7b9ae6eeead1da0ae250d",
+      "date": "2026-12-09T08:37:35+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/storie/scaloppine-storia-ricetta-ritorno-chef-trucchi-cottura",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Da bambini le mangiavamo controvoglia, oggi le cucinano i grandi chef. Il ritorno delle scaloppine",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "子どもの頃から、彼らは争いを食べたが、今日は大料理人たちが調理している。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "170b82fff431536838a312b5",
+      "date": "2026-12-09T08:30:59+00:00",
+      "url": "https://www.gamberorosso.it/notizie/attualita/rye-martin-auer-new-york-pane-60-dollari-fine-hype",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "A New York facevano la fila per comprare il pane da 60 dollari. Cosa è successo dopo tre mesi",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ニューヨークでは、60ドルのパンを買うためにラインを作っていた。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "967e7803663d47fd5bebc21b",
+      "date": "2026-12-09T08:30:42+00:00",
+      "url": "https://cinecittanews.it/e-morto-frank-miller-icona-del-fumetto-e-regista",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "È morto Frank Miller, icona del fumetto e regista",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "漫画のアイコン・監督、フランク・ミラーが死去。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "38c804ba32cb37dd8609bb63",
+      "date": "2026-12-09T08:00:00+00:00",
+      "url": "https://www.vogue.it/article/scarpe-modelli-tendenze-autunno-inverno",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "5 scarpe di tendenza dell'autunno inverno 2026 2027",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "5 秋の冬のトレンド靴 2026 2027",
+        "summary": ""
+      }
+    },
+    {
+      "id": "f19ccc5825db6395689d9111",
+      "date": "2026-12-09T05:30:00+00:00",
+      "url": "https://www.vogue.it/oroscopo/article/oroscopo-oggi-bilancia",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Oroscopo di oggi della Bilancia: cosa ti riservano le stelle?",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "予算の今日のホロスコープ:星は何を保有していますか?",
+        "summary": ""
+      }
+    },
+    {
+      "id": "b50a8c56164492098a7540e7",
+      "date": "2026-12-09T05:30:00+00:00",
+      "url": "https://www.vogue.it/oroscopo/article/oroscopo-oggi-vergine",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Oroscopo di oggi della Vergine: cosa ti riservano le stelle?",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "天皇陛下の日記:星は何を守っているのか?",
+        "summary": ""
+      }
+    },
+    {
+      "id": "13138f8a6a51baf22fb24716",
+      "date": "2026-12-09T05:30:00+00:00",
+      "url": "https://www.vogue.it/oroscopo/article/oroscopo-oggi-cancro",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Oroscopo di oggi del Cancro: cosa ti riservano le stelle?",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "がんの日記:星は何を守っているのか?",
+        "summary": ""
+      }
+    },
+    {
+      "id": "daf3a9f53954da952016b479",
+      "date": "2026-12-09T05:30:00+00:00",
+      "url": "https://www.vogue.it/oroscopo/article/oroscopo-oggi-ariete",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Oroscopo di oggi dell'Ariete: cosa ti riservano le stelle?",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "今日のアリエテス・ホロスコープ:星は何を保有しているのか?",
+        "summary": ""
+      }
+    },
+    {
+      "id": "2e0697e96cdbe8b5e70fad8d",
+      "date": "2026-12-08T22:00:00+00:00",
+      "url": "https://www.artribune.com/professioni-e-professionisti/mercato/2026/12/arcadia-aste-dicembre-2026",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Da Afro a Dorazio, ecco le opere in asta da Arcadia a Roma",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "アフロからドラジオへ、ここにアーカディアからローマへのアスタの作品",
+        "summary": ""
+      }
+    },
+    {
+      "id": "7f92a7e6918a06af55c08bef",
+      "date": "2026-12-08T20:00:00+00:00",
+      "url": "https://www.artribune.com/editoria/2026/12/libreria-sopra-la-penna-garfagnana-nuovo-spazio-alba-donati",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Tra i boschi della Garfagnana una poetessa ha aperto la libreria dei sogni (ora diventa anche punto ristoro)",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ガーファニャナの森の中で、詩人は夢の図書館を開いた(現在も復活点となっている)",
+        "summary": ""
+      }
+    },
+    {
+      "id": "ccd8e2a2d8ed725b56c0400d",
+      "date": "2026-12-08T19:00:00+00:00",
+      "url": "https://www.artribune.com/editoria/fumetti/2026/12/morto-fumettista-frank-miller",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "È morto Frank Miller, l’uomo che ha rivoluzionato il fumetto",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "フランク・ミラー、漫画を革命させた男が亡くなった。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5b1e069c3a0bad28e92f2efe",
+      "date": "2026-12-08T18:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/2026/12/bepi-romagnoni-citta-di-castello",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Quando i ritagli dei rotocalchi entrano nei quadri. Una mostra riapre il caso Bepi Romagnoni",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "イスラエルでは、人々が一生懸命発展した時点で、彼らは再びビッピー・ロマンゴーニの事件を起こす。",
+        "summary": ""
+      }
+    },
+    {
       "id": "fb83a9b7791114fc2d1fa72a",
       "date": "2026-12-08T11:45:30+01:00",
       "url": "https://milano.repubblica.it/cronaca/2026/12/08/news/garofano_intervista_tv_indagato_tranquillo_garlasco_stasi-425780250",
