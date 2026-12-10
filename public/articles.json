@@ -1,6 +1,537 @@
 {
   "articles": [
     {
+      "id": "0233353b9959a90ce410b4ce",
+      "date": "2026-12-10T15:19:05+01:00",
+      "url": "https://www.repubblica.it/green-and-blue/2026/12/10/foto/nikon_comedy_wildlife_awards_2026_gli_scatti_premiati_per_la_natura_piu_divertente-425785673/1",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Nikon Comedy Wildlife Awards 2026, gli scatti premiati per la natura più divertente",
+        "summary": "Oltre diecimila immagini in concorso, provenienti da 112 Paesi hanno partecipato ai Nikon Comedy Wildlife Awards 2026, il concorso internazionale che ogni anno celebra il versante più…",
+        "detail": "Oltre diecimila immagini in concorso, provenienti da 112 Paesi hanno partecipato ai Nikon Comedy Wildlife Awards 2026, il concorso internazionale che ogni anno celebra il versante più buffo, sorprendente e imprevedibile della natura. Premiati gli istanti più buffi della vita..."
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ニコン・コメディ・ワイルドライフ賞2026、最も面白い自然賞を受賞",
+        "summary": "全国112カ国からの1000枚以上の写真が、毎年開催される国際コンテスト「ニコン・コメディ・ワイルドライフ賞2026」に参加しています。",
+        "detail": "コンテストには112カ国からの1000枚以上の写真が参加し、毎年自然の中で最も驚くべき、予測不可能な輝きを祝うNikon Comedy Wildlife Awards2026に参加しました。"
+      }
+    },
+    {
+      "id": "a67f366b5802619fdf15272e",
+      "date": "2026-12-10T14:15:15+00:00",
+      "url": "https://www.rainews.it/video/2026/12/sara-sanremo-mariasole-pollio-de-martino-e-amatissimo-e-il-conduttore-giusto-2d253857-4599-49bf-a746-d9ee079cf808.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Sarà Sanremo, Mariasole Pollio: \"De Martino è amatissimo, è il conduttore giusto\"",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "マリソール・ポリオ(Mariasole Pollio)は「マーティーノはとても親切で、正しい運転手だ」と述べた。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "084af9020ae4e6643d1d9b0f",
+      "date": "2026-12-10T15:12:10+01:00",
+      "url": "https://www.repubblica.it/politica/2026/12/10/news/bilancio_ue_consiglio_europeo_costa_sanchez_macron_meloni-425785585",
+      "source": "la Repubblica",
+      "category": "news",
+      "it": {
+        "title": "Consiglio europeo, la discussione sul bilancio rinviata a gennaio. Ma si rischia lo stallo",
+        "summary": "La richiesta è arrivata da Sánchez, perché il suo mandato è in scadenza.",
+        "detail": "La richiesta è arrivata da Sánchez, perché il suo mandato è in scadenza. Ma nel nuovo anno sono attese elezioni anche in Francia e in Italia. E il problema potrebbe porsi di nuovo"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "欧州理事会、予算議論が1月に延期されますが、崩壊の危険性",
+        "summary": "彼の任期が終了しているため、サンチェス氏はその要請を提出した。",
+        "detail": "フランスとイタリアの大統領選挙が予想されますが、この問題は再び発生する可能性があります。"
+      }
+    },
+    {
+      "id": "a03472f7400489b59e8a0275",
+      "date": "2026-12-10T14:00:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/sanremo-77-sara-sanremo-sei-giovani-in-corsa-per-un-posto-tra-i-big-de-martino-conferenza-d74dd3a3-c92f-48ed-860d-112eb955e5a3.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Sanremo 77, Stefano De Martino: \"Sarà un Festival contemporaneo, figlio del nostro tempo\"",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "サンレモ77,ステファノ・デ・マルティーノ:「現代のフェスティバル、私たちの時代の息子になるだろう」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "4fe8063d0c8909ceb4c1ef0f",
+      "date": "2026-12-10T13:56:34+00:00",
+      "url": "https://www.vogue.it/article/zendaya-scarpe-armadillo-alexander-mcqueen-outfit",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Zendaya sfoggia le scarpe Armadillo di Alexander McQueen, un pezzo di storia della moda e testamento creativo del designer",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "Zendayaは、デザイナーのファッションストーリーとクリエイティブな遺言の一部であるアレクサンダー・マクウィンの靴を脱ぎ出す。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "7fde2534cb1e02c2982725c9",
+      "date": "2026-12-10T13:52:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/arriva-euro-digitale-emesso-dalla-bce-affianchera-i-contanti-senza-sostituirli-3a3328c4-cd2a-4693-8834-ef62fa92d5f2.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Arriva l'euro digitale: emesso dalla BCE, affiancherà i contanti senza sostituirli",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "デジタルユーロが到着:ECBから発行され、現金は置き換えられずに表示されます。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "0e790e1704179d4a2bf89297",
+      "date": "2026-12-10T13:48:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/dario-amodei-anthropic-persona-dellanno-2026-per-time-7ff30659-43d2-48f2-818b-d4d7b24da452.html",
+      "source": "RaiNews",
+      "category": "tech",
+      "it": {
+        "title": "Dario Amodei, ceo di Anthropic, 'persona dell'anno' 2026 per Time",
+        "summary": ""
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ダリオ・アモデイ(Dario Amodei)は、タイムの「2026年年の人物」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "c31c04fabe414b07f458f134",
+      "date": "2026-12-10T14:47:48+01:00",
+      "url": "https://www.repubblica.it/economia/2026/12/10/news/maserati_piano_cina_cassino_modena_jac_hima_yinwang_levante_2028-425785569",
+      "source": "la Repubblica",
+      "category": "design",
+      "it": {
+        "title": "Maserati parlerà anche cinese, il rilancio passa dagli accordi con Hima, Jac e Yinwang",
+        "summary": "Presentato il piano strategico: primo modello nel 2028, accordi globali con società del Dragone su tecnologie e per il mercato di Pechino.",
+        "detail": "Presentato il piano strategico: primo modello nel 2028, accordi globali con società del Dragone su tecnologie e per il mercato di Pechino. La fabbrica di Cassino centrale per la produzione, il quartier generale di Modena per sviluppo e design"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "マセラティも中国語を話し、リハビリはヒマ、ジャック、インワングとの合意を通過する。",
+        "summary": "戦略計画:最初のモデル2028年、テクノロジーと北京市場に関するドラゴン企業とのグローバル協定。",
+        "detail": "戦略計画を紹介:2028年の最初のモデル、テクノロジーと北京市場に関するドラゴン企業とのグローバル協定。"
+      }
+    },
+    {
+      "id": "3adee3b64af78dce2a0e81bf",
+      "date": "2026-12-10T13:47:31+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/storie/repubblica-ceca-carpa-viva-vasca-bagno-natale-divieto-tradizione",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Il Paese europeo dove a Natale si tiene un pesce vivo nella vasca da bagno (e perché si vuole vietare questa tradizione)",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ヨーロッパの国では、クリスマスに水浴場で生きている魚を保管しています(そしてなぜこの伝統を禁止したいのですか)",
+        "summary": ""
+      }
+    },
+    {
+      "id": "00b027fef223dd7d3a3aa5f1",
+      "date": "2026-12-10T13:45:58+00:00",
+      "url": "https://www.gamberorosso.it/notizie/vino/degustazioni/miglior-rosato-sotto-15-euro-tenuta-sovestro",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "A San Gimignano due sorelle fanno un rosato da soli due anni che è già il migliore d’Italia per qualità prezzo",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "サン・ギミニガーノで2人の姉妹が、イタリアで最高の品質価格で2年ぶりのピンクを作っています。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "dedb7bf184e81ec14a432179",
+      "date": "2026-12-10T13:44:44+00:00",
+      "url": "https://cinecittanews.it/black-doves-rinnovata-per-una-terza-stagione-la-serie-tv-con-keira-knightley",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "‘Black Doves’, rinnovata per una terza stagione la serie con Keira Knightley",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "『ブラック・ドーヴェス』シーズン3をケイラ・ナイトリーと再生",
+        "summary": ""
+      }
+    },
+    {
+      "id": "11d2d9cdc0c6f560a0f53d12",
+      "date": "2026-12-10T13:30:50+00:00",
+      "url": "https://cinecittanews.it/viktoria-wasilewski-nuova-presidente-degli-editori-media-audiovisivi",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Viktoria Wasilewski nuova presidente degli Editori Media Audiovisivi",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ヴィクトリア・ワシルフスキー(Viktoria Wasilewski) オーディオビジュアルメディア編集会の新社長",
+        "summary": ""
+      }
+    },
+    {
+      "id": "cf417b2f4b3b5c8e914c2b50",
+      "date": "2026-12-10T13:03:52+00:00",
+      "url": "https://cinecittanews.it/cinema-italia-gioia-mia-vince-il-festival-itinerante-tedesco",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Cinema! Italia!, ‘Gioia mia’ vince il festival itinerante tedesco",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "イタリア映画!『Gioia mia』がドイツ・イーターン・フェスティバルで優勝",
+        "summary": ""
+      }
+    },
+    {
+      "id": "54e81ef7b33a558138b9c521",
+      "date": "2026-12-10T12:59:43+00:00",
+      "url": "https://cinecittanews.it/i-luoghi-dellanima-con-kasia-smutniak-ed-elena-sofia-ricci",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "I luoghi dell’anima con Kasia Smutniak ed Elena Sofia Ricci",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "カシア・スムトニアクとエレナ・ソフィア・リッチ",
+        "summary": ""
+      }
+    },
+    {
+      "id": "61881d60dad650ba34329862",
+      "date": "2026-12-10T12:20:13+00:00",
+      "url": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/biondi-santi-benvenuto-brunello",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Perché Biondi Santi diserta i grandi eventi sul vino: “Tornare a Benvenuto Brunello? Se cambia il format”",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "なぜビオンディ・サンティはワインの大きなイベントを描いたのか: 「ブリュッセルへ戻る?フォーマットが変われば」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "328f757b11c8f5609a6d2d54",
+      "date": "2026-12-10T12:15:29+00:00",
+      "url": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/calo-consumi-vino-europa",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "In Europa i consumi di vino diminuiranno dell’1,2% l’anno fino al 2035",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ヨーロッパのワイン消費量は2035年までに年間1.2%減少する。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "220f74e2c9169e9e41c2eb11",
+      "date": "2026-12-10T12:10:00+00:00",
+      "url": "https://www.vogue.it/article/wes-anderson-salon-kulm-hotel-st-moritz",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "St. Moritz, Wes Anderson al Kulm Hotel firma il nuovo Salon, uno spazio ispirato alla tradizione dei salotti svizzeri",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "セントモリッツ、ウェス・アンダーソンはクルムホテルで新しいサロンに署名し、スイスのサロットの伝統にインスピレーションを与えるスペースです。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "269eb830ea370bf9284483d2",
+      "date": "2026-12-10T12:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/2026/12/festival-del-design-mediterraneo-matera-guida",
+      "source": "Artribune",
+      "category": "design",
+      "it": {
+        "title": "A Matera è nato un festival che ridisegna la geografia della creatività mediterranea. La guida",
+        "summary": ""
+      },
+      "tags": [
+        "Matera",
+        "マテーラ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "マテラでは、地中海の創造性の地理を再設計するフェスティバルが誕生しました。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6ead3d24c398748fbc94d3f4",
+      "date": "2026-12-10T12:34:52+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/10/news/dopamine_sites_dipendenza_shopping_cosa_sono-425785146",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Dopamine sites, comprare senza comprare: così si sazia il desiderio di shopping salvando il conto",
+        "summary": "Il fenomeno sta spopolando in Corea del Sud tra i giovani della Gen Z.",
+        "detail": "Il fenomeno sta spopolando in Corea del Sud tra i giovani della Gen Z. Ma gli esperti mettono in guardia: “La dipendenza può aumentare”"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ドーパミンサイト、購入なしで買う:あなたはアカウントを保存してショッピングの欲求を満たす方法",
+        "summary": "韓国では、Z世代の若者たちの間でこの現象が広がっています。",
+        "detail": "韓国ではZ世代の若者たちの間でこの現象が広がっているが、専門家は「依存症が増える」と警告している。"
+      }
+    },
+    {
+      "id": "a32ca50ec78a61043cd8998d",
+      "date": "2026-12-10T11:23:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/quanto-consuma-chatgpt-una-domanda-semplice-equivale-a-15-secondi-di-tv-lo-svela-openai-0b587b44-8f3b-4952-8584-eef16d23a95e.html",
+      "source": "RaiNews",
+      "category": "tech",
+      "it": {
+        "title": "Quanto consuma ChatGpt, una domanda semplice equivale a 15 secondi di tv. Lo svela OpenAI",
+        "summary": ""
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "どれだけChatGptを消費するか、単純な質問は15秒のテレビに等しい。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "d9050fd74c9858d46dcea764",
+      "date": "2026-12-10T11:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/ugo-nespolo-scritti-skira",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "“Oggi gli unici a credere nell’arte sono i dilettanti”. Intervista a Ugo Nespolo",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "「今、芸術を信じる唯一の人々は愛好家だ」とウゴ・ネスポロのインタビュー",
+        "summary": ""
+      }
+    },
+    {
+      "id": "9d2a76e01ed8d5bad4abf27f",
+      "date": "2026-12-10T11:00:00+00:00",
+      "url": "https://www.istat.it/comunicato-stampa/fragilita-dei-comuni-italiani-anni-2021-2023",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Fragilità dei comuni italiani – Anni 2021-2023",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "イタリアの都市の脆弱性 - 2021-2023年",
+        "summary": ""
+      }
+    },
+    {
+      "id": "ac1ba44fda70118b72727fc1",
+      "date": "2026-12-10T10:39:40+00:00",
+      "url": "https://www.vogue.it/article/matthieu-blazy-passione-arte-collezioni-moda",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Matthieu Blazy e l'arte sono una cosa sola, come confermano le sue collezioni per Chanel",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "マシュー・ブラジーと芸術は、シャネルのコレクションが確認したように、一つだけです。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "8ea328324fa8cc7274bb903a",
+      "date": "2026-12-10T10:01:52+00:00",
+      "url": "https://www.istat.it/comunicato-stampa/noi-italia-100-statistiche-per-capire-il-paese-in-cui-viviamo-edizione-2026-2",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Noi Italia – 100 statistiche per capire il Paese in cui viviamo",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "イタリア - 私たちが住む国を理解するための100の統計",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6881777d07cfe6c5b52684a5",
+      "date": "2026-12-10T10:00:00+00:00",
+      "url": "https://www.artribune.com/arti-performative/cinema/2026/12/50-anni-abba-documentario-sky-arte",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "50 anni di musica degli ABBA in un documentario su Sky Arte",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "スカイ・アートのドキュメンタリー映画でABBAの音楽50年",
+        "summary": ""
+      }
+    },
+    {
+      "id": "72f2b9845d850d9c33fe6745",
+      "date": "2026-12-10T10:00:00+00:00",
+      "url": "https://www.istat.it/produzione-editoriale/noi-italia-100-statistiche-per-capire-il-paese-in-cui-viviamo-edizione-2026",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Noi Italia – 100 statistiche per capire il Paese in cui viviamo Edizione 2026",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "我々 イタリア - 私たちが住む国を理解するための100の統計 エディション2026",
+        "summary": ""
+      }
+    },
+    {
+      "id": "eada829abbb43d23168932ca",
+      "date": "2026-12-10T09:40:44+00:00",
+      "url": "https://www.vogue.it/article/cosa-vedere-a-rio-de-janeiro-brasile-spiagge-indirizzi-arte-boutique-hotel-ristoranti",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Cosa vedere a Rio de Janeiro oltre le spiagge: artisti indipendenti, boutique hotel e le nuove tavole della gastronomia brasiliana",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ビーチを超えてリオデジャネイロで見るもの:独立したアーティスト、ブティックホテルとブラジルの料理の新しいテーブル",
+        "summary": ""
+      }
+    },
+    {
+      "id": "93eae2ed8169a383eee45571",
+      "date": "2026-12-10T09:00:00+00:00",
+      "url": "https://www.artribune.com/editoria/2026/12/libro-provincia-cosmica",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Gli artisti che vivono in provincia raccontati da Artribune diventano un libro",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "アートリブーンで語られた県に住むアーティストが本となった。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "8eff6584756798e8ff15c66b",
+      "date": "2026-12-10T08:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/artisti-marziali-podcast-veronica-santi-alchemilla",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "C’è un podcast in cui gli artisti italiani salgono sul ring e si raccontano senza filtri",
+        "summary": ""
+      },
+      "tags": [
+        "Bologna",
+        "ボローニャ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "イタリアのアーティストがリングに登り、フィルターなしで話すポッドカップがあります。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "a91b07338a0fe8d5c2173398",
+      "date": "2026-12-10T07:55:25+00:00",
+      "url": "https://www.agid.gov.it/it/notizie/agid-partecipa-allinternet-governance-forum-2026-di-nairobi",
+      "source": "AgID",
+      "category": "tech",
+      "it": {
+        "title": "AgID partecipa all’Internet Governance Forum 2026 di Nairobi",
+        "summary": ""
+      },
+      "tags": [
+        "intelligenza artificiale",
+        "diritti"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ナイロビで開催される2026年インターネット管理フォーラム",
+        "summary": ""
+      }
+    },
+    {
       "id": "6d532c74c87da915b642bca2",
       "date": "2026-12-09T11:03:37+00:00",
       "url": "https://www.vogue.it/article/mostra-oriana-fallaci-milano-2026-intervista-nipote-edoardo-perazzi",
