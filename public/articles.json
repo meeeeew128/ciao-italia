@@ -1,6 +1,549 @@
 {
   "articles": [
     {
+      "id": "d260fb38505fcbb9994e71cf",
+      "date": "2026-12-11T14:49:08+00:00",
+      "url": "https://www.vogue.it/article/celebrities-che-hanno-tagliato-capelli-caschetto-2026",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Caschetto 2026: 8 tagli bob delle celebrities più belli",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "シャツ2026:最も美しい有名人の8つのボブカット",
+        "summary": ""
+      }
+    },
+    {
+      "id": "447d5d0c869a76d21edb980a",
+      "date": "2026-12-11T14:45:28+00:00",
+      "url": "https://cinecittanews.it/the-spot-claire-danes-ed-ewan-mcgregor-nel-trailer",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "‘The Spot’, Claire Danes ed Ewan McGregor nel trailer",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "『The Spot』、クレア・デーンズとエヴァン・マクグレゴー",
+        "summary": ""
+      }
+    },
+    {
+      "id": "efaa36cf3002ba94e82d2e00",
+      "date": "2026-12-11T14:24:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/presidenti-camere-inviano-lettere-per-nomine-dufficio-componenti-vigilanza-rai-b8b284b8-6d9f-4f5d-ba0e-6355e06fe3dd.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Presidenti Camere inviano lettere per nomine d'ufficio componenti Vigilanza Rai",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "大統領会議は、Rai監視部門の任命に手紙を送る",
+        "summary": ""
+      }
+    },
+    {
+      "id": "4b24876b6b8a422a3f0d6dfa",
+      "date": "2026-12-11T14:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/architettura/2026/12/stazione-metropolitana-colosseo-fori-imperiali-prix-versailles",
+      "source": "Artribune",
+      "category": "design",
+      "it": {
+        "title": "A Roma c’è la stazione della metropolitana più bella del mondo. Premiata la nuova Colosseo-Fori Imperiali",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "世界で最も美しい地下鉄駅がローマにあり、新しいコロセオ・フォーリ・イペリアル賞を受賞",
+        "summary": ""
+      }
+    },
+    {
+      "id": "cb667bc786d83ba859389b81",
+      "date": "2026-12-11T13:46:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/intelligenza-artificiale-frena-la-corsa-ai-data-center-nscale-sostenuta-da-nvidia-ferma-i-lavori-in-west-virginia-usa-38eb7443-b46e-4cdb-8d4e-80f8c34d935d.html",
+      "source": "RaiNews",
+      "category": "tech",
+      "it": {
+        "title": "Intelligenza artificiale, frena la corsa ai data center: Nscale ferma i lavori",
+        "summary": ""
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "人工知能、データセンターへの走行を妨げる:Nscaleは仕事を止める",
+        "summary": ""
+      }
+    },
+    {
+      "id": "7c01f223af3fd8d3083466ab",
+      "date": "2026-12-11T13:30:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/blitz-contro-il-clan-nuvoletta-orlando-23-misure-cautelari-sequestrati-800mila-euro-ca61fb90-162a-47fd-82f8-7ed7316b2cdf.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Blitz contro il clan Nuvoletta-Orlando: 23 misure cautelari. Sequestrati 800mila euro",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ブリッツ対ヌヴォレッタ・オーランド(Nuvoletta-Orlando)クラン:23の予防措置、800万ユーロを奪われた",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3daaa53a2f78dc693864971d",
+      "date": "2026-12-11T13:25:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/torino-aperta-la-cattedrale-dei-libri-la-sala-lettura-piu-grande-deuropa-vale-2006bbb0-b463-4a7b-bc47-fd002f86d71c.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Torino, aperta la cattedrale dei libri: la sala lettura più grande d'Europa",
+        "summary": ""
+      },
+      "tags": [
+        "Torino",
+        "トリノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ヨーロッパ最大の読書ホール(Torino: The Greatest Reading Room in Europe)",
+        "summary": ""
+      }
+    },
+    {
+      "id": "026d36d2d2ff51520c8ad4ab",
+      "date": "2026-12-11T13:18:21+00:00",
+      "url": "https://www.rainews.it/rubriche/tg2siviaggiare/video/2026/12/TG2-Si-Viaggiare-del-11122026-e0cd8f6c-14ae-4577-b9ca-17265b690c89.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "TG2 Sì, Viaggiare del 11/12/2026",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "TG2 はい、旅行 11/12/2026",
+        "summary": ""
+      }
+    },
+    {
+      "id": "42415bd780c651dabfbf46e0",
+      "date": "2026-12-11T13:12:06+00:00",
+      "url": "https://www.vogue.it/gallery/opening-boutique-novita-2026",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Tutti gli opening del 2026 da non perdere",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "2026年のオープニングは、忘れられない。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1e4b99f846895b838b64e4f8",
+      "date": "2026-12-11T13:00:00+00:00",
+      "url": "https://www.artribune.com/editoria/2026/12/palazzo-olivetti-firenze-libro-intervista",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Un libro sulla storia di Palazzo Olivetti, l’edificio più sperimentale del Novecento a Firenze",
+        "summary": ""
+      },
+      "tags": [
+        "Firenze",
+        "フィレンツェ",
+        "lavoro"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "オリヴェティ宮殿、フィレンツェで19世紀の最も実験的な建物",
+        "summary": ""
+      }
+    },
+    {
+      "id": "50d034f6e7c3d150c5d5f6dc",
+      "date": "2026-12-11T12:52:47+00:00",
+      "url": "https://www.vogue.it/article/vanessa-scalera-valentino-look-premiere-nella-gioia-e-nel-dolore",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Vanessa Scalera conquista Roma in Valentino: i due look by Alessandro Michele per presentare Nella gioia e nel dolore di Ferzan Ozpetek",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ヴァネッサ・スカレーラがバレンタインでローマを征服:アレサンドロ・ミシェルの2つの見た目は、フェルザン・オズペテックの喜びと痛みの中で紹介する",
+        "summary": ""
+      }
+    },
+    {
+      "id": "645c0264759a4389d4ae9a9d",
+      "date": "2026-12-11T12:00:00+00:00",
+      "url": "https://www.artribune.com/turismo/2026/12/mateturisti-itinerari-architettura-arte",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Chi sono i Mateturisti? I turisti che esplorano l’arte e l’architettura con lo sguardo della matematica",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "芸術と建築を数学の視点で探求する観光客",
+        "summary": ""
+      }
+    },
+    {
+      "id": "ecb5b4c3bc42646897c198d5",
+      "date": "2026-12-11T11:28:02+00:00",
+      "url": "https://cinecittanews.it/netflix-annuncia-hanno-tutti-ragione-la-nuova-serie-di-paolo-sorrentino",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "‘Hanno tutti ragione’, Netflix annuncia la nuova serie di Paolo Sorrentino",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "「すべての人が正しい」、Netflixがパウロ・ソレンティーノの新シリーズを発表",
+        "summary": ""
+      }
+    },
+    {
+      "id": "cf21e01a0871236e13e95c75",
+      "date": "2026-12-11T11:11:31+00:00",
+      "url": "https://www.vogue.it/article/cara-delevingne-now-serving-video-ricette",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Cara Delevingne è la protagonista di Now Serving: tra fornelli, confessioni e il suo amore per la musica",
+        "summary": ""
+      },
+      "tags": [
+        "lavoro"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "キャラ・デレヴィンヌはノー・サービングの主人公です:オーナー、告白と彼女の音楽への愛",
+        "summary": ""
+      }
+    },
+    {
+      "id": "992b4b780ff4bc6593b8d0ec",
+      "date": "2026-12-11T11:05:25+00:00",
+      "url": "https://cinecittanews.it/bando-lo-spiraglio-filmfestival-della-salute-mentale",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Lo Spiraglio festival della Salute Mentale dal 7 al 10 aprile 2027",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "2027年4月7日から10日までの精神保健祭",
+        "summary": ""
+      }
+    },
+    {
+      "id": "bec625c80c0e171a2fa6af2c",
+      "date": "2026-12-11T11:00:25+00:00",
+      "url": "https://www.istat.it/comunicato-stampa/le-esportazioni-delle-regioni-italiane-iii-trimestre-2026",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Le esportazioni delle Regioni italiane – III trimestre 2026",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "イタリア地域の輸出(2026年第3四半期)",
+        "summary": ""
+      }
+    },
+    {
+      "id": "ef959cef537f6605ef2b3e31",
+      "date": "2026-12-11T11:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/dorazio-catalogo-skira",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Ecco chi era Piero Dorazio. I figli raccontano il grande artista in questa intervista",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "これがピエロ・ドラジオだった。子どもたちはこのインタビューで偉大なアーティストを語る",
+        "summary": ""
+      }
+    },
+    {
+      "id": "e7021d2d238409db1c06a4a2",
+      "date": "2026-12-11T10:50:37+00:00",
+      "url": "https://cinecittanews.it/secret-level-2-amazon-svela-i-dieci-videogiochi-al-centro-della-nuova-stagione",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "‘Secret Level 2’, Amazon svela i dieci videogiochi al centro della nuova stagione",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "『Secret Level 2』、アマゾンが新シーズンのトップ10のビデオゲームを発表",
+        "summary": ""
+      }
+    },
+    {
+      "id": "0901c75fefbd1ebc9b70ee72",
+      "date": "2026-12-11T10:33:31+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/storie/mercato-fusina-milano-dove-mangiare-pescheria-macelleria",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "A Milano c’è un piccolo mercato del 1947 dove si mangia pesce fresco e si fa spesa",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ミラノには1947年の小さな市場があり、新鮮な魚を食べておく。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "70a15c3ce8d45432cd171bd9",
+      "date": "2026-12-11T10:10:42+00:00",
+      "url": "https://www.gamberorosso.it/notizie/attualita/natale-regalare-degustazione-vino-cantine-trentino",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "In Trentino si può regalare un fine settimana tra vigneti di montagna, degustazioni e mercatini di Natale",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "トレンティーノでは、山のワイン屋、味わいやクリスマスマーケットの間で週末をプレゼントすることができます。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "a14eab3edec20cd4007d58ed",
+      "date": "2026-12-11T10:08:16+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/miniguide/ischia-inverno-dove-mangiare-ristoranti-terme-sorgeto",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "L’isola del Golfo di Napoli dove si fa il bagno caldo anche a dicembre. Ecco dove mangiare",
+        "summary": ""
+      },
+      "tags": [
+        "Napoli",
+        "ナポリ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ナポリ湾の島では、12月にも暖かい風呂に入ります。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "29b39ebe576ac65385482062",
+      "date": "2026-12-11T10:00:05+00:00",
+      "url": "https://www.istat.it/comunicato-stampa/il-mercato-del-lavoro-iii-trimestre-2026",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Il mercato del lavoro – III trimestre 2026",
+        "summary": ""
+      },
+      "tags": [
+        "lavoro"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "労働市場 - 2026年第3四半期",
+        "summary": ""
+      }
+    },
+    {
+      "id": "9f29565416b752a6b23700f1",
+      "date": "2026-12-11T09:36:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/cuore-e-ia-da-ecg-a-avatar-per-pazienti-arriva-la-bussola-per-i-cardiologi-salute-e-tecnologia-40e15613-1b21-4d10-a7cb-dca5cf0c6dc0.html",
+      "source": "RaiNews",
+      "category": "tech",
+      "it": {
+        "title": "Cuore e IA: da ECG a avatar per pazienti, ecco la \"bussola\" per i cardiologi",
+        "summary": ""
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "心臓とAI:ECGから患者向けのアバターまで、ここは心臓学者のための「ボクシング」です。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "999d5c83e63b9b3ef69da4f1",
+      "date": "2026-12-11T09:00:24+00:00",
+      "url": "https://www.istat.it/comunicato-stampa/produzione-industriale-ottobre-2026",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Produzione industriale – Ottobre 2026",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "産業生産 - 2026年10月",
+        "summary": ""
+      }
+    },
+    {
+      "id": "0d905373bb3d49a5b633cc0d",
+      "date": "2026-12-11T09:00:00+00:00",
+      "url": "https://www.artribune.com/arti-performative/teatro-danza/2026/12/catalogo-marta-ciappina",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Una danzatrice mette in scena il proprio addio al palcoscenico. Ma sarà davvero l’ultimo?",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "舞台に別れを告げる女優が登場しますが、本当に最後の女優になるのでしょうか?",
+        "summary": ""
+      }
+    },
+    {
+      "id": "37b01af9cc4a633a0cb595f4",
+      "date": "2026-12-11T08:11:37+00:00",
+      "url": "https://www.gamberorosso.it/notizie/ristoranti/hambo-napoli-paninoteca-hamburger-smorfia-ricevitoria-lotto",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Due chimici farmaceutici hanno trasformato una vecchia ricevitoria del lotto di Napoli in una paninoteca",
+        "summary": ""
+      },
+      "tags": [
+        "Napoli",
+        "ナポリ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "2人の薬物化学者が、ナポリのロットの古いレセプションをパニノテックに変えた。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "4688e5b1c1f23f3412046eb6",
+      "date": "2026-12-11",
+      "url": "https://www.domusweb.it/it/notizie/gallery/2026/12/11/wes-anderson-interni-hotel-alpi-kulm-st-moritz.html",
+      "source": "Domus",
+      "category": "design",
+      "it": {
+        "title": "Wes Anderson ha disegnato gli interni di un hotel sulle Alpi, che puoi visitare",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ウェス・アンダーソンはアルプスのホテルのインテリアをデザインし、訪れることができます。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "b314d6ed3bcea501f8c082ad",
+      "date": "2026-12-11",
+      "url": "https://www.domusweb.it/it/notizie/2026/12/11/sanremo-2027-logo-marcello-maloberti-ai-meme.html",
+      "source": "Domus",
+      "category": "design",
+      "it": {
+        "title": "Tutti usano l’AI per imitare il logo anti-AI di Sanremo",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "誰もがAIを使用してサンレモの反AIロゴを模<unk>する",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3f25107ae3f86b497c670b9c",
+      "date": "2026-12-11",
+      "url": "https://www.domusweb.it/it/notizie/2026/12/11/italia-resistenza-paesaggio-architettura-rigenerazione.html",
+      "source": "Domus",
+      "category": "design",
+      "it": {
+        "title": "L’Italia che resiste: ripensare il paesaggio, ricucire il territorio",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "イタリアが抵抗する:風景を再検討し、領土を荒廃させる",
+        "summary": ""
+      }
+    },
+    {
+      "id": "91ada6fd70a7182f9adc96db",
+      "date": "2026-12-10T15:32:04+00:00",
+      "url": "https://www.istat.it/bando-di-gara/cig-bdb0e1173e-servizio-di-catering-per-la-quinta-edizione-del-workshop-on-methodologies-for-official-statistics",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "CIG BDB0E1173E – Servizio di catering per la quinta edizione del “Workshop on Methodologies for Official Statistics”",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "CIG BDB0E1173E - 「公式統計のための方法論ワークショップ」第5版の食事サービス",
+        "summary": ""
+      }
+    },
+    {
       "id": "0233353b9959a90ce410b4ce",
       "date": "2026-12-10T15:19:05+01:00",
       "url": "https://www.repubblica.it/green-and-blue/2026/12/10/foto/nikon_comedy_wildlife_awards_2026_gli_scatti_premiati_per_la_natura_piu_divertente-425785673/1",
