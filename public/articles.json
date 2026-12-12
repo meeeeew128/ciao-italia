@@ -1,6 +1,557 @@
 {
   "articles": [
     {
+      "id": "9070bf55ef4f6c5de39c0825",
+      "date": "2026-12-12T15:41:20+01:00",
+      "url": "https://www.repubblica.it/spettacoli/teatro-danza/2026/12/12/news/armando_celso_teo_teocoli_derby_milano-425790634",
+      "source": "la Repubblica",
+      "category": "cinema",
+      "it": {
+        "title": "Armando Celso, morta la storica spalla di Teo Teocoli, insieme dai tempi del Derby",
+        "summary": "Il caratterista aveva 92 anni.",
+        "detail": "Il caratterista aveva 92 anni. Gli inizi in teatro con Paolo Poli, poi l’approdo al mitico cabaret milanese e il lungo sodalizio con l’attore"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "Armando Celso、テオ・テオコリの歴史的な肩が死んだ。",
+        "summary": "キャラクターは92歳。"
+      }
+    },
+    {
+      "id": "ee3679b0e2cc9b3642b134d8",
+      "date": "2026-12-12T15:29:59+01:00",
+      "url": "https://bologna.repubblica.it/cronaca/2026/12/12/news/picchiata_compagne_scuola_media_castelfranco_emilia_bullismo-425790388",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Trascinata per i capelli e buttata a terra dalle compagne di scuola, dodicenne in ospedale a Modena",
+        "summary": "L’episodio di violenza è accaduto fuori dall’istituto, una media di Castelfranco Emilia, al termine delle lezioni.",
+        "detail": "L’episodio di violenza è accaduto fuori dall’istituto, una media di Castelfranco Emilia, al termine delle lezioni. La ragazzina salvata dagli operatori dello scuolabus"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "髪の毛に切り落とされ、モデーナの病院で12歳の女子生徒から地面に投げ込まれた。",
+        "summary": "暴力事件は、講座の終わりにカステルフランコ・エミリア(Castelfranco Emilia)のメディア外で起こった。",
+        "detail": "レッスン終了後、カストルフランコ・エミリア(Castelfranco Emilia)の学校外で暴力事件が起こった。"
+      }
+    },
+    {
+      "id": "0bfce39074e02f484ed93e10",
+      "date": "2026-12-12T14:12:25+00:00",
+      "url": "https://www.rainews.it/rubriche/tg3pixel/video/2026/12/TG3-Pixel-del-12122026-26889038-96eb-40bd-b65b-76ad75c5944d.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "TG3 Pixel del 12/12/2026",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "TG3 ピクセル 12/12/2026",
+        "summary": ""
+      }
+    },
+    {
+      "id": "732a0bcac3f9b9c816f3ab14",
+      "date": "2026-12-12T14:04:00+00:00",
+      "url": "https://www.rainews.it/maratona/2026/12/trump-chiama-putin-in-ucraina-una-tregua-per-le-feste-colpiti-impianti-russi-dab4b6bf-aafa-4854-a0f1-69d4c61836dc.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Tregua natalizia Russa-Ucraina mediata da Trump. Zelensky: \"Putin vuole ancora occupare Kiev\"",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ロシア・ウクライナのクリスマスツアー、トランプ・ゼレンスキー「プーチンはまだキエフを占領したい」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "a55f8eef8053c22dfee347d2",
+      "date": "2026-12-12T14:00:00+00:00",
+      "url": "https://www.artribune.com/editoria/grafica-illustrazione/2026/12/logo-sanremo77-marcello-maloberti-meme",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Nessuno si è astenuto dal fare un meme attorno al logo del Festival di Sanremo disegnato dall’artista Marcello Maloberti",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "誰も、芸術家マルセロ・マロベルティが描いたサンレム祭りのロゴの周りでメモを作るのを止めなかった。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "457dbfa086dad5b707656cff",
+      "date": "2026-12-12T13:58:11+00:00",
+      "url": "https://www.gamberorosso.it/notizie/attualita/pizza-fetta-tendenze-futuro-pizzeria-confine-milano",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Il futuro della pizza è nella singola fetta. La previsione di Confine a Milano",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ピザの未来は単一の段落にあります。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "d5e056333bc0a2eccca698f1",
+      "date": "2026-12-12T13:57:00+00:00",
+      "url": "https://www.rainews.it/maratona/2026/12/calcio-serie-a-giornata-15-udinese-frosinone-cagliari-venezia-lecce-sassuolo-como-bologna-risultati-cronaca-aggiornamenti-diretta-highlights-sintesi-video-8106f25b-30e3-48eb-a784-15261838f224.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Serie A, in campo Cagliari-Venezia 0-0",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ",
+        "Napoli",
+        "ナポリ",
+        "Venezia",
+        "ヴェネツィア",
+        "Bologna",
+        "ボローニャ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "シリーズA、カグリアリ・ヴェネツィア 0-0",
+        "summary": ""
+      }
+    },
+    {
+      "id": "0f58ff0684140bb196aca45a",
+      "date": "2026-12-12T13:41:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/addio-allurbanista-americano-alexander-cooper-che-ha-contribuito-a-ridisegnare-manhattan-521944b7-c6a5-4a87-a912-cba1400a2c9c.html",
+      "source": "RaiNews",
+      "category": "design",
+      "it": {
+        "title": "Addio all'urbanista americano Alexander Cooper: a lui si deve l'attuale assetto di Manhattan",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "アメリカの市長アレクサンダー・クーパーに別れを告げる",
+        "summary": ""
+      }
+    },
+    {
+      "id": "d1abb70b163b8686e817a915",
+      "date": "2026-12-12T13:24:08+00:00",
+      "url": "https://www.vogue.it/article/guida-ristoranti-commedie-romantiche-indirizzi-da-provare",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Guida ai ristoranti delle commedie romantiche (da rivedere a Natale): dieci indirizzi reali in cui sono state girate le scene più famose di film e serie tv",
+        "summary": ""
+      },
+      "tags": [
+        "Napoli",
+        "ナポリ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ロマンチックなコメディのレストランへのガイド(クリスマスに再度見る):映画やテレビシリーズで最も有名なシーンが撮影された10のリアルアドレス",
+        "summary": ""
+      }
+    },
+    {
+      "id": "59d81337bef74831a87c798c",
+      "date": "2026-12-12T13:04:01+00:00",
+      "url": "https://www.rainews.it/rubriche/tg2week-end/video/2026/12/TG2-Week-End-del-12122026-9a74d271-7dd7-4914-b94e-b284949da4a1.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "TG2 Week End del 12/12/2026",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "TG2 週末 12/12/2026",
+        "summary": ""
+      }
+    },
+    {
+      "id": "15ea991bc3770b022aefc264",
+      "date": "2026-12-12T13:38:03+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/12/news/regali-natale-2026-migliori-cuffie-auricolari-425790510",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Regali Natale 2026, cuffie e auricolari tra IA e cancellazione del rumore",
+        "summary": "La cancellazione del rumore diventa sempre più sofisticata, mentre l’intelligenza artificiale trasforma gli auricolari in assistenti capaci di trascrivere e riassumere le conversazioni.",
+        "detail": "La cancellazione del rumore diventa sempre più sofisticata, mentre l’intelligenza artificiale trasforma gli auricolari in assistenti capaci di trascrivere e riassumere le conversazioni. Nove idee regalo, dalle proposte più accessibili ai dispositivi di fascia alta per chi…"
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "クリスマスプレゼント2026、AIと騒音削除の間のヘッドフォンとオーディオ",
+        "summary": "騒音の取り除きはますます複雑になり、人工知能はヘッドウォッチを助手に変換し、会話を翻訳し、再編することができる。",
+        "detail": "騒音削除はますます複雑になり、人工知能がヘッドウォッチをアシスタントに変換し、会話の翻訳と概要を得ることができます。"
+      }
+    },
+    {
+      "id": "9627e25fef4fb85802bac50c",
+      "date": "2026-12-12T12:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/architettura/2026/12/premio-architettura-legno-klimahouse-bolzano",
+      "source": "Artribune",
+      "category": "design",
+      "it": {
+        "title": "Scuole, case, spazi per il lavoro e una stazione. I finalisti del premio nazionale sull’architettura in legno",
+        "summary": ""
+      },
+      "tags": [
+        "lavoro"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "学校、家、仕事のためのスペースと駅. 木製建築に関する国立賞のファイナリスト",
+        "summary": ""
+      }
+    },
+    {
+      "id": "11b77282d599774ae9091303",
+      "date": "2026-12-12T12:45:29+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/12/news/addio_a_valerio_tosi_il_partigiano_che_salvo_un_tedesco_e_divento_fisico_nucleare-425790411",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Addio a Valerio Tosi, il partigiano che salvò un tedesco e diventò fisico nucleare",
+        "summary": "Morto a 98 anni l’ultimo membro della brigata Eugenio Impera, protagonista della liberazione di Riva del Garda.",
+        "detail": "Morto a 98 anni l’ultimo membro della brigata Eugenio Impera, protagonista della liberazione di Riva del Garda. Dopo la guerra fu assistente di Amaldi e ricercatore in Norvegia"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ドイツ人を救い、核物理学者になったバレエロ・トーシーに別れを告げる。",
+        "summary": "98歳で、リヴァ・デルガードの解放の主人公であるユゲニオ・インペラ(Eugenio Impera)が亡くなった。",
+        "detail": "アマルディのアシスタントで戦後、ノルウェーの研究者であるエウゲニオ・インペラ(Eugenio Impera)が98歳で亡くなった。"
+      }
+    },
+    {
+      "id": "a35bdb9883d14f6d1102b646",
+      "date": "2026-12-12T12:20:21+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/12/news/urbania_arrestato_il_15enne_che_ha_accoltellato_un_compagno_e_l_insegnante-425790346",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Urbania, arrestato il 15enne che ha accoltellato un compagno e l’insegnante",
+        "summary": "L'accusa è di duplice tentato omicidio.",
+        "detail": "L'accusa è di duplice tentato omicidio. Affidato a un centro di prima accoglienza a Bologna, in attesa che il Gip del tribunale per i minorenni di Ancona decida in merito alla convalida"
+      },
+      "tags": [
+        "Bologna",
+        "ボローニャ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ウルバニア、同僚と教師を誘拐した15歳の男が逮捕",
+        "summary": "容疑は二重殺人未遂である。",
+        "detail": "ボローニャのファーストホスティングセンターに委託され、アンコナの未成年の裁判所が承認について決定するのを待っている。"
+      }
+    },
+    {
+      "id": "42ce7a1dc28923cea9873f01",
+      "date": "2026-12-12T12:19:16+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/11/news/regali_tech_natale_2026_idee-425789043",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Regali Natale 2026, le idee tech e i gadget più sorprendenti",
+        "summary": "Dagli occhiali con l’IA agli speaker per la domotica e lo streaming, passando per e-reader e dispositivi per la cura personale: ecco la nostra selezione di regali tecnologici per…",
+        "detail": "Dagli occhiali con l’IA agli speaker per la domotica e lo streaming, passando per e-reader e dispositivi per la cura personale: ecco la nostra selezione di regali tecnologici per tutte le passioni, con alcune delle novità più interessanti dell'anno"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "クリスマスプレゼント2026、テクノロジーのアイデアと最も驚くべきガジェット",
+        "summary": "人工知能のメガネから家電やストリーミングのスピーカーまで、電子読者や個人的なケアデバイスに至るまで、ここでは私たちのテクノロジープレゼントの選択肢です。",
+        "detail": "インテリジェンスのメガネからホームやストリーミングのスピーカーまで、電子読者や個人的なケアデバイスに移行する:今年の最も興味深いニュースの一部を含むすべての情熱のためのテクノロジープレゼントの選択です。"
+      }
+    },
+    {
+      "id": "e7b2267f19cf228309d9142e",
+      "date": "2026-12-12T11:09:42+00:00",
+      "url": "https://cinecittanews.it/ozu-la-simmetria-di-una-vita-da-maestro",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Ozu: la simmetria di una vita da Maestro",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "オズー:マスターによる人生のシンメトリー",
+        "summary": ""
+      }
+    },
+    {
+      "id": "c4a55cd4034d423351cac995",
+      "date": "2026-12-12T11:03:45+00:00",
+      "url": "https://www.gamberorosso.it/notizie/ristoranti/vitanova-cagliari-bistrot-laura-sechi-qualita-prezzo",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Ha cambiato vita per aprire un bistrot a Cagliari dove si pranza con meno di 18 euro",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "彼は、18ユーロ未満でランチを食べるカリヤリのビストロットを開設するために人生を変えた。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "b923d768778f4d3ba37f70fe",
+      "date": "2026-12-12T11:00:00+00:00",
+      "url": "https://www.artribune.com/uncategorized/2026/12/economia-sociale-cultura",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Ecco perché la cultura dovrebbe essere al centro delle politiche per l’economia sociale",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "文化は社会経済政策の中心となる。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "7122aedcc70fa98c03cdace7",
+      "date": "2026-12-12T11:00:00+00:00",
+      "url": "https://www.vogue.it/article/zendaya-in-the-bag",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Cosa c’è nella (maxi) borsa di Zendaya? Libri letti a metà, una fotocamera analogica e il cappellino di «suo marito»",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "Zendayaのポケットに何があるのか? 半分読んだ本、アナログカメラ、そして「夫」の帽子。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "a658f90647e5b5acb1d71475",
+      "date": "2026-12-12T11:02:06+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/12/news/il_papa_ai_preti_l_italia_invecchia_la_fede_non_e_piu_scontata_interrogatevi_sulle_parrocchie-425790193",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Il Papa ai preti: “L’Italia invecchia, la fede non è più scontata: interrogatevi sulle parrocchie”",
+        "summary": "Leone XIV riceve tremila sacerdoti a San Pietro: “Sono luoghi di preghiera e di incontro con Dio?",
+        "detail": "Leone XIV riceve tremila sacerdoti a San Pietro: “Sono luoghi di preghiera e di incontro con Dio? Gli adempimenti crescono mentre le forze diminuiscono. Condividere la responsabilità con i laici. Tramonta un ordine sociale\""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "教皇は祭司たちに「イタリアは老化し、信仰はもはや破壊されていない:教会について質問してください」と述べた。",
+        "summary": "レオン14世は、聖ペテロに三千人の司祭を迎え、「これらは祈りと神との出会いの場所ですか。",
+        "detail": "レオン14世は、聖ペトロに三千人の司祭を受け取る: 「私は祈りと神との出会いの場所ですか? パワーが低下するにつれて実績が増えています。"
+      }
+    },
+    {
+      "id": "ee58ea4eb1f42ddbf4a10169",
+      "date": "2026-12-12T10:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/maocc-museo-archivio-officina-contemporaneo-avellino-valle-caudina",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Dove la ruralità immagina il futuro. In Campania apre il MAOCC, nuovo museo tra arte e memoria",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "農村が未来を想像する場所 キャンバニアでMAOCC、芸術と記憶の間の新しい博物館を開設",
+        "summary": ""
+      }
+    },
+    {
+      "id": "fd5df25ecbdfbbbc2958c8e6",
+      "date": "2026-12-12T09:07:34+00:00",
+      "url": "https://cinecittanews.it/harry-potter-j-k-rowling-non-sara-presente-alla-premiere-della-serie",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Harry Potter, J.K. Rowling non sarà presente alla première della serie",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ハリー・ポッター、ジェイ・K・ロウリングがシリーズ初登場",
+        "summary": ""
+      }
+    },
+    {
+      "id": "51e4c44f5d6718dfb15f45ca",
+      "date": "2026-12-12T09:00:00+00:00",
+      "url": "https://www.artribune.com/editoria/2026/12/sommario-mariuccia-casadio-eteroclito-edizioni",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Mariuccia Casadio racconta nel suo ultimo libro come l’arte conquistò le pagine di Vogue Italia",
+        "summary": ""
+      },
+      "tags": [
+        "lavoro"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "マリウシア・カサディオは最後の本で、芸術がヴォーグ・イタリアのページをどのように獲得したかについて語っています。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "b6ba43b1a66a451f7c80f35e",
+      "date": "2026-12-12T09:31:01+01:00",
+      "url": "https://www.repubblica.it/economia/2026/12/12/news/startup_pmi_bonus_fiscale_in_arrivo_via_libera-425790059",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Startup, torna il bonus fiscale del 30%: in arrivo il via libera di Bruxelles",
+        "summary": "Dopo quasi un anno di stop e le proteste degli investitori, il Mimit pronto a incassare lunedì la proroga europea dell'agevolazione per startup e pmi innovative.",
+        "detail": "Dopo quasi un anno di stop e le proteste degli investitori, il Mimit pronto a incassare lunedì la proroga europea dell'agevolazione per startup e pmi innovative. Sarà immediatamente operativa, con gli stessi requisiti e con effetto retroattivo dal 17 giugno"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "スタートアップ、30%の税金ボーナスを返す:ブリュッセルのフリーロードが到着",
+        "summary": "約1年の停滞と投資家の抗議の後、Mimitは月曜日にスタートアップや革新的な中小企業への欧州緩和延長を開始する準備ができています。"
+      }
+    },
+    {
+      "id": "d79430287f8a3e137d4b512f",
+      "date": "2026-12-12T08:07:48+00:00",
+      "url": "https://www.gamberorosso.it/notizie/vino/wine-gamification-indo-vino",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Wine gamification: c’è un nuovo luogo di incontro per gli appassionati di vino. E non è in cantina",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ワインガミフィクション:ワイン愛好家のための新しい出会いの場所があります。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "8dc77fdb5e861c2631620a9c",
+      "date": "2026-12-12T08:00:00+00:00",
+      "url": "https://www.artribune.com/arti-performative/musica/2026/12/concerto-cesare-cremonini-torino-palco-gio-forma",
+      "source": "Artribune",
+      "category": "design",
+      "it": {
+        "title": "Ecco come Cesare Cremonini assieme agli architetti di Giò Forma hanno ridisegnato lo spazio del concerto",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ケサール・クレモニーニとジョー・フォーマの建築家たちは、コンサートスペースを再設計した。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "c3ca2a510f9d8febf571f3c7",
+      "date": "2026-12-12T07:56:01+00:00",
+      "url": "https://www.gamberorosso.it/notizie/attualita/iginio-massari-eredi-futuro-pasticceria-italiana",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Chi sarà il prossimo Iginio Massari? Il pasticcere fa tre nomi e racconta i dolci del futuro",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "イギニア・マサリは誰になるのか? 牧師は3つの名前を付け、未来の甘いものを語る。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "b2c6828ca94196b8228988a7",
+      "date": "2026-12-12T07:30:00+00:00",
+      "url": "https://www.vogue.it/article/liliana-bottone-cappotto-anni-90-jil-sander",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Liliana Bottone con il cappotto anni 90 color graffite e décolleté bordeaux riscopre l'eleganza minimalista in Jil Sander",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "リリアナ・ボトンは、90年代のグラフィットカラーとデコレテ・ボルダウスのキャプテンで、ジル・サンダーのミニマリストのエレガンスを再発見します。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "4aa2e7a3075a78fac98c11b4",
+      "date": "2026-12-12T07:00:52+00:00",
+      "url": "https://cinecittanews.it/piazza-fontana-lombra-lunga-di-una-bomba",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Piazza Fontana, l’ombra lunga di una bomba",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "広場、爆弾の長い影",
+        "summary": ""
+      }
+    },
+    {
+      "id": "2ede162b09ec27d2e850af50",
+      "date": "2026-12-12T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/hojicha-latte-cos-e-come-si-fa-ricetta-benefici-salute",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Hojicha Latte: cos'è e ricetta della bevanda giapponese del momento",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ホジチャミルク:今日の日本の飲み物のレシピとは何ですか?",
+        "summary": ""
+      }
+    },
+    {
       "id": "d260fb38505fcbb9994e71cf",
       "date": "2026-12-11T14:49:08+00:00",
       "url": "https://www.vogue.it/article/celebrities-che-hanno-tagliato-capelli-caschetto-2026",
