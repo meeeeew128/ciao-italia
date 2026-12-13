@@ -1,6 +1,545 @@
 {
   "articles": [
     {
+      "id": "d1a7804b3898770f81595c70",
+      "date": "2026-12-13T13:04:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/lappello-del-papa-con-gli-agricoltori-italiani-pace-e-pane-a-febbraio-7-nuovi-cardinali-aa1860f7-087c-4399-b188-2148c44dd585.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "L'appello del Papa con gli agricoltori italiani: \"Pace e pane\". A febbraio sette nuovi cardinali",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "イタリアの農家との教皇の呼びかけ「平和とパン」、2月には7人の新枢機卿が",
+        "summary": ""
+      }
+    },
+    {
+      "id": "36b255b2cdae9ea16ef7c0e6",
+      "date": "2026-12-13T12:59:44+00:00",
+      "url": "https://www.rainews.it/rubriche/tg1libri/video/2026/12/TG1-Libri-del-13122026-4f4e4b9e-0edf-4dcf-ac1b-f63f09c1cc7c.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "TG1 Libri del 13/12/2026",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "TG1 書籍 13/12/2026",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6fb958155fb28ef846e31713",
+      "date": "2026-12-13T12:58:06+00:00",
+      "url": "https://www.rainews.it/rubriche/tg2motori/video/2026/12/TG2-Motori-del-13122026-6cf77145-7588-4d61-8647-9858f9e19670.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "TG2 Motori del 13/12/2026",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "TG2 エンジン 13/12/2026",
+        "summary": ""
+      }
+    },
+    {
+      "id": "e84ebe7e2ecdec3431ab602a",
+      "date": "2026-12-13T12:44:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/esaltavano-la-violenza-contro-i-docenti-e-compagni-di-classe-perquisizioni-per-due-minorenni-in-provincia-di-chieti-ce98e7f5-142d-4337-b9ec-133cf3ae7218.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Chieti, esaltavano la violenza contro docenti e compagni di classe, perquisizioni per due minorenni",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "教員と同級生に対する暴力、2人の未成年者への捜査",
+        "summary": ""
+      }
+    },
+    {
+      "id": "290c7566d3564811b2ef1c3f",
+      "date": "2026-12-13T12:38:00+00:00",
+      "url": "https://www.rainews.it/maratona/2026/12/zelensky-chiama-trump-a-kiev-lui-frena-verro-solo-quando-ci-sara-pace-efee80c5-b910-471b-8bd7-46d9bce1bf06.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Putin: \"Pronti a respingere un eventuale attacco dell'Europa\". Trump: \"A Kiev quando ci sarà pace\"",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "プーチン大統領「ヨーロッパの攻撃を拒否しようとしている」トランプ氏は、「キエフで平和が続くとき」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "a04678c16fd52b3b5ec00859",
+      "date": "2026-12-13T13:16:52+01:00",
+      "url": "https://bari.repubblica.it/cronaca/2026/12/13/news/mamma_di_tre_figli_precipita_dal_balcone_e_muore_il_compagno_indagato_per_omicidio_volontario-425791969",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Foggia, donna precipita dal balcone e muore: il compagno indagato per omicidio volontario",
+        "summary": "Raffaella De Fazio, 44 anni e madre di tre figli, è morta il 6 dicembre a San Severo.",
+        "detail": "Raffaella De Fazio, 44 anni e madre di tre figli, è morta il 6 dicembre a San Severo. L’uomo è indagato a piede libero"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "花火、女性がバルコニーから降りて死去:ボランティア殺人事件で捜査された同僚",
+        "summary": "44歳のラファエラ・デ・ファジオは12月6日にサンセヴェロで亡くなった。",
+        "detail": "44歳のラファエラ・デ・ファジオ、3人の子供の母が12月6日にサンセヴェロで亡くなった。"
+      }
+    },
+    {
+      "id": "b9c8c65205a63a7c8c7beacc",
+      "date": "2026-12-13T13:05:06+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/13/news/leone_xiv_sette_nuovi_cardinali_concistoro-425792232",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Leone XIV annuncia sette nuovi cardinali: Iannone unico italiano, due porpore all’Africa",
+        "summary": "Saranno nominati il giorno dell’apertura del concistoro, già convocato a Roma per il 22 febbraio 2027.",
+        "detail": "Saranno nominati il giorno dell’apertura del concistoro, già convocato a Roma per il 22 febbraio 2027. Nell’elenco anche gli arcivescovi di Parigi, Westminster, New York e Zagabria. Tutti i designati hanno meno di ottant’anni"
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "レオン14世が7人の新枢機卿を発表:イタリアのユニーク・ヤノン、アフリカに2匹のクジラ",
+        "summary": "2027年2月22日にローマで召集されたコンキストールの開幕日を指名する。",
+        "detail": "2027年2月22日にローマで召集されたコンシストールの開幕日を指定する。パリ、ウエストミンスター、ニューヨーク、ザガブリアの大主教もリストに含まれます。"
+      }
+    },
+    {
+      "id": "9a4f45b62d82269b1d6c6ca3",
+      "date": "2026-12-13T12:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/design/2026/12/fondazione-nanda-vigo-mostra-milano-santambrogio",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Nasce la Fondazione Nanda Vigo per valorizzare l’opera dell’artista e designer milanese (la prima mostra a Sant’Ambrogio)",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ナンダ・ヴィゴ財団が誕生し、ミラノのアーティストとデザイナー(サントアムブロジョでの最初の展覧会)の作品を評価する。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "860d8d2e40fb7de44077e0c1",
+      "date": "2026-12-13T11:52:07+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/storie/pesci-dolore-asfissia-abbattimento-benessere-animale",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Quanto soffrono i pesci quando vengono tolti dall’acqua? Cosa dice la scienza",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "水から取り出された魚はどれくらい苦しんでいますか? 科学によると",
+        "summary": ""
+      }
+    },
+    {
+      "id": "a02b35e4d280dd87912024d7",
+      "date": "2026-12-13T12:30:45+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/13/news/luigi_andrea_contu_uccisi_sardegna_ilbono-425792200",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Olgiastra, padre e figlio uccisi in campagna: erano usciti per raccogliere le olive",
+        "summary": "Luigi e Andrea Contu avevano 60 e 28 anni.",
+        "detail": "Luigi e Andrea Contu avevano 60 e 28 anni. A trovare i corpi la moglie e madre delle vittime. Il giovane era rimasto ferito nell’aggressione in cui morì Marco Mameli, al Carnevale di Bari Sardo del 2025"
+      },
+      "tags": [
+        "Bari",
+        "バーリ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "田舎で父と息子が殺され、オリーブを集めるために出かけた。",
+        "summary": "ルイジとアンドレア・コントゥは60歳と28歳だった。",
+        "detail": "ロイジとアンドレア・コントゥは60歳と28歳だったが、遺体を見つけたのは被害者の妻と母である。若者は2025年のバリ・サルドのカーニバルでマルコ・マメリーが亡くなった攻撃で負傷した。"
+      }
+    },
+    {
+      "id": "e4851bb143366044f1117144",
+      "date": "2026-12-13T12:20:52+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/13/news/elenco_degli_influencer_rilevanti_bocciati_in_3mila_agcom_lista_in_arrivo_nei_prossimi_giorni-425792182",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Elenco degli influencer rilevanti, “bocciati” in 3mila. Agcom: “Lista in arrivo nei prossimi giorni”",
+        "summary": "Sono i creator che hanno almeno 500mila follower o una media mensile di un milione di visualizzazioni.",
+        "detail": "Sono i creator che hanno almeno 500mila follower o una media mensile di un milione di visualizzazioni. Tanti richiedenti non rispettavano i requisiti"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "次ページへ 次の投稿: アグコムの「3千人の影響力者」リスト「今後数日間で到着するリスト」",
+        "summary": "クリエイターは少なくとも500万人のフォロワー、または毎月平均100万のビューを持っています。",
+        "detail": "少なくとも500万人のフォロワーを持っているクリエイター、あるいは毎月平均100万回の視聴があります。"
+      }
+    },
+    {
+      "id": "9c21141ccc32222c0d7931e8",
+      "date": "2026-12-13T12:04:51+01:00",
+      "url": "https://www.repubblica.it/spettacoli/musica/2026/12/13/news/sanremo_77_esclusi_sangiovanni_brancale_arisa_ariete-425792143",
+      "source": "la Repubblica",
+      "category": "cinema",
+      "it": {
+        "title": "Sanremo, la lista degli esclusi: quelli che ci hanno provato ma è finita con un no",
+        "summary": "Dopo l’annuncio dei Big, circolano le indiscrezioni sulle canzoni e gli artisti che non avrebbero passato il vaglio del direttore artistico.",
+        "detail": "Dopo l’annuncio dei Big, circolano le indiscrezioni sulle canzoni e gli artisti che non avrebbero passato il vaglio del direttore artistico. Arisa, Galiazzo, Sangiovanni, Brancale. Ma c’è sempre la serata dei duetti..."
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "「我々は知るだろう、排除者のリスト:我々を試したが、ノーで終わった。",
+        "summary": "ビッグが発表された後、曲やアーティストについての不思議が流れていて、彼らは芸術ディレクターのバージョンを逃さなかったでしょう。",
+        "detail": "その後、ビッグが発表された後、曲やアーティストについての不思議が回転し、アリサ、ガリアツォ、サンジョヴァニー、ブランカエルの芸術監督に迷惑をかけることはなかった。"
+      }
+    },
+    {
+      "id": "9d38db037079953c1c6efbd0",
+      "date": "2026-12-13T11:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/2026/12/mostre-roma-festivita-2026",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Ecco una guida alle mostre da non perdere a Roma per vivere il periodo natalizio con una marcia in più",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ここでは、ローマで過ごすことのできない展示ガイドがクリスマスの季節をさらに一歩で体験します。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "cdf536edcafe4d55fd1b9e4f",
+      "date": "2026-12-13T10:00:00+00:00",
+      "url": "https://www.artribune.com/arti-performative/cinema/2026/12/sky-arte-pier-vittorio-tondelli-documentario",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Un racconto corale per ricordare Pier Vittorio Tondelli",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ピア・ヴィトリオ・トンデリーを記念するコラルストーリー",
+        "summary": ""
+      }
+    },
+    {
+      "id": "e9174cad1a26e5e661932c4e",
+      "date": "2026-12-13T09:45:48+00:00",
+      "url": "https://www.gamberorosso.it/notizie/ristoranti/res-lab-montescaglioso-fratelli-leone-ristorante-basilicata",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Due fratelli tornano in un paese della Basilicata per fare alta cucina con meno di 40 euro",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "2人の兄弟が、40ユーロ未満で高級料理を作るためにバジリカタの国に戻ります。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "18c0ce37059c690bc2427e1a",
+      "date": "2026-12-13T09:13:45+00:00",
+      "url": "https://cinecittanews.it/addio-a-al-leong-luomo-piu-ucciso-di-hollywood",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Addio ad Al Leong, “l’uomo più ucciso di Hollywood”",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "アル・レオン「ハリウッドで最も殺された男」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "ed09a8044c20ab87dff9fc08",
+      "date": "2026-12-13T09:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/luca-bertolo-venezia",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Pittura mentale, scultura sciamanica. La mostra di Luca Bertolo nel nuovo spazio di Venezia",
+        "summary": ""
+      },
+      "tags": [
+        "Venezia",
+        "ヴェネツィア"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "マインド絵画、シアマン彫刻 ルカ・ベルトロの新しいヴェネツィア空間での展覧会",
+        "summary": ""
+      }
+    },
+    {
+      "id": "b084801bbce8bd8bbf4d2dfc",
+      "date": "2026-12-13T08:49:15+00:00",
+      "url": "https://www.gamberorosso.it/notizie/attualita/regali-natale-economici-accessori-cucina-sotto-20-euro",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Tre regali sotto i 20 euro che chi ama cucinare non pensa mai di comprarsi",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "20ユーロ未満の3つのプレゼントは、料理が好きな人は決して買うことを考えない。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "db57306cf259636f86ac3659",
+      "date": "2026-12-13T08:12:38+00:00",
+      "url": "https://www.gamberorosso.it/notizie/vino/degustazioni/migliori-vini-rossi-natale-2026-regali-sotto-30-euro",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Dieci ottimi vini rossi italiani da regalare a Natale spendendo meno di 30 euro",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "クリスマスにプレゼントする10の素晴らしいイタリアの赤ワインは30ユーロ未満で",
+        "summary": ""
+      }
+    },
+    {
+      "id": "c171beccac1520dea80f40da",
+      "date": "2026-12-13T08:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/new-media/2026/12/torre-di-pisa-25-anni-riapertura-podcast-chora-media",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "25 anni fa riapriva la Torre di Pisa: la storia del salvataggio raccontata dai suoi protagonisti",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "25年前、ピザの塔が再開され、その主人公たちが語る救済物語",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6f1e8de6f9ff0b261778b52c",
+      "date": "2026-12-13T07:38:27+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/storie/mamertino-torrone-triangolare-oppido-mamertina-caratozzolo",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Il torrone triangolare che da 60 anni racconta la storia di una famiglia calabrese",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "60年ぶりの三角形トーロンは、カラブレス家族の歴史を語る。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "0ef4adf65ee4fd5fb5db887b",
+      "date": "2026-12-13T07:38:02+00:00",
+      "url": "https://cinecittanews.it/da-shining-a-exit-8-il-cinema-dei-labirinti",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Da ‘Shining’ a ‘Exit 8’, il cinema dei labirinti",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "「Shining」から「Exit 8」まで、映画館",
+        "summary": ""
+      }
+    },
+    {
+      "id": "dd62316a80c33869fc9112ac",
+      "date": "2026-12-13T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/perche-taylor-swift-non-e-mai-stata-la-classica-fashion-girl",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Perché Taylor Swift non è mai stata la classica “fashion girl”",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "なぜテイラー・スウィフトはクラシックな「ファッション・ガール」だったのか",
+        "summary": ""
+      }
+    },
+    {
+      "id": "d19cffa7110b9ddbaa1b8f5f",
+      "date": "2026-12-13T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/amenorrea-significato-cause-vivere-senza-ciclo-mestruale-testimonianza",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Amenorrea cosa significa vivere senza ciclo mestruale dai 20 anni",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "月経サイクルなしで20年以上生きることを意味します。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "fbfc048af3ac039ad5586663",
+      "date": "2026-12-13T05:30:00+00:00",
+      "url": "https://www.vogue.it/oroscopo/article/oroscopo-oggi-capricorno",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Oroscopo di oggi del Capricorno cosa ti riservano le stelle?",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "今日のカプリコノの星座は、何を守っていますか?",
+        "summary": ""
+      }
+    },
+    {
+      "id": "57cedd55f98d056c0058b036",
+      "date": "2026-12-13T05:30:00+00:00",
+      "url": "https://www.vogue.it/oroscopo/article/oroscopo-oggi-sagittario",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Oroscopo di oggi del Sagittario: cosa ti riservano le stelle?",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "サギタリアの今日のホロスコープ:星は何を保有していますか?",
+        "summary": ""
+      }
+    },
+    {
+      "id": "31ac1a688f41b2c09416ad56",
+      "date": "2026-12-12T21:00:00+00:00",
+      "url": "https://www.artribune.com/arti-performative/cinema/2026/12/caso-marie-claire-film-aborto-clandestino-processo",
+      "source": "Artribune",
+      "category": "cinema",
+      "it": {
+        "title": "In sala c’è il film sul processo che cambiò la storia dell’aborto in Francia",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "フランスで堕胎の歴史を変えたプロセスについての映画。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "40be1c6ae3e04e6deb1b9d0a",
+      "date": "2026-12-12T18:09:18+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/12/news/cloudflare_dns_belgio_antipirateria-425790907",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Cloudflare ritira il suo servizio DNS dal Belgio dopo un ordine antipirateria",
+        "summary": "Dal 2 gennaio il servizio che aiuta i dispositivi connessi alla rete a trovare i siti web smetterà di funzionare in Belgio.",
+        "detail": "Dal 2 gennaio il servizio che aiuta i dispositivi connessi alla rete a trovare i siti web smetterà di funzionare in Belgio. Cloudflare ha impugnato un ordine del tribunale di Bruxelles contro la pirateria sportiva"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "CloudflareがDNSサービスをベルギーから撤回",
+        "summary": "1月2日から、ネットワークに接続されたデバイスがウェブサイトを見つけるのを支援するサービスはベルギーで機能を停止します。",
+        "detail": "1月2日から、ネットワークに接続されたデバイスがウェブサイトを見つけるのを支援するサービスはベルギーで機能しなくなります。"
+      }
+    },
+    {
+      "id": "96fcf13901f83a25a2de899d",
+      "date": "2026-12-12T17:17:16+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/10/news/smartphone_regali_natale_2026-425786810",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Regali Natale 2026, gli smartphone migliori da mettere sotto l'albero",
+        "summary": "Dai pieghevoli ai top di gamma tradizionali, ecco i modelli più interessanti che abbiamo provato quest’anno"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "クリスマスプレゼント2026、木の下に置く最良のスマートフォン",
+        "summary": "伝統的なモデルからトップまで、今年試した最も興味深いモデルがここにあります。"
+      }
+    },
+    {
+      "id": "946ccbed8f1d887456f698f1",
+      "date": "2026-12-12T16:49:32+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/12/news/regali-natale-2026-migliori-computer-tablet-425790787",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Regali Natale 2026, i migliori computer e tablet per lavorare, studiare e divertirsi",
+        "summary": "Dai notebook più potenti ai tablet da portare ovunque, una selezione delle novità più interessanti del 2026 per chi cerca prestazioni elevate, strumenti per la creatività e…",
+        "detail": "Dai notebook più potenti ai tablet da portare ovunque, una selezione delle novità più interessanti del 2026 per chi cerca prestazioni elevate, strumenti per la creatività e dispositivi adatti allo studio e all'intrattenimento"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "クリスマスプレゼント2026、仕事、勉強、楽しむための最高のコンピュータとタブレット",
+        "summary": "より強力なノートブックから、どこにでも持って行くタブレットまで、2026年の最も興味深いニュースの選択は、高性能、創造性のためのツール、そして...",
+        "detail": "より強力なノートブックからタブレットに至るまで、高性能、創造性のためのツール、スタジオやエンターテイメントに適したデバイスを求める人にとって2026年の最も興味深いニュースを選択します。"
+      }
+    },
+    {
       "id": "9070bf55ef4f6c5de39c0825",
       "date": "2026-12-12T15:41:20+01:00",
       "url": "https://www.repubblica.it/spettacoli/teatro-danza/2026/12/12/news/armando_celso_teo_teocoli_derby_milano-425790634",
