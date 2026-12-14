@@ -1,6 +1,558 @@
 {
   "articles": [
     {
+      "id": "72ad18a8e51829b5de059240",
+      "date": "2026-12-14T14:53:45+01:00",
+      "url": "https://www.repubblica.it/politica/2026/12/14/news/pnrr_alloggi_studenti_finanziata_societa_moglie_condannato_mafia-425793757",
+      "source": "la Repubblica",
+      "category": "news",
+      "it": {
+        "title": "Pnrr, con i fondi per gli studentati finanziata la società della moglie di un condannato per mafia",
+        "summary": "L’interrogazione del Pd al ministero dell’Università sul caso Paternò e i 4 milioni autorizzati alla Dogma Multiservice.",
+        "detail": "L’interrogazione del Pd al ministero dell’Università sul caso Paternò e i 4 milioni autorizzati alla Dogma Multiservice. La precisazione del Mur: “Verifiche in corso, se dovessero emergere criticità non verrà erogata alcuna risorsa”"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "Pnrr、学生のための資金でマフィア容疑者の妻の会社を資金調達",
+        "summary": "パテルノ事件と4百万人が多サービスドグマの許可を得たことについて、大学省に質問した。",
+        "detail": "イスラエルでは、パターノー事件と4百万人が多サービスドグマに認められています。壁の詳細は、「現在進行中の検査、批判が発生した場合、資源は提供されません」"
+      }
+    },
+    {
+      "id": "c1758c7616e61a00b745e8f9",
+      "date": "2026-12-14T13:50:49+00:00",
+      "url": "https://www.vogue.it/article/denim-tre-storie-di-sostenibilita",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Di denim in denim: ecco tre storie che raccontano la sostenibilità del materiale, e come un jeans possa vivere più vite",
+        "summary": ""
+      },
+      "tags": [
+        "sostenibilità"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "De denim in denim:ここでは、材料の持続可能性を語る3つのストーリーがあり、どのようにジーンズがより多くの生活を送ることができますか?",
+        "summary": ""
+      }
+    },
+    {
+      "id": "05e1ef0df90c81bec8716fcd",
+      "date": "2026-12-14T13:50:00+00:00",
+      "url": "https://www.rainews.it/maratona/2026/12/manovra-legge-bilancio-esame-emendamenti-commissione-intesa-governo-condono-fddd8f83-7444-4995-8c07-57590300f54e.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Trovata l'intesa sul condono, c'è il sì di Giuli. Il viceministro Leo: \"Una vittoria di tutti\"",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ",
+        "Giorgia Meloni"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "トランプ大統領は「誰もが勝利を収めている」と述べた。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "c868129cf244870741550c93",
+      "date": "2026-12-14T14:46:22+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/14/news/perche_miliardari_regalano_azioni_bambini-425794465",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Perché i miliardari della tecnologia regalano azioni e denaro ai bambini americani",
+        "summary": "Dopo Elon Musk e Michael Dell, anche il cofondatore di Anthropic Tom Brown e la moglie Michelle Valentine hanno aderito al programma di risparmio voluto da Trump, promettendo azioni…",
+        "detail": "Dopo Elon Musk e Michael Dell, anche il cofondatore di Anthropic Tom Brown e la moglie Michelle Valentine hanno aderito al programma di risparmio voluto da Trump, promettendo azioni per 2,3 miliardi di dollari a quasi 20 milioni di bambini"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "テクノロジーの億万長者がアメリカの子供たちに株式とお金を贈る理由",
+        "summary": "エロン・マスクとマイケル・デルの後、アントロピックの共同創設者トム・ブラウンと妻ミシェル・バレンティンも、トランプ氏が望む節約プログラムに加わり、彼らの行動を約束した。"
+      }
+    },
+    {
+      "id": "3c930a248608bf5faace1e2b",
+      "date": "2026-12-14T13:43:58+00:00",
+      "url": "https://www.rainews.it/rubriche/tg2medicina33/video/2026/12/Tg2-Medicina-33-del-14122026-82daed29-7c97-496f-a6bb-d749e12de6d4.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Tg2 Medicina 33 del 14/12/2026",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "Tg2 医学 33 / 14/12/2026",
+        "summary": ""
+      }
+    },
+    {
+      "id": "b89f0e3a3cc6c3251c0b9cc4",
+      "date": "2026-12-14T13:37:00+00:00",
+      "url": "https://www.rainews.it/rubriche/tg2costumeandsocieta/video/2026/12/Tg2-Costume--Societa-del-14122026-f21662ec-d3f7-4e6d-a15e-10ddbba63526.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Tg2 Costume & Società del 14/12/2026",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "Tg2 コスチューム&社会 14/12/2026",
+        "summary": ""
+      }
+    },
+    {
+      "id": "beec2a0dc6a1bf1ef1a33beb",
+      "date": "2026-12-14T13:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/arte-moderna/2026/12/pontormo-roma",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Pontormo è nostro contemporaneo. La grande mostra a Roma lo rivela",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "モンゴルは私たちの現代です.ローマの大展示会がそれを明らかにします。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "4e24512b463c66db1c10a73c",
+      "date": "2026-12-14T12:43:50+00:00",
+      "url": "https://cinecittanews.it/ade-2026-oltre-cento-ospiti-tra-digitale-e-audiovisivo",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "ADE 2026, oltre cento ospiti tra digitale e audiovisivo",
+        "summary": ""
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ADE2026、デジタルとオーディオビジュアルの間で100人以上のゲスト",
+        "summary": ""
+      }
+    },
+    {
+      "id": "db5a3426815a0182798a94ab",
+      "date": "2026-12-14T13:29:32+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/14/news/discord_app_chat_stanze_minori_quali_sono-425794217",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Discord e le altre app, usate dai ragazzi per chattare tra loro. “È come il cortile sotto casa”",
+        "summary": "Dopo la rissa di piazza dei Daini a Milano, molti genitori sono venuti a conoscenza di piattaforme su cui navigano i propri figli.",
+        "detail": "Dopo la rissa di piazza dei Daini a Milano, molti genitori sono venuti a conoscenza di piattaforme su cui navigano i propri figli. Zoppi (Fondazione Carolina): “Ci restano per ore con le cuffie in testa, mentre giocano o fanno i compiti, spesso senza dirsi granché, come si sta..."
+      },
+      "tags": [
+        "Milano",
+        "ミラノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ディスコードと他のアプリは、男の子が互いにチャットするために使用されます. “それは家の下の庭のような”",
+        "summary": "ミラノのデイニ広場が崩壊した後、多くの親は子どもたちが航海しているプラットフォームを知りました。",
+        "detail": "ミラノのデイニ広場の復興後、多くの親が子供たちが航行するプラットフォームを知りました Zoppi (カロライナ財団): “私たちは頭にヘッドホンを持って数時間滞在し、彼らは遊ぶか仕事をしている間、しばしば言うまでもなく、あなたがどのようにしているか..."
+      }
+    },
+    {
+      "id": "867ad8c8d7c7be9c1641d140",
+      "date": "2026-12-14T12:00:00+00:00",
+      "url": "https://www.artribune.com/jobs/2026/12/lavorare-nellarte-bandi-opportunita-dicembre",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Lavorare nell’arte e nella cultura. Opportunità da Casa degli Artisti, CHEAP, CIRCUIT, Regione Valle d’Aosta e Sotheby’s",
+        "summary": ""
+      },
+      "tags": [
+        "lavoro"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "芸術と文化で働くチャンス アーティストハウス、CHEAP、CIRCUIT、オースタ谷地域およびSotheby’s",
+        "summary": ""
+      }
+    },
+    {
+      "id": "40484dac970224dd40ec4f4b",
+      "date": "2026-12-14T11:56:40+00:00",
+      "url": "https://www.vogue.it/article/come-collezionare-gioielli-secondo-monica-heslington-goldman-sachs-intervista",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Come collezionare gioielli (anche per investimento)? Le regole secondo Goldman Sachs",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ゴールドマン・サックス(Goldman Sachs)のルール",
+        "summary": ""
+      }
+    },
+    {
+      "id": "2c654c103d85c39dc8c1028e",
+      "date": "2026-12-14T11:51:20+00:00",
+      "url": "https://www.istat.it/newsletter/online-istatnewsletter-la-newsletter-dellistat",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "#IstatNewsletter",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "# ニュースレター",
+        "summary": ""
+      }
+    },
+    {
+      "id": "f7cf642e2848dae1f5ea7c1f",
+      "date": "2026-12-14T11:50:47+00:00",
+      "url": "https://cinecittanews.it/isabella-rossellini-visita-la-mostra-su-oriana-fallaci",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Isabella Rossellini visita la mostra su Oriana Fallaci",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "イザベラ・ロッセリーニがオリアナ・ファラッチの展覧会を訪問",
+        "summary": ""
+      }
+    },
+    {
+      "id": "204175e5c6fe96391846f33e",
+      "date": "2026-12-14T12:27:37+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/14/news/nuova_corsa_agli_armamenti_stati_uniti_e_cina_stanno_testando_armi_in_orbita-425794166",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Nuova corsa agli armamenti: Stati Uniti e Cina stanno testando armi in orbita",
+        "summary": "Il Gigante asiatico avrebbe sperimentato un dispositivo orbitante in grado di lanciare un missile o un proiettile contro un satellite.",
+        "detail": "Il Gigante asiatico avrebbe sperimentato un dispositivo orbitante in grado di lanciare un missile o un proiettile contro un satellite. E gli Usa hanno ammesso per la prima volta di avere già dispiegato sistemi offensivi nello spazio"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "米国と中国が軌道で武器をテスト",
+        "summary": "アジアの巨人は、衛星にミサイルや弾丸を打ち上げることができる軌道装置を実験するだろう。",
+        "detail": "アジアの巨人は、衛星にミサイルや弾丸を打ち上げることができる軌道装置を試験し、米国はすでに宇宙への攻撃システムを発射したことを初めて認めた。"
+      }
+    },
+    {
+      "id": "08218290c488f38fe584d61f",
+      "date": "2026-12-14T11:25:32+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/storie/collezionismo-bustine-zucchero-glicofilia",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Colleziona bustine di zucchero da quando aveva 15 anni. Ne ha tremila senza averne mai comprata una",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "彼女は15歳の時から砂糖を飲んでおり、1万本も買ったことがない。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "731c01cde42b7498363a218d",
+      "date": "2026-12-14T11:07:15+00:00",
+      "url": "https://www.vogue.it/article/forte-forte-pre-fall-27",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "forte_forte con la Pre-Fall 27 ci porta a un concerto segreto nella Venezia del '700: tra sfarzo e leggerezza",
+        "summary": ""
+      },
+      "tags": [
+        "Venezia",
+        "ヴェネツィア"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "Forte_forte Pre-Fall 27は、700年代のヴェネツィアで秘密コンサートに私たちを連れて行きます。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "e1209b17178325ea820998ff",
+      "date": "2026-12-14T11:03:22+00:00",
+      "url": "https://www.istat.it/comunicato-stampa/le-vittime-di-omicidio-anno-2025",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Le vittime di omicidio – Anno 2025",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "殺人事件の犠牲者 - 2025年",
+        "summary": ""
+      }
+    },
+    {
+      "id": "7dd4aab8fa4f96291d2ce876",
+      "date": "2026-12-14T11:02:23+00:00",
+      "url": "https://www.vogue.it/gallery/a-hong-kong-con-louis-vuitton-racconto-sophie-turner-foto-esclusive",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "A Hong Kong con Louis Vuitton: Sophie Turner racconta le 48 ore «creativamente più stimolanti» della sua vita",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ロイ・ヴィトン(Louis Vuitton):ソフィー・ターナーが人生で最も「創造的に刺激的な48時間」を語る",
+        "summary": ""
+      }
+    },
+    {
+      "id": "7ba8fdb49276a741ef0639c4",
+      "date": "2026-12-14T11:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/2026/12/cleto-capri-bologna",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Chi era Cleto Capri, il pittore protagonista della nuova mostra di Palazzo d’Accursio a Bologna",
+        "summary": ""
+      },
+      "tags": [
+        "Bologna",
+        "ボローニャ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "誰がCleto Capriだったか、ボローニャのAccursio宮殿の新しい展示会の主人公画家",
+        "summary": ""
+      }
+    },
+    {
+      "id": "c0a3c38f007e01b2467202af",
+      "date": "2026-12-14T10:50:04+00:00",
+      "url": "https://cinecittanews.it/porretta-terme-2026-giuria-e-pubblico-votano-per-balcanica",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Porretta Terme 2026, giuria e pubblico votano per ‘Balcanica’",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "2026年、陪審員と公衆が「バルカニカ」に賛成",
+        "summary": ""
+      }
+    },
+    {
+      "id": "4c4fdf6af94f7a0da0042f4f",
+      "date": "2026-12-14T10:19:05+00:00",
+      "url": "https://cinecittanews.it/tom-courtenay-il-free-cinema-mi-rese-famoso-ma-non-ero-arrabbiato",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Tom Courtenay: “Il Free Cinema mi rese famoso, ma non ero arrabbiato”",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "トム・コーテネイ「フリー映画は私を有名にしたが、怒られなかった」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "4d1588afe0df3e287a435c41",
+      "date": "2026-12-14T11:06:51+01:00",
+      "url": "https://www.repubblica.it/economia/rapporti/osserva-italia/trend/2026/12/14/news/con_l_evoluzione_dell_ia_cambiano_le_infrastrutture_it_e_l_organizzazione_del_lavoro-425793946",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Con l’evoluzione dell’IA cambiano le infrastrutture It e l’organizzazione del lavoro",
+        "summary": "Secondo uno studio di Sas Institute, gli agenti di intelligenza artificiale passeranno dal prendere decisioni relative ad acquisti e spese al compiere scelte finanziarie rilevanti.",
+        "detail": "Secondo uno studio di Sas Institute, gli agenti di intelligenza artificiale passeranno dal prendere decisioni relative ad acquisti e spese al compiere scelte finanziarie rilevanti. Nei sistemi e servizi, verranno rivisti modalità di accesso, identificazione e autorizzazione,..."
+      },
+      "tags": [
+        "intelligenza artificiale",
+        "lavoro"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ITの進化により、ITインフラと労働組織が変化する。",
+        "summary": "Sas Institute の研究によると、人工知能のエージェントは購入と支出に関する決定から重要な財務選択に移行します。",
+        "detail": "Sas Institute の研究によると、人工知能のエージェントは購入と支出に関する決定を下すことから重要な財務選択に移行します。"
+      }
+    },
+    {
+      "id": "b14568ec1f88170cf0d5124b",
+      "date": "2026-12-14T10:02:29+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/storie/suore-visitandine-monastero-orti-reggio-calabria-caseificio-formaggi",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Senza più pensioni su cui contare, dieci suore calabresi hanno aperto un caseificio",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "数え切れない年金で、10人のカラブレシの姉妹が家屋を開いた。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "caaceb09f9c0a4070b245e75",
+      "date": "2026-12-14T10:00:00+00:00",
+      "url": "https://www.istat.it/sistema-informativo-6/indicatori-del-parco-veicolare-anno-2025",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Indicatori del parco veicolare – Anno 2025",
+        "summary": ""
+      },
+      "tags": [
+        "mobilità"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "駐車場指標 - 2025年",
+        "summary": ""
+      }
+    },
+    {
+      "id": "f88e6903eaf0e633d71b592f",
+      "date": "2026-12-14T09:58:08+00:00",
+      "url": "https://www.gamberorosso.it/notizie/attualita/horto-milano-mauro-colagreco-norbert-niederkofler-2027",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Mauro Colagreco prende il posto di Norbert Niederkofler da Horto a Milano. Cosa cambierà",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "マウロ・コラグレッコがノーベルト・ニデルコフラーの代わりにミラノからホルトへ。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "cc539a5847b9bfb4dbf098b8",
+      "date": "2026-12-14T09:46:58+00:00",
+      "url": "https://www.gamberorosso.it/notizie/attualita/in-toscana-ce-una-cassata-senza-ricotta-e-canditi-che-si-produce-dal-1936",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "In Toscana c’è una cassata senza ricotta e canditi che si produce dal 1936",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "トスカナには、1936年以降に生産されてきたクリームやチョコレートのない箱があります。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "42dbc0d5fa9128ae883c184c",
+      "date": "2026-12-14T09:00:00+00:00",
+      "url": "https://www.artribune.com/attualita/2026/12/paesaggio-rurale-italiano",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Il paesaggio rurale italiano rischia di scomparire se non cambia anche l’agricoltura",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "イタリアの農地は、農業が変わらない場合に消滅する可能性がある。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "2a02cb683a4040483a9906c5",
+      "date": "2026-12-14T08:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/2026/12/intervista-mc2aa-dario-costi-simona-melli-cartaria-parma",
+      "source": "Artribune",
+      "category": "design",
+      "it": {
+        "title": "A Parma due architetti trasformano un ex ingrosso di carta in una biblioteca di architettura",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "パルマで2人の建築家が古い紙を建築図書館に変えた。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "bc19a1bbefe607b71522d01a",
+      "date": "2026-12-14T08:00:00+00:00",
+      "url": "https://www.istat.it/statistica-sperimentale/indici-spaziali-dei-prezzi-al-consumo-anno-2024",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Indici spaziali dei prezzi al consumo – Anno 2024",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "消費価格のスペース指数(2024年)",
+        "summary": ""
+      }
+    },
+    {
+      "id": "471bf323c50d059052597d5c",
+      "date": "2026-12-14",
+      "url": "https://www.domusweb.it/it/notizie/gallery/2026/12/14/altar-ii-tastiera-meccanica-piu-sottile-mondo.html",
+      "source": "Domus",
+      "category": "design",
+      "it": {
+        "title": "È la tastiera meccanica più sottile al mondo, ma il suo punto di forza è il design",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "世界で最も薄い機械キーボードですが、その強みはデザインです。",
+        "summary": ""
+      }
+    },
+    {
       "id": "d1a7804b3898770f81595c70",
       "date": "2026-12-13T13:04:00+00:00",
       "url": "https://www.rainews.it/video/2026/12/lappello-del-papa-con-gli-agricoltori-italiani-pace-e-pane-a-febbraio-7-nuovi-cardinali-aa1860f7-087c-4399-b188-2148c44dd585.html",
