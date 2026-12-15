@@ -1,6 +1,552 @@
 {
   "articles": [
     {
+      "id": "c0836f8b6bdefec0161d6057",
+      "date": "2026-12-15T20:24:36+01:00",
+      "url": "https://www.repubblica.it/spettacoli/cinema/2026/12/15/news/paolo_strippoli_oscar_2027_shortlist_miglior_film_internazionale-425798159",
+      "source": "la Repubblica",
+      "category": "cinema",
+      "it": {
+        "title": "Oscar, le shortlist: Strippoli è fuori. Guadagnino in gara per canzone e colonna sonora",
+        "summary": "“Artificial” per ora è dentro due categorie per le musiche di Damon Albarn. “L’estranea” non è rientrata tra i quindici titoli che si contenderanno le cinque nomination del miglior…",
+        "detail": "“Artificial” per ora è dentro due categorie per le musiche di Damon Albarn. “L’estranea” non è rientrata tra i quindici titoli che si contenderanno le cinque nomination del miglior film internazionale che saranno annunciate il 21 gennaio insieme alle candidature principali"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "オスカー、ショートリスト:ストリポリは外に出る。歌と音声コラムのためのレースで優勝",
+        "summary": "ダモン・アルバルンのミュージカルの2つのカテゴリに「アーティフィナル」が含まれていますが、『エイリアン』は15のタイトルにランクされていません。",
+        "detail": "デイモン・アルバルンのミュージカルの2つのカテゴリに「アーティフィル」が含まれており、「エイリアン」は15のタイトルにランクされず、1月21日に発表される国際映画賞の5つのノミネートを含む。"
+      }
+    },
+    {
+      "id": "057229c61c822283f0216810",
+      "date": "2026-12-15T20:09:18+01:00",
+      "url": "https://www.repubblica.it/politica/2026/12/15/news/primarie_m5s_pd_avs_accordo_tcraina_capocrazia-425797446",
+      "source": "la Repubblica",
+      "category": "news",
+      "it": {
+        "title": "Schlein chiama Conte. Continua il lavoro alla ricerca di un accordo",
+        "summary": "Le tensioni il giorno dopo il lungo colloquio tra i due leader.",
+        "detail": "Le tensioni il giorno dopo il lungo colloquio tra i due leader. Patuanelli: “I punti non chiusi possono essere alla base delle consultazioni”. Il dem Taruffi: “Prima il programma poi i gazebo”"
+      },
+      "tags": [
+        "lavoro"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "シュレインはコンテを呼びかけ、協定を探し続ける。",
+        "summary": "二人の長い会話の翌日、緊張が続いた。",
+        "detail": "長い会話の翌日には緊張が続きます。Patuanelli:「閉鎖されていないポイントはコンサルティングの基礎となる可能性があります」Taruffi:「まずプログラム、次にガゼボ」"
+      }
+    },
+    {
+      "id": "02c649611a58810a4582b261",
+      "date": "2026-12-15T19:00:00+00:00",
+      "url": "https://www.artribune.com/professioni-e-professionisti/2026/12/torre-di-pisa-raddrizzata-ricerca",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "A quanto pare la Torre di Pisa si sta pian piano raddrizzando",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ピザ・タワーが広々と浮かび上がっているようだ。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3d9563282e391f4052dfdf0d",
+      "date": "2026-12-15T18:56:43+00:00",
+      "url": "https://www.rainews.it/rubriche/sera24/video/2026/12/Sera-24---Puntata-del-15122026-68ce1b97-d223-4474-b0db-3c5e4ab83cd2.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Sera 24 - Puntata del 15/12/2026",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "平成24年12月15日(土)2026",
+        "summary": ""
+      }
+    },
+    {
+      "id": "76a35d5602f2822437c11363",
+      "date": "2026-12-15T19:54:27+01:00",
+      "url": "https://milano.repubblica.it/cronaca/2026/12/15/news/accoltellato_diretta_social_bicocca_omar_massoud_shalabi_carcere-425798095",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Accoltellato in diretta social, Omar Massoud Shalabi resta in carcere: “Spiccata capacità criminale”",
+        "summary": "Il 21enne accusato di tentato omicidio dopo la rissa alla Bicocca.",
+        "detail": "Il 21enne accusato di tentato omicidio dopo la rissa alla Bicocca. La gip: Epilogo violento di una resa dei conti”"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "オマール・マッソウド・シャラビ(Omar Massoud Shalabi)が刑務所に拘束され、「犯罪能力の強化」",
+        "summary": "21歳の男は、ビコッカで殺人未遂事件を起こした。",
+        "detail": "21歳の被告は、ビコッカの復 ⁇ 後殺人未遂で起訴され、ギップ:報告書の暴力的なエピソード」"
+      }
+    },
+    {
+      "id": "97a15ce5c5559b7abb8d31f8",
+      "date": "2026-12-15T19:47:48+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/15/news/val_senales_bambino_muore_incidente_sci-425797309",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Val Senales, bambino di 11 anni muore sulle piste da sci",
+        "summary": "È successo in Alto Adige attorno alle 10 del mattino.",
+        "detail": "È successo in Alto Adige attorno alle 10 del mattino. Era con il papà, è caduto in un canalone fuoripista"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ヴァル・セナレス、11歳の少年がスキーコースで死亡",
+        "summary": "午前10時ごろ、アルト・アディゲで起きた。",
+        "detail": "午前10時ごろ、パパと共にいたが、カナロンで倒れた。"
+      }
+    },
+    {
+      "id": "334192bafaeafd0d592ef935",
+      "date": "2026-12-15T18:35:12+00:00",
+      "url": "https://cinecittanews.it/sole-luna-doc-film-festival-2027-aperta-la-call",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Sole Luna Doc Film Festival 2027, aperta la call",
+        "summary": ""
+      },
+      "tags": [
+        "Palermo",
+        "パレルモ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "Sole Luna Doc 映画フェスティバル2027、オープン電話",
+        "summary": ""
+      }
+    },
+    {
+      "id": "8f298e94546348ef1e39d912",
+      "date": "2026-12-15T18:24:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/politica-stallo-nel-campo-largo-schlein-e-conte-divisi-su-primarie-e-programma-50a2b751-64b1-42e6-9e98-8c67a9c869fa.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Stallo nel campo largo: Schlein e Conte divisi su primarie e programma",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "広いフィールドのスタイル:シュレインとコンテは初級とプログラムに分かれています。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "f37579c4d67b010ea96d59a9",
+      "date": "2026-12-15T18:18:00+00:00",
+      "url": "https://www.rainews.it/maratona/2026/12/destra-in-piazza-a-tel-aviv-30-arresti-dopo-scontri-con-polizia-netanyahu-siamo-solo-allinizio-aa1f386f-d4cc-4b6d-ae9d-cafa6043c71f.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Israele, Kaja Kallas incontra Lapid e Golan: \"Bene il nuovo governo sui coloni violenti\"",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "イスラエル、カジャ・カラスがラピドとゴランに会い、「暴力的な植民地に対する新しい政府を祝福する」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "8ae3e1b6a9becdff747f1271",
+      "date": "2026-12-15T18:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/sanguine-milano-mostra",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Da Giampietrino a Marina Abramović. Una mostra a Milano sul sangue nell’arte",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "マリーナ・アブラモヴィッチからジャンピトリノへ、ミラノで芸術における血の展覧会",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5f74e87d12da2372ffa2940f",
+      "date": "2026-12-15T17:48:55+00:00",
+      "url": "https://cinecittanews.it/the-young-people-il-teaser-del-nuovo-horror-di-osgood-perkins",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "‘The Young People’, il teaser del nuovo horror di Osgood Perkins",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "『The Young People』、オズグッド・パーキンスの新作テイザー",
+        "summary": ""
+      }
+    },
+    {
+      "id": "2a9b03034b87ccd985b81809",
+      "date": "2026-12-15T17:30:00+00:00",
+      "url": "https://www.artribune.com/progettazione/design/2026/12/nuove-banconote-euro-atelier-goppel-toperngpong",
+      "source": "Artribune",
+      "category": "design",
+      "it": {
+        "title": "Chi sono i designer che hanno disegnato le nuove banconote dell’euro",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "新しいユーロ紙幣をデザインしたデザイナーは誰?",
+        "summary": ""
+      }
+    },
+    {
+      "id": "88ffb89898955b839126da9c",
+      "date": "2026-12-15T17:08:33+00:00",
+      "url": "https://www.vogue.it/article/off-campus-2-prime-video-uscita-trama-cast",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Off Campus 2 sta arrivando su Prime Video: cosa succederà tra Dean e Allie (e tutto il resto)",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "オフキャンパス2はプライムビデオに到着しています:ディーンとアリー(そして他のすべて)の間に何が起こるか",
+        "summary": ""
+      }
+    },
+    {
+      "id": "ac8b4cc2ea80daa342c3bfce",
+      "date": "2026-12-15T16:39:59+00:00",
+      "url": "https://cinecittanews.it/the-sticks-annunciata-la-data-duscita-della-serie-con-michelle-monaghan",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "‘The Sticks’, annunciata la data d’uscita della serie con Michelle Monaghan",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "『The Sticks』がミシェル・モナガンと共に出演日を発表",
+        "summary": ""
+      }
+    },
+    {
+      "id": "0a494d93b8f43f162c0d0249",
+      "date": "2026-12-15T17:37:52+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/15/news/attacchi_hacker_ai_come_rallentare_videogiochi-425797686",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Attacchi hacker di agenti IA, ecco come rallentarli con i videogiochi",
+        "summary": "L'azienda di cybersicurezza Tracebit ha nascosto sei videogiochi sulla strada di sette modelli.",
+        "detail": "L'azienda di cybersicurezza Tracebit ha nascosto sei videogiochi sulla strada di sette modelli. Uno dei giochi, truccato per non finire mai, ha quasi triplicato la durata degli attacchi. Il modello più prudente si è lasciato tentare molto meno degli altri"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "AIエージェントのハッカー攻撃、ビデオゲームでそれらを遅らせる方法",
+        "summary": "サイバーセキュリティ会社Tracebitは7つのモデルの道路で6つのビデオゲームを隠した。",
+        "detail": "サイバーセキュリティ会社Tracebitは7つのモデルの道で6つのビデオゲームを隠しました。ゲームの1つは、決して終わらないようにマッチされ、攻撃の寿命をほぼ3倍にしました。"
+      }
+    },
+    {
+      "id": "7822c64dfbdfe158dc36e6b6",
+      "date": "2026-12-15T16:20:03+00:00",
+      "url": "https://www.vogue.it/gallery/iniziative-moda-feste-natale-2026",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Tutte le iniziative della moda per le feste nel 2026",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "2026年のフェスティバルのためのすべてのファッションイニシアチブ",
+        "summary": ""
+      }
+    },
+    {
+      "id": "143670d5464a257355e87f83",
+      "date": "2026-12-15T16:02:28+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/storie/torta-iris-pasticceria-gualtieri-firenze-giaggiolo-storia",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "A Firenze c’è una torta fatta con il giaggiolo che ha conquistato anche Prada",
+        "summary": ""
+      },
+      "tags": [
+        "Firenze",
+        "フィレンツェ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "フィレンツェには、プラダを征服したジョークで作られたケーキがあります。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "92d1a2e8ac6452cc2f9447e3",
+      "date": "2026-12-15T16:00:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/papa-leone-xiv-disarmare-lintelligenza-artificiale-per-costruire-la-pace-d56098da-d157-4e2a-a478-99de03bb047c.html",
+      "source": "RaiNews",
+      "category": "tech",
+      "it": {
+        "title": "Papa Leone XIV: “Disarmare” l'intelligenza artificiale per costruire la pace",
+        "summary": ""
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "教皇レオン14世「平和を築くために人工知能を解放する」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "cc5fe63e98e167f158f74521",
+      "date": "2026-12-15T15:46:29+00:00",
+      "url": "https://www.vogue.it/article/alo-courchevel-diario-viaggio-evento-wellness-montagna",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Con ALO a Courchevel ho scoperto un nuovo modo di intendere il benessere (e il guardaroba) ad alta quota",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "コルチェベルのALOで、私は高い割合で福祉(および保管室)を理解する新しい方法を見つけました。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "b0d9d73b504c494720f773ba",
+      "date": "2026-12-15T15:40:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/entra-nel-mio-film-ti-accompagno-rapina-in-villa-a-milano-il-terrore-in-diretta-instagram-1b4cbe9b-8ead-4186-bf65-e858fdfe3b3f.html",
+      "source": "RaiNews",
+      "category": "art",
+      "it": {
+        "title": "\"Entra nel mio film, ti accompagno\": rapina in villa a Milano, il terrore in diretta Instagram",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "「私の映画に入って、私はあなたを連れて行く」ミラノのヴィラで誘拐、インスタグラムでのテロ",
+        "summary": ""
+      }
+    },
+    {
+      "id": "361a0e15b95c3ad676a0fe9b",
+      "date": "2026-12-15T15:31:32+00:00",
+      "url": "https://www.vogue.it/article/colazione-danese-benefici-peso-intestino-muscoli-ossa-come-si-prepara",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Colazione danese, benefici: controllo peso, salute intestino, muscoli, ossa",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "デンマークの朝食、利点:体重制御、腸の健康、筋肉、骨",
+        "summary": ""
+      }
+    },
+    {
+      "id": "440fb6d40db893b0e1a48984",
+      "date": "2026-12-15T15:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/fotografia/2026/12/intervista-matteo-basile-parigi",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Un fotografo italiano a Parigi e la sua mostra tra volti, piante e AI",
+        "summary": ""
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "パリでイタリアの写真家と彼の顔、植物、AIの展覧会",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1bf2ba6a77c9d79516234fba",
+      "date": "2026-12-15T13:32:22+00:00",
+      "url": "https://www.istat.it/comunicato-stampa/imprese-e-ict-anno-2026",
+      "source": "Istat",
+      "category": "tech",
+      "it": {
+        "title": "Imprese e ICT – Anno 2026",
+        "summary": ""
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "企業とICT - 2026年",
+        "summary": ""
+      }
+    },
+    {
+      "id": "a2ca46c1a06102520a52c81d",
+      "date": "2026-12-15T13:29:27+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/miniguide/dresda-germania-dove-mangiare-ristoranti-birra-vino",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "La città tedesca dove si pranza in una vecchia fabbrica di sigarette e si beve birra in una centrale elettrica",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "古いタバコ工場で食事をし、電力発電所でビールを飲む。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "d2888446d556475b8a1f5c37",
+      "date": "2026-12-15T12:01:22+00:00",
+      "url": "https://www.gamberorosso.it/notizie/vino/degustazioni/moscato-passito-solacium-miglior-vino-dolce-sotto-20-euro",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "In Sicilia c’è un Moscato quasi scomparso che oggi dà uno dei migliori vini dolci sotto i 20 euro",
+        "summary": ""
+      },
+      "tags": [
+        "Sicilia",
+        "シチリア"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "シチリアには、20ユーロ以下で最高の甘いワインの一つを提供するほぼ消えたモスカトがあります。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "4162115037bfc973d905c1d7",
+      "date": "2026-12-15T11:58:48+00:00",
+      "url": "https://www.gamberorosso.it/notizie/attualita/viviana-varese-alta-cucina-ristoranti-hotel-lusso-futuro",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Perché il futuro dell’alta cucina è negli hotel di lusso. Il punto di vista di Viviana Varese",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "なぜなら、高級料理の未来は豪華なホテルにあります。Viviana Vareseの景色",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6de8bdaafdf81b134c4f9865",
+      "date": "2026-12-15T10:00:39+00:00",
+      "url": "https://www.istat.it/comunicato-stampa/investimenti-del-pnrr-e-indicatori-statistici-di-contesto",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Investimenti del PNRR e indicatori statistici di contesto",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "PNR投資と文脈統計指標",
+        "summary": ""
+      }
+    },
+    {
+      "id": "18d80398c706ff6c59df06b1",
+      "date": "2026-12-15T09:00:00+00:00",
+      "url": "https://www.istat.it/comunicato-territoriale/incidenti-stradali-a-livello-regionale-anno-2025",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Incidenti stradali a livello regionale – Anno 2025",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "地域交通事故(2025年)",
+        "summary": ""
+      }
+    },
+    {
+      "id": "35bd10b454671b2e3c9003aa",
+      "date": "2026-12-15",
+      "url": "https://www.domusweb.it/it/notizie/2026/12/15/nuove-banconote-euro-edifici.html",
+      "source": "Domus",
+      "category": "design",
+      "it": {
+        "title": "Sui nuovi euro ci sono 6 edifici realmente esistenti: ecco quali",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "新しいユーロには、実際に存在する6つの建物があります。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3ae3d14f547cf8e34271122e",
+      "date": "2026-12-15",
+      "url": "https://www.domusweb.it/it/notizie/gallery/2026/12/15/film-piu-attesi-2027.html",
+      "source": "Domus",
+      "category": "cinema",
+      "it": {
+        "title": "Nel 2027 il cinema reinventerà alcuni dei suoi mondi più famosi: 10 film da aspettare",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "2027年には、映画が最も有名な世界のいくつかを再発明する:待つべき10の映画",
+        "summary": ""
+      }
+    },
+    {
       "id": "72ad18a8e51829b5de059240",
       "date": "2026-12-14T14:53:45+01:00",
       "url": "https://www.repubblica.it/politica/2026/12/14/news/pnrr_alloggi_studenti_finanziata_societa_moglie_condannato_mafia-425793757",
