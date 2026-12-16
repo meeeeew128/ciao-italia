@@ -1,6 +1,544 @@
 {
   "articles": [
     {
+      "id": "6139903b77a5c517046429a3",
+      "date": "2026-12-16T11:41:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/delitto-di-garlasco-interrogatoriolex-comandante-del-ris-luciano-garofano-sempio-stasi-chiara-poggi-356d8492-2ed2-4179-95ca-a58c6d043149.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Delitto di Garlasco, è il giorno dell'interrogatorio all'ex comandante del Ris Luciano Garofano",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ガラスコの犯罪は、リスの元指揮官ルシアノ・ガロファーンの審判の日です。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "e45ad120d32369b58292a6ee",
+      "date": "2026-12-16T11:39:48+00:00",
+      "url": "https://cinecittanews.it/il-sospetto-pandolfi-e-gassmann-nel-trailer-della-serie",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "‘Il Sospetto’, Pandolfi e Gassmann nel trailer della serie",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "『疑い』 パンドルフィとガスマン シリーズのトレーラー",
+        "summary": ""
+      }
+    },
+    {
+      "id": "90eeb80d3510c42ac5cfed1f",
+      "date": "2026-12-16T11:38:15+00:00",
+      "url": "https://cinecittanews.it/wait-for-me-concluse-le-riprese-del-corto-di-the-creative-hub-filmmaking-academy",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "‘Wait for Me’, concluse le riprese del corto di The Creative Hub Filmmaking Academy",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "「Wet for Me」は、クリエイティブ・ハブ・フィルムメーカーアカデミー(Creative Hub Filmmaking Academy)の短編撮影を終えた。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "d2758c9ec49e3c72b4cf75e1",
+      "date": "2026-12-16T11:26:11+00:00",
+      "url": "https://cinecittanews.it/il-t-rex-rivive-a-torino-da-fossili-a-icone-del-cinema",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Il T. rex rivive a Torino, da fossili a icone del cinema",
+        "summary": ""
+      },
+      "tags": [
+        "Torino",
+        "トリノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "トリノのT・レックスが化石から映画のアイコンへ復活",
+        "summary": ""
+      }
+    },
+    {
+      "id": "fd33a6c1535776de06c2695b",
+      "date": "2026-12-16T11:17:31+00:00",
+      "url": "https://www.gamberorosso.it/notizie/attualita/regalo-natale-colazione-lenta-french-press-cappuccinatore",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Il regalo di Natale per chi ha dimenticato il piacere di fare colazione con calma",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "クリスマスプレゼントは、朝ごはんの楽しみを忘れてしまいました。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "42a247a13c48a1c1920b16dd",
+      "date": "2026-12-16T11:12:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/pantelleria-proclamata-capitale-italiana-del-mare-2027-ca55a0e8-17a4-494c-95c5-2730eb217207.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Pantelleria proclamata Capitale italiana del mare 2027",
+        "summary": ""
+      },
+      "tags": [
+        "lavoro"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "2027年 イタリア海の首都宣言",
+        "summary": ""
+      }
+    },
+    {
+      "id": "2208bc87bb217e17ac1dc94c",
+      "date": "2026-12-16T12:08:39+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/16/news/urbania_calcio_ragazzo_accoltellato_sindaco-425799646",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Urbania, l'abbraccio del sindaco al ragazzo accoltellato: “Ti aspettiamo sul campo da calcio”",
+        "summary": "Marco Ciccolini ha consegnato al giovane un completino dell’Urbania Calcio.",
+        "detail": "Marco Ciccolini ha consegnato al giovane un completino dell’Urbania Calcio. Il 14enne è ricoverato all’ospedale di Ancora dopo l’aggressione subita venerdì scorso mentre era a scuola"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "市長のアブレイク・ウルバニア「サッカー場で待っている」",
+        "summary": "マルコ・シコリニは、若者にウルバニア・フットボールの補足を渡した。",
+        "detail": "マルコ・シコリニは、14歳の男性が学校に通う間に先週金曜日に襲撃を受けた後、アンコーラの病院で救出された。"
+      }
+    },
+    {
+      "id": "61073ce2c020d422801e73af",
+      "date": "2026-12-16T12:01:31+01:00",
+      "url": "https://www.repubblica.it/politica/2026/12/16/news/crosetto_italia_armi_difesa_attacchi_hacker-425799355",
+      "source": "la Repubblica",
+      "category": "news",
+      "it": {
+        "title": "Crosetto alla Camera: “La Russia fa guerra ibrida con sabotaggi e omicidi. Colpita anche l'Italia”",
+        "summary": "Presentato dal ministro della Difesa il Piano pluriennale in commissione congiunta: “In Ucraina nessuna concreta prospettiva negoziale”.",
+        "detail": "Presentato dal ministro della Difesa il Piano pluriennale in commissione congiunta: “In Ucraina nessuna concreta prospettiva negoziale”. E parlando dell’Italia aggiunge: “È indietro su ammodernamento delle armi e anche sulla difesa da attacchi hacker”"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "「ロシアは破壊と殺人でハイブリッド戦争を起こし、イタリアも攻撃する」",
+        "summary": "国防長官が共同委員会で「ウクライナには具体的な交渉の見通しがない」という多年の計画を提出した。",
+        "detail": "国防長官は「ウクライナでは具体的な交渉の見通しはない」と述べ、「武器の近代化やハッカー攻撃からの防衛についても後退している」と付け加えた。"
+      }
+    },
+    {
+      "id": "d98c318f9108525e44f309e2",
+      "date": "2026-12-16T12:00:00+01:00",
+      "url": "https://www.repubblica.it/economia/native/2026/12/16/news/data_center_e_industria_le_nuove_sfide_delle_costruzioni_in_italia-425798019",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Data center e industria: le nuove sfide delle costruzioni in Italia",
+        "summary": "La crescita dell’intelligenza artificiale e il riassetto delle filiere cambiano le esigenze delle imprese.",
+        "detail": "La crescita dell’intelligenza artificiale e il riassetto delle filiere cambiano le esigenze delle imprese. Tempi di consegna, controllo dei costi e consumi energetici guidano la progettazione dei nuovi immobili"
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "データセンターと産業:イタリアの建設の新たな課題",
+        "summary": "人工知能の成長とチャンネル再生は、企業のニーズを変える。",
+        "detail": "人工知能の成長とチャンネル再生は企業のニーズを変える。配達時間、コストコントロールおよびエネルギー消費が新しい不動産の設計を導く"
+      }
+    },
+    {
+      "id": "73f863893b1f77b2b21c9dcf",
+      "date": "2026-12-16T11:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/2026/12/uccidi-tuoi-maestri-numero-cromatico",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Uccidi i tuoi maestri. Le Avanguardie del Novecento secondo Numero Cromatico",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "あなたのマスターを殺す。90年代のアヴァンガルディー クロマティックナンバー",
+        "summary": ""
+      }
+    },
+    {
+      "id": "e4393ee6f14263c8cac8be98",
+      "date": "2026-12-16T11:58:38+01:00",
+      "url": "https://www.repubblica.it/green-and-blue/2026/12/16/news/il_chiurlo_eschimese_dichiarato_estinto_a_63_anni_dall_ultimo_avvistamento-425799571",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Il chiurlo eschimese dichiarato estinto a 63 anni dall’ultimo avvistamento",
+        "summary": "Un tempo se ne contavano centinaia di migliaia, l’ultimo esemplare documentato fu abbattuto nel 1963.",
+        "detail": "Un tempo se ne contavano centinaia di migliaia, l’ultimo esemplare documentato fu abbattuto nel 1963. Ora il Canada ne certifica la scomparsa. Una storia di caccia indiscriminata, distruzione degli habitat e mancati interventi di conservazione"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "最後の見通しから63年ぶりに閉鎖されたエキメス",
+        "summary": "かつて数十万人が数えられ、最後に記録されたサンプルは1963年にダウンロードされました。",
+        "detail": "かつて何十万人もの人々が数えられ、最後の文書化されたサンプルは1963年に落とされ、現在カナダはその行方不明を証明している。"
+      }
+    },
+    {
+      "id": "57f938361c3085778cae0493",
+      "date": "2026-12-16T10:47:35+00:00",
+      "url": "https://www.gamberorosso.it/notizie/attualita/prezzo-pane-artigianale-costo-lavoro",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Perché ci scandalizza il pane a 10 euro al chilo e non le caramelle a 39?",
+        "summary": ""
+      },
+      "tags": [
+        "lavoro"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "なぜ1キロあたり10ユーロでパンを買うのか? 39キロでカラメルを買わないのか?",
+        "summary": ""
+      }
+    },
+    {
+      "id": "90fd1e8f4eeffedc2e02dd47",
+      "date": "2026-12-16T10:42:23+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/gordito-milano-taperia-spagnola-napoletana-alessandro-tipaldi",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Un farmacista campano apre a Milano una taperia napoletana con birre a 2 euro",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ミラノで2ユーロのビールを含むナポレタン・テッペリーがオープン",
+        "summary": ""
+      }
+    },
+    {
+      "id": "ee42f24bf6994ff620a907b1",
+      "date": "2026-12-16T10:36:45+00:00",
+      "url": "https://www.rainews.it/video/2026/12/svimez-20-malati-gravi-dal-sud-al-nord-per-curarsi-115bb407-8758-46c7-b188-fa3f9964857e.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Svimez: 20% malati gravi dal Sud al Nord per curarsi",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "スウィメッツ:南北から重病の20%が治療を受ける",
+        "summary": ""
+      }
+    },
+    {
+      "id": "9359a93dc197c31a021ec6f7",
+      "date": "2026-12-16T10:35:01+00:00",
+      "url": "https://cinecittanews.it/a-gus-van-sant-lorso-doro-alla-carriera",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "A Gus Van Sant l’Orso d’Oro alla carriera",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "Gus Van Sant ゴールデン・オース キャリア",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3230850e88d377a778e5fd71",
+      "date": "2026-12-16T10:34:15+00:00",
+      "url": "https://www.rainews.it/rubriche/inside24/video/2026/12/Inside-24---Puntata-del-16122026-1ca37f84-bec3-43c4-aa2e-8acf26ecf0a0.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Inside 24 - Puntata del 16/12/2026",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "入り口 24 - ポイント 16/12/2026",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6593278cc7ed3191f1882caf",
+      "date": "2026-12-16T10:17:25+00:00",
+      "url": "https://www.istat.it/comunicato-stampa/commercio-con-lestero-e-prezzi-allimport-ottobre-2026",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Commercio con l’estero e prezzi all’import – Ottobre 2026",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "海外貿易と輸入価格 - 2026年10月",
+        "summary": ""
+      }
+    },
+    {
+      "id": "489e6f5ec4ac69babc21e89e",
+      "date": "2026-12-16T10:00:00+00:00",
+      "url": "https://www.artribune.com/arti-performative/2026/12/fest-newsletter-festival-natale-2026-capodanno",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Tutti i festival culturali italiani tra Natale e Capodanno sono elencati in una newsletter dedicata",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "イタリアのクリスマスと新年の間のすべての文化祭は、専用のニュースレターに記載されています。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3601bfdf7ba8772865da11c5",
+      "date": "2026-12-16T10:58:02+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/16/news/la_corea_del_sud_lancia_l_intelligenza_artificiale_gratis_per_tutti-425799409",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "La Corea del Sud lancia l'intelligenza artificiale gratis per tutti",
+        "summary": "Tre assistenti gratuiti per prenotare treni, ottenere certificati e chiedere sussidi.",
+        "detail": "Tre assistenti gratuiti per prenotare treni, ottenere certificati e chiedere sussidi. Seul sfida i modelli IA stranieri e spinge la sua sovranità digitale"
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "韓国が人工知能を無料で開発",
+        "summary": "3つの無料アシスタントは、列車を予約し、証明書を取得し、補助金を要求します。",
+        "detail": "列車を予約し、証明書を取得し、補助金を要求するための3つの無料アシスタント。セウルは外国のAIモデルに挑戦し、デジタル主権を推進します"
+      }
+    },
+    {
+      "id": "8a42b3ede84690d5e8bed881",
+      "date": "2026-12-16T10:55:07+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/16/news/russia-false-offerte-lavoro-ia-reclutamento-militare-425799399",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Russia, una rete usava l’IA per attirare stranieri sul fronte ucraino con false offerte di lavoro",
+        "summary": "Anthropic, OpenAI e Meta hanno scoperto un’operazione di reclutamento militare rivolta a persone economicamente vulnerabili in circa 20 Paesi.",
+        "detail": "Anthropic, OpenAI e Meta hanno scoperto un’operazione di reclutamento militare rivolta a persone economicamente vulnerabili in circa 20 Paesi. Dietro annunci di lavoro e stipendi elevati c’era una società russa che utilizzava l’intelligenza artificiale per gestire i candidati…"
+      },
+      "tags": [
+        "intelligenza artificiale",
+        "lavoro"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ロシアのネットワークがAIを使用してウクライナ戦線に外国人を引き寄せ、偽りの雇用を提供",
+        "summary": "Anthropic、OpenAI、Metaは約20カ国で経済的に脆弱な人々に向けた軍事募集作戦を発見した。",
+        "detail": "Anthropic、OpenAI、Metaは約20カ国で経済的に脆弱な人々に向けた軍事募集作戦を発見しました。雇用広告と高い給料の背後には、人工知能を使用して候補者を管理するロシア企業がありました。"
+      }
+    },
+    {
+      "id": "aa831b37011e261d3b7bf5b3",
+      "date": "2026-12-16T09:01:27+00:00",
+      "url": "https://www.istat.it/comunicato-stampa/prezzi-al-consumo-novembre-2026",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Prezzi al consumo – Novembre 2026",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "消費価格 - 2026年11月",
+        "summary": ""
+      }
+    },
+    {
+      "id": "a98a06dfdba07e16eb07734e",
+      "date": "2026-12-16T09:00:00+00:00",
+      "url": "https://www.artribune.com/professioni-e-professionisti/who-is-who/2026/12/intervista-ada-egidio",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Chi è Ada Egidio di “Cash or Trash”: la galleria a Roma, i segreti del vintage, il sogno del museo del cinema. L’intervista",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "「Cash or Trash」のアダ・エジディオ:ローマのギャラリー、ヴィンテージの秘密、映画館の夢。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "301ae04fb6e33cfab5dd974f",
+      "date": "2026-12-16T08:48:20+00:00",
+      "url": "https://cinecittanews.it/robert-downey-jr-celebrato-con-la-stella-sulla-walk-of-fame",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Robert Downey Jr. celebrato con la stella sulla Walk of Fame",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ロバート・ダウニー(Robert Downey Jr.)が「Walk of Fame」に登場。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6726e145ff113394041c3baf",
+      "date": "2026-12-16T08:00:00+00:00",
+      "url": "https://www.artribune.com/arti-performative/cinema/2026/12/cinecitta-aperta-2026-apertura-straordinaria-studi-roma",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "A Roma gli studios di Cinecittà aprono straordinariamente le porte al pubblico per soli tre giorni",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ロシアのCinecittàスタジオは3日間で大衆に扉を開く。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1adf22edb351cc88559128c4",
+      "date": "2026-12-16T06:00:00+00:00",
+      "url": "https://www.vogue.it/article/carlos-nazario-libro-silver-lining",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Carlos Nazario: il libro Silver Lining. «Abbiamo bisogno di documentare un altro modo di pensare»",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "カルロス・ナザリオ:シルバーラインニングの本「私たちは考える別の方法を文書化する必要がある」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "b3110beb7f496f57cc35ff01",
+      "date": "2026-12-16T05:30:00+00:00",
+      "url": "https://www.vogue.it/oroscopo/article/oroscopo-oggi-leone",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Oroscopo di oggi del Leone: cosa ti riservano le stelle?",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "今日のライオン・ホロスコープ:星は何を保有しているのか?",
+        "summary": ""
+      }
+    },
+    {
+      "id": "d93578e2327a2440ae810e65",
+      "date": "2026-12-16T05:30:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/meta-lancia-muse-in-italia-lagente-ai-che-svolge-compiti-al-posto-degli-utenti-d9876ee7-08c9-43bc-8713-56a99d5e233b.html",
+      "source": "RaiNews",
+      "category": "tech",
+      "it": {
+        "title": "Meta lancia in Italia \"Muse\", l'agente AI che svolge compiti al posto degli utenti",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ",
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "メタはイタリアで「Muse」をリリースし、ユーザーの代わりに役割を果たすAIエージェント",
+        "summary": ""
+      }
+    },
+    {
+      "id": "7c868ca181a8c2fa39448093",
+      "date": "2026-12-15T22:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/design/2026/12/venezia-casa-flora-design-residency",
+      "source": "Artribune",
+      "category": "design",
+      "it": {
+        "title": "A Venezia è nato un nuovo programma di residenze: il design diventa un’esperienza condivisa per giovani creativi",
+        "summary": ""
+      },
+      "tags": [
+        "Venezia",
+        "ヴェネツィア"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ヴェネツィアでは新しい住宅プログラムが誕生し、デザインは創造的な若者にとって共通の体験となっています。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "0c8c69b8e86ec0c39d4a1ebd",
+      "date": "2026-12-15T20:31:22+00:00",
+      "url": "https://www.vogue.it/article/campioni-film-netflix-alessandro-gassmann-anna-ferzetti",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Campioni, il film su Netflix: perché quella sul basket bolognese degli Squinternati non è la solita commedia sullo sport (e qual è la storia vera)",
+        "summary": ""
+      },
+      "tags": [
+        "Bologna",
+        "ボローニャ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "チャンピオン、Netflixの映画:なぜスカイターナットのボルニアのバスケットボールはスポーツに関する普通のコメディではないのか(そして本当のストーリーは何ですか)",
+        "summary": ""
+      }
+    },
+    {
       "id": "c0836f8b6bdefec0161d6057",
       "date": "2026-12-15T20:24:36+01:00",
       "url": "https://www.repubblica.it/spettacoli/cinema/2026/12/15/news/paolo_strippoli_oscar_2027_shortlist_miglior_film_internazionale-425798159",
@@ -383,6 +921,23 @@
       "machine": true,
       "ja": {
         "title": "デンマークの朝食、利点:体重制御、腸の健康、筋肉、骨",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3fcb30267c48b02a12b9a627",
+      "date": "2026-12-15T15:13:38+00:00",
+      "url": "https://www.vogue.it/article/utility-wear-nuovo-streetwear-fenomeno-moda-louis-vuitton",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "L'utility wear è il nuovo streetwear, amato anche da Louis Vuitton. Perché racconta come vogliamo veramente vestirci tutti i giorni",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ユーティリティドレスは、ルイ・ヴィトンも愛する新しいストリートウェアです。",
         "summary": ""
       }
     },
