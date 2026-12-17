@@ -1,6 +1,551 @@
 {
   "articles": [
     {
+      "id": "59f4a9c0a7a86e1ecadede57",
+      "date": "2026-12-17T05:18:00+00:00",
+      "url": "https://www.rainews.it/maratona/2026/12/g20-von-der-leyen-costa-e-burnham-in-sala-per-putin-per-condannare-linvasione-d7d73748-c7e6-4dd4-84f3-b65463e3181e.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Zelensky: \"Trump ormai sta con la Russia\". L'Ue gli fa scudo, leader di Kiev a Bruxelles",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ゼレンスキー「トランプ氏はロシアと共にいる」欧州連合(EU)がキエフの首脳をブリュッセルで守る",
+        "summary": ""
+      }
+    },
+    {
+      "id": "88d74ef327d992efbbb7fb28",
+      "date": "2026-12-17T05:04:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/rapina-nella-villa-di-milano-spunta-un-nuovo-video-uno-dei-banditi-ha-una-pistola-in-mano-3ae28137-b1d3-4b48-828d-283f3cdb382e.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Rapina nella villa di Milano, spunta un nuovo video: uno dei banditi ha una pistola in mano",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ミラノのヴィラで誘拐され、新たなビデオが公開され、1人の犯人が手に銃を持っている。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "f88b3e634787f90ea17c72dd",
+      "date": "2026-12-17T04:52:41+00:00",
+      "url": "https://www.rainews.it/video/2026/12/testate-pugni-e-calci-il-finale-in-rissa-tra-mctominay-e-viery-9653fdea-20b7-4b0d-8355-5c7c701ade9d.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Testate, pugni e calci: il finale in rissa tra McTominay e Viery",
+        "summary": ""
+      },
+      "tags": [
+        "Napoli",
+        "ナポリ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "試合、ボクシング、サッカー:マクトミナイとヴィリーの対戦決勝",
+        "summary": ""
+      }
+    },
+    {
+      "id": "a3f12dc3e4e48212cf1744db",
+      "date": "2026-12-17T03:20:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/nina-soldano-iniziai-24-anni-fa-e-doveva-essere-per-8-mesi-e43a7a72-f24b-4782-bdc8-1b799492ab79.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Nina Soldano: \"Iniziai 24 anni fa e doveva essere per 8 mesi\"",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ニーナ・ソルダノ「私は24年前に始まり、8ヶ月間続かなければならなかった」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "f01dd34222e8c6813317e725",
+      "date": "2026-12-17T01:00:00+01:00",
+      "url": "https://www.repubblica.it/economia/2026/12/17/news/reattore_nucleare_piombo_test_newcleo_enea_bologna_energia-425801249",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Primo reattore nucleare raffreddato a piombo, via ai test sul simulatore Newcleo a Bologna",
+        "summary": "La startup inaugura con Enea il Precursor, un prototipo da 10 megawatt con cui provare materiali e tecnologie destinate ai nuovi impianti di quarta generazione"
+      },
+      "tags": [
+        "Bologna",
+        "ボローニャ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ボリューム冷却原子力発電所、ニュークレオシミュレーターのテスト開始",
+        "summary": "スタートアップは、Enea Precursorで10メガワットのプロトタイプを発表し、新しい4世代工場に設計された材料と技術をテストする。"
+      }
+    },
+    {
+      "id": "3bf503c13be7976816e53d1e",
+      "date": "2026-12-17T01:00:00+01:00",
+      "url": "https://milano.repubblica.it/cronaca/2026/12/17/news/rapina_villa_barbieri_indagini_targa_auto_covo_rapinatori-425801644",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Rapina in villa, dalla targa la prima traccia: si stringe il cerchio sul covo dei ladri",
+        "summary": "Il commando si è mosso in modo paramilitare, ma quando ha dovuto abbandonare l’auto ha lasciato dietro di sé indizi importanti"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ファースト・トラックからヴィラで盗み、泥棒の屋根にサークルを伸ばす",
+        "summary": "コマンドは軍事的に動いたが、車を捨てなければならなかったとき、重要な指標を残した。"
+      }
+    },
+    {
+      "id": "b8cbf40de24859df2af29896",
+      "date": "2026-12-17T00:08:27+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/16/news/barbieri_ruscica_instagram_follower_commento_stancanelli-425799874",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Se la rapina diventa social",
+        "summary": "Tutto si può vendere e comprare.",
+        "detail": "Tutto si può vendere e comprare. E se i fan un giorno scoprissero gli influencer insopportabili, inguardabili, imbarazzanti o, peggio ancora, ridicoli? È una piaga per la quale nessuno, neanche il più abile dei creator, ha ancora trovato rimedio. Il commento"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "強盗が社会化されたら",
+        "summary": "すべてを売り、買える。",
+        "detail": "あなたはすべてを売り、購入することができます. そしてファンがいつか耐え難い、不思議な、恥ずかしい、あるいは、さらに悪い、笑える影響力者を見つけた場合? それは誰も、最も熟練したクリエイターでさえ、まだ解決策を見つけることができない痛みです。"
+      }
+    },
+    {
+      "id": "5feb23f59dfc8777f427f6c6",
+      "date": "2026-12-17T00:01:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/17/news/previsioni_meteo_piogge_abbondanti_neve_alpi-425801660",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Previsioni meteo, da oggi piogge abbondanti e neve sulle Alpi",
+        "summary": "La fase perturbata durerà fino al weekend"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "天気予報:アルプスの雨と雪が豊富",
+        "summary": "混乱は週末まで続く。"
+      }
+    },
+    {
+      "id": "63890d611b9ec3f9dfe73779",
+      "date": "2026-12-17T00:00:00+01:00",
+      "url": "https://www.repubblica.it/spettacoli/cinema/2026/12/17/news/nella_gioia_e_nel_dolore_vanessa_scalera_secondo_ozpetek_una_diva_che_regge_tutto_il_dolore-425800394",
+      "source": "la Repubblica",
+      "category": "cinema",
+      "it": {
+        "title": "“Nella gioia e nel dolore”, Vanessa Scalera secondo Özpetek: una diva che regge tutto il dolore",
+        "summary": "La recensione / Il nuovo film del regista turco è un dramma incentrato sulla figura di una diva del cinema colpita da Alzheimer precoce"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "「喜びと痛みの中で」 ヴァネッサ・スカレラ オズペテックによると:すべての痛みを支配するディバ",
+        "summary": "トルコ監督の新作映画は、早期アルツハイマー病に襲われた映画ディヴァの姿に焦点を当てたドラマです。"
+      }
+    },
+    {
+      "id": "1628fd05ae1703fd8ddba98e",
+      "date": "2026-12-16T22:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/2026/12/milano-spazio-gio-ponti-adi-design-museum",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "A Milano apre un museo tutto dedicato a Gio Ponti pronto ad evolvere nel tempo. Le immagini",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ミラノでは、時間の経過とともに進化する準備ができているジョー・ポンティに捧げられた博物館を開設します。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3e4b919975504345050033b5",
+      "date": "2026-12-16T20:57:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/ia-intelligenza-artificiale-incontrollabile-openai-meta-google-spacex-anthropic-causa-intentata-da-4-stati-usa-1bc3c4b6-08d2-45ad-98b5-af293c4379e7.html",
+      "source": "RaiNews",
+      "category": "tech",
+      "it": {
+        "title": "4 Stati Usa contro i colossi Tech: “L’intelligenza artificiale è incontrollabile”",
+        "summary": ""
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "4 米国がテクノロジーに反対:人工知能はコントロールできない",
+        "summary": ""
+      }
+    },
+    {
+      "id": "e694915e9b8abe0a9500da6f",
+      "date": "2026-12-16T18:11:52+00:00",
+      "url": "https://www.vogue.it/article/sarah-toscano-look-vinile-premiere-emily-in-paris",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Sarah Toscano, il look vinile con bustier in raso rosa cipria a Parigi per la première di Emily in Paris 6",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "サラ・トスカノ(Sarah Toscano)は、パリでエミリーのプレミアム6でキプロスのピンクのバースティーを搭載したビニールの外観。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "be93bbe85702ceb3bf758842",
+      "date": "2026-12-16T18:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/2026/12/josef-albers-mostra-varese",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Tutta la forza del colore di Josef Albers è in mostra a Villa Panza a Varese",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ジョセフ・アルバーズの色の全力がヴィラ・パンザで展示されています。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "58e4e80e32778a00eb594eb9",
+      "date": "2026-12-16T17:57:19+00:00",
+      "url": "https://www.artribune.com/arti-performative/musica/2026/12/anfisa-letyago-intervista-ep-anteprima-videoclip",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Dalla Siberia a Napoli. La dj che trasforma in musica il rumore del mare: intervista ad Anfisa Letyago",
+        "summary": ""
+      },
+      "tags": [
+        "Napoli",
+        "ナポリ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "シベリアからナポリへ:海の騒音を音楽に変えるDJ:アンフィサ・レティアゴへのインタビュー",
+        "summary": ""
+      }
+    },
+    {
+      "id": "27f1bfea3c1cd9dd1897ecb8",
+      "date": "2026-12-16T17:42:42+00:00",
+      "url": "https://www.vogue.it/article/armani-cede-una-quota-a-l-oreal",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Armani cede una quota a L’Oréal",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "アルマニはオーラルに割り当てた。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "2ddda32c37d1fd3c91eacd98",
+      "date": "2026-12-16T17:41:44+00:00",
+      "url": "https://www.vogue.it/news/article/migliori-film-di-natale-romantici-da-vedere",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "20 film di Natale romantici da rivedere durante le feste",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "20 クリスマス・ロマンチック・フィルム パーティーで再見する",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3398a3573658de630fab3b20",
+      "date": "2026-12-16T18:29:26+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/16/news/cecilia_bartoli_cantante_intervista_cappella_sistina-425800931",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "\"Io, prima donna a cantare nella Cappella Sistina in 500 anni: quella notte avvenne una magia”",
+        "summary": "Con il mezzosoprano Cecilia Bartoli si chiude la serie “La notte dei miracoli” che ha raccontato i momenti che hanno cambiato la vita di artisti, sportivi e scienziati"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "「私は、500年ぶりにシスティン・カペラで歌う最初の女性です:その夜は魔法が起こりました。",
+        "summary": "セシリア・バルトリ(Cecilia Bartoli)は、芸術家、スポーツ選手、科学者の生活を変えた瞬間を語る「奇跡の夜」シリーズを終えました。"
+      }
+    },
+    {
+      "id": "6d72190cdd729c49828ea799",
+      "date": "2026-12-16T18:14:30+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/16/news/streaming_audio_video_prezzi_aumenti_2027-425800922",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Streaming audio e video, quanto aumenterà il tuo abbonamento nel 2027",
+        "summary": "Netflix ha da poco annunciato i suoi rincari.",
+        "detail": "Netflix ha da poco annunciato i suoi rincari. Ecco cosa ci aspetta col nuovo anno"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "オーディオ・ビデオストリーミング、2027年までにサブスクリプションを増やす",
+        "summary": "Netflixは最近、新作を発表しました。",
+        "detail": "Netflixが新年を迎える予定だし、これが新年の予想だ。"
+      }
+    },
+    {
+      "id": "543fbc34dcd7a3fea81b0f89",
+      "date": "2026-12-16T16:49:26+00:00",
+      "url": "https://www.vogue.it/article/orientarsi-nella-moda-oggi-milano-giornata-gratuita",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "\"Orientarsi nella Moda, oggi\", la giornata per capire dove trovare il proprio lavoro nel settore",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ",
+        "lavoro"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "「今日のファッションのオリエンテーション」は、業界で仕事を見つける場所を理解するための日です。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "812a9636f92de4ca7962a59b",
+      "date": "2026-12-16T16:05:40+00:00",
+      "url": "https://cinecittanews.it/netflix-prepara-una-docuserie-in-quattro-episodi-su-johnny-depp",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Netflix prepara una docuserie in quattro episodi su Johnny Depp",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "Netflix、ジョニー・デップの4エピソードドキュメンタリーを公開",
+        "summary": ""
+      }
+    },
+    {
+      "id": "23093414fbb5cb9fd6833e72",
+      "date": "2026-12-16T16:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/2026/12/intervista-studio-labics-biblioteca-giovani-roma-citta-del-sole",
+      "source": "Artribune",
+      "category": "design",
+      "it": {
+        "title": "Al posto di un’autorimessa degli autobus nasce a Roma una nuova biblioteca. Il racconto degli architetti",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ロシアのバスの代わりに、新しい図書館が誕生します。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "8b2648de78e25e6f418e20fc",
+      "date": "2026-12-16T15:47:02+00:00",
+      "url": "https://cinecittanews.it/stick-la-serie-con-owen-wilson-rinnovata-per-una-terza-stagione",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "‘Stick’, la serie con Owen Wilson rinnovata per una terza stagione",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "オーウェン・ウィルソンのシリーズ「スティック」がシーズン3で再生",
+        "summary": ""
+      }
+    },
+    {
+      "id": "0437c3215f3a4a783a788c97",
+      "date": "2026-12-16T15:10:03+00:00",
+      "url": "https://cinecittanews.it/laceno-doro-2026-vince-shanghai-daughter",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Laceno d’Oro 2026, vince ‘Shanghai Daughter’",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ゴールデン・レース2026「Shanghai Daughter」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "474fe5f96fc6540e6d32bd09",
+      "date": "2026-12-16T16:07:05+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/16/news/autostrade_stato_strive_sicurezza_prevenzione_robot_progetti-425800393",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "IA, droni e robot: i progetti hi-tech per la prevenzione e la sicurezza sulle autostrade italiane",
+        "summary": "Nell’ambito dell’ecosistema digitale Strive, Autostrade dello Stato ha sviluppato una serie di progetti in sperimentazione su alcuni tratti per monitorare lo stato di salute delle…",
+        "detail": "Nell’ambito dell’ecosistema digitale Strive, Autostrade dello Stato ha sviluppato una serie di progetti in sperimentazione su alcuni tratti per monitorare lo stato di salute delle infrastrutture attraverso modelli predittivi"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "AI、ドローン、ロボット:イタリアの高速道路での予防と安全のためのハイテクプロジェクト",
+        "summary": "Strive デジタルエコシステムの範囲内で、Autostrade dello Stato は、健康状態を監視するためにいくつかのトラックに実験中のプロジェクトを一連開発しました。",
+        "detail": "Strive デジタルエコシステムの範囲内で、State Autostrade は予測モデルを通じてインフラの健康状態を監視するためにいくつかのトラックで実験中のプロジェクトを開発しました。"
+      }
+    },
+    {
+      "id": "258ca8fd4c165e06e83a7caa",
+      "date": "2026-12-16T14:35:58+00:00",
+      "url": "https://cinecittanews.it/videocitta-awards-celebrano-la-creativita-digitale-e-audiovisiva",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "I Videocittà Awards celebrano la creatività digitale e audiovisiva",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "デジタル・オーディオビジュアル・クリエイティブ賞",
+        "summary": ""
+      }
+    },
+    {
+      "id": "60b0292b9a4dd031bf2229e4",
+      "date": "2026-12-16T15:00:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/16/news/mestre_docce_anti_clochard_architettura_ostile-425799469",
+      "source": "la Repubblica",
+      "category": "design",
+      "it": {
+        "title": "Un albergo di Mestre installa le docce anti clochard. L’ultima frontiera dell’architettura ostile",
+        "summary": "L’ennesima misura anti bivacco è stata realizzata nel parcheggio di un hotel.",
+        "detail": "L’ennesima misura anti bivacco è stata realizzata nel parcheggio di un hotel. Un cartello annuncia: “Zona sottoposta a lavaggio automatico. Non sostare”"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "マスターのホテルがクラウチャード防止シャワーを設置し、敵対的な建築の最後の国境",
+        "summary": "もう一つの防水措置は、ホテルの駐車場で行われました。",
+        "detail": "ホテルの駐車場で防水措置が実施され、「自動洗浄の対象となったゾーン」と広告している。"
+      }
+    },
+    {
+      "id": "01fcd2a0ed86b1292c02be6c",
+      "date": "2026-12-16T12:58:18+00:00",
+      "url": "https://www.gamberorosso.it/notizie/attualita/gambero-rosso-40-anni-storia-copertine-giornalismo-gastronomico",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Quando mangiare bene era una battaglia politica. 40 anni di storia del Gambero Rosso",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "食事をうまく食べるときは政治的な戦いだった。40年の赤いギャンブルの歴史",
+        "summary": ""
+      }
+    },
+    {
+      "id": "91caba9fb1ef86741400001c",
+      "date": "2026-12-16T12:46:19+00:00",
+      "url": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/franciacorta-bilancio-2026",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "“Il futuro va programmato: noi pionieri del blocco ai nuovi impianti. Oggi la Docg cresce”. Il bilancio del Franciacorta",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "「未来は計画されなければならない:我々は新しい施設へのブロックの先駆者であり、今日はDOCGが成長している」フランシアコルタの予算",
+        "summary": ""
+      }
+    },
+    {
+      "id": "f411b134a5a483d776216a1c",
+      "date": "2026-12-16T12:27:51+00:00",
+      "url": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/cantine-digitali-2026-crescita-linkedin",
+      "source": "Gambero Rosso",
+      "category": "art",
+      "it": {
+        "title": "LinkedIn è il social preferito dalle cantine italiane. Cresce l’e-commerce aziendale, sparisce il cinese dai siti web",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "LinkedInはイタリアのカンティンの大好きなソーシャルです ビジネス電子商取引が増加し、ウェブサイトから中国語が消えています",
+        "summary": ""
+      }
+    },
+    {
+      "id": "e42b20abdbdd70d93df9cc3a",
+      "date": "2026-12-16T11:55:04+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/storie/albufera-valencia-paella-riso-parco-naturale-tradizione",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "A pochi chilometri da Valencia c’è una laguna da cui dipende il futuro della paella",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "バレンシアから数キロ離れたところには、パエラの未来が依存する湖があります。",
+        "summary": ""
+      }
+    },
+    {
       "id": "6139903b77a5c517046429a3",
       "date": "2026-12-16T11:41:00+00:00",
       "url": "https://www.rainews.it/articoli/2026/12/delitto-di-garlasco-interrogatoriolex-comandante-del-ris-luciano-garofano-sempio-stasi-chiara-poggi-356d8492-2ed2-4179-95ca-a58c6d043149.html",
