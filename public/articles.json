@@ -1,6 +1,541 @@
 {
   "articles": [
     {
+      "id": "f1981e5d3d2bcf3d9f0b0e90",
+      "date": "2026-12-18T04:44:00+00:00",
+      "url": "https://www.rainews.it/maratona/2026/12/consiglio-ue-zelensky-avanti-coi-negoziati-kiev-ha-fatto-passi-avanti-3c9fd338-9be7-4f62-a3a6-9266e2fd0129.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Nuovo attacco ucraino al ponte di Crimea: esplosioni. Consiglio Ue, Zelensky: \"Avanti coi negoziati\"",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "クリミア橋へのウクライナの新たな攻撃:爆発。EU理事会、ゼレンスキー:「交渉を前進する」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "79612de6ffa52e22c7af1e59",
+      "date": "2026-12-18T03:19:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/colata-di-fango-travolge-60-case-a-huancavelica-almeno-19-morti-e-15-dispersi-eff85ab2-e136-46c4-bd42-680927fdc49a.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Colata di fango travolge 60 case a Huancavelica, almeno 19 morti e 15 dispersi",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ハンカヴェリカで60軒の家を襲い、少なくとも19人が死亡し15人が行方不明になった。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "ed3454b63f188e45c1a77b86",
+      "date": "2026-12-18T03:04:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/auto-trattativa-ue-in-salita-su-motori-termici-e-perimetro-del-made-in-europe-b9c27a93-a29f-44e5-8e16-a48b91d2bfdc.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Auto: trattativa UE in salita su motori termici e perimetro del \"Made in Europe\"",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "自動車:熱エンジンと「Made in Europe」の周辺についてEU交渉が上昇",
+        "summary": ""
+      }
+    },
+    {
+      "id": "df925a2c60b8da10f869f530",
+      "date": "2026-12-18T02:40:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/putin-avverte-loccidente-pronti-a-difenderci-da-qualsiasi-aggressione-934f431f-34eb-4da1-a211-1285d45a5488.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Putin avverte l’Occidente: \"Pronti a difenderci da qualsiasi aggressione\"",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "プーチン大統領「あらゆる攻撃から我々を守ろう」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "da948601391be2dfcc4b571b",
+      "date": "2026-12-18T03:00:00+01:00",
+      "url": "https://www.repubblica.it/spettacoli/musica/2026/12/18/news/justin_timberlake_abusi_tre_anni-425805617",
+      "source": "la Repubblica",
+      "category": "cinema",
+      "it": {
+        "title": "Justin Timberlake rivela il segreto più doloroso: “Ho subito abusi quando avevo tre anni”",
+        "summary": "L’artista lo racconta nella terza parte della docuserie, dal 18 dicembre su Apple Tv: “Fu un episodio che provocò un terremoto nella nostra famiglia”"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ジャスティン・ティンバーレイクが「私は3歳の時に虐待を受けた」という最も痛ましい秘密を明らかに",
+        "summary": "アーティストは12月18日、Apple TVのドキュメンタリーシリーズの第3部で「我々の家族に地震を引き起こしたエピソードだった」と語った。"
+      }
+    },
+    {
+      "id": "59fc8b291293269a68d74b6c",
+      "date": "2026-12-18T01:00:00+01:00",
+      "url": "https://genova.repubblica.it/cronaca/2026/12/18/news/luca_bizzarri_intervista_ucraina_conte_bombe-425805384",
+      "source": "la Repubblica",
+      "category": "news",
+      "it": {
+        "title": "Luca Bizzarri: “Demolite le sue tesi ma noi non sapevamo che l’ex premier fosse ospite”",
+        "summary": "Il comico con Paolo Kessisoglu cura ogni puntata la copertina di diMartedì, su La7: “Non c’è di mezzo la politica, a diMartedì volevamo solo raccontare la storia di un vecchio…",
+        "detail": "Il comico con Paolo Kessisoglu cura ogni puntata la copertina di diMartedì, su La7: “Non c’è di mezzo la politica, a diMartedì volevamo solo raccontare la storia di un vecchio contrabbassista ucciso da un drone russo”"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ルカ・ビザリ「彼の論文を破壊したが、我々は元首相がゲストであることを知らなかった」",
+        "summary": "コメディのパウロ・ケシソグルは、ラ7で火曜日のカバーをあらゆるポイントに取り組んでいます: 「政治は中途半端ではありません、火曜日に私たちはただ古い人の物語を話したいだけです。",
+        "detail": "コメディのパウロ・ケシソグルは、ラ7で「政治は中間ではありませんが、火曜日はロシアのドローンによって殺された古い戦闘員の物語を話したいだけです」と述べた。"
+      }
+    },
+    {
+      "id": "6d14b52f012d2158ed82586c",
+      "date": "2026-12-17T22:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/architettura/2026/12/premio-festa-architetto-2026-progettisti",
+      "source": "Artribune",
+      "category": "design",
+      "it": {
+        "title": "La migliore architettura italiana si fa in provincia?",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "最高のイタリア建築は、県内で行われますか?",
+        "summary": ""
+      }
+    },
+    {
+      "id": "e32f5d97a84bea4132233654",
+      "date": "2026-12-17T20:00:08+00:00",
+      "url": "https://cinecittanews.it/cinecitta-aperta-un-evento-multimediale-apre-le-celebrazioni-per-i-90-anni",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Cinecittà Aperta, un evento multimediale apre le celebrazioni per i 90 anni",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "マルチメディアイベントが90周年を迎える。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6d21ab4bcbe6de7d5652a772",
+      "date": "2026-12-17T20:00:00+00:00",
+      "url": "https://www.artribune.com/professioni-e-professionisti/mercato/2026/12/phillips-casa-dasta-fatturato-record-2026",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Il 2026 è l’anno dei record per le grandi case d’asta: anche Phillips raggiunge il suo miglior risultato",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "2026年は大手競売店の記録的な年であり、フィリップスも最高の成果を達成しています。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "e2a735f6c542f3a0ed630173",
+      "date": "2026-12-17T19:59:04+00:00",
+      "url": "https://cinecittanews.it/cinecitta-90-anni-di-storia-in-uno-show-immersivo",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Cinecittà, 90 anni di storia in uno show immersivo",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "90年ぶりの歴史、ショーで活躍。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "0685c6db4f9dd80214e6aa62",
+      "date": "2026-12-17T19:37:06+01:00",
+      "url": "https://www.repubblica.it/economia/rapporti/obiettivo-capitale/mercati/2026/12/17/news/azioni_per_il_2027_si_amplia_il_ventaglio_delle_opportunita-425804891",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Azioni per il 2027: si amplia il ventaglio delle opportunità",
+        "summary": "I mercati azionari globali si avviano verso il 2027 con rendimenti ancora concentrati in un gruppo ristretto di società tecnologiche e correlate all'intelligenza artificiale"
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "2027年への取り組み:機会の拡大",
+        "summary": "グローバル株式市場は2027年までに進み、収益はまだ人工知能に関連する技術企業の狭いグループに集中している。"
+      }
+    },
+    {
+      "id": "290bf33731e57880236309c4",
+      "date": "2026-12-17T18:34:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/lagarde-tassi-interesse-bilancio-fine-mandato-intervista-bagnacani-rainews24-7c88a14b-b838-420b-80ed-6aefe0069744.html",
+      "source": "RaiNews",
+      "category": "tech",
+      "it": {
+        "title": "Christine Lagarde, i tassi di interesse e il bilancio di fine mandato",
+        "summary": ""
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "クリスティン・ラガード、利率と最終任期予算",
+        "summary": ""
+      }
+    },
+    {
+      "id": "e9fb1feca5b2e9d779b5daa1",
+      "date": "2026-12-17T18:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/2026/12/mostre-veneto-friuli-venezia-giulia-trentino-alto-adige-natale-2026",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Le mostre da vedere nell’Italia di Nord-Est a Natale 2026",
+        "summary": ""
+      },
+      "tags": [
+        "Venezia",
+        "ヴェネツィア"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "イタリア北東部で2026年のクリスマスに展示される展覧会",
+        "summary": ""
+      }
+    },
+    {
+      "id": "f45abcdd9c31d5928dd8ed08",
+      "date": "2026-12-17T18:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/2026/12/zoran-music-monte-marche",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Da Dachau ai paesaggi della Dalmazia. Nelle Marche la mostra che racconta Zoran Mušič",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ダッカウからダルマジアの景色へ マーケットでZoran Mušičが語る展覧会",
+        "summary": ""
+      }
+    },
+    {
+      "id": "a8021e3a1ba5c59f5d1e786b",
+      "date": "2026-12-17T17:13:51+00:00",
+      "url": "https://cinecittanews.it/lazio-cinema-international-compie-dieci-anni-presentato-nuovo-bando-da-10-milioni-per-le-coproduzioni",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "10 anni di Lazio Cinema International: presentato nuovo bando da 10 milioni per le coproduzioni",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "Lazio Cinema Internationalの10年:共同製作のための1000万ドルの新バンドを発表",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3d2d7d3fd89431455cb05c7a",
+      "date": "2026-12-17T17:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/new-media/2026/12/migliori-videogiochi-2026",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Tra tendenze e sorprese: i 10 migliori videogiochi del 2026 secondo Artribune",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "トレンドとサプライズの間:アートリブンによると2026年のベスト10ビデオゲーム",
+        "summary": ""
+      }
+    },
+    {
+      "id": "f82b8fa74df6b9a0f3ceaed7",
+      "date": "2026-12-17T16:31:00+00:00",
+      "url": "https://www.vogue.it/article/italia-e-africa-evento-roma",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Italia e Africa: cinque storie di artigianato, memoria e imprenditorialità femminile",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ",
+        "Milano",
+        "ミラノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "イタリアとアフリカ:女性の芸術、記憶、起業家の5つの物語",
+        "summary": ""
+      }
+    },
+    {
+      "id": "b6d988a9bbe9030709633f8a",
+      "date": "2026-12-17T16:30:31+00:00",
+      "url": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/prosecco-doc-bassa-gradazione-unica",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Il Prosecco Doc è pronto a lanciare Unica, la sua versione low alcol. E chiude il 2026 con un nuovo record produttivo",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "プロセッコ・ドックは、低アルコール版のユニカをリリースする準備ができており、2026年には新たな生産記録で終了します。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "4fa74734ac47d04840304b82",
+      "date": "2026-12-17T16:09:34+00:00",
+      "url": "https://cinecittanews.it/sebastian-stan-protagonista-del-biopic-su-volodymyr-zelenskyy",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Sebastian Stan protagonista del biopic su Volodymyr Zelenskyy",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "セバスチャン・スタンの映画『ヴォロディミール・ゼレンスキー』",
+        "summary": ""
+      }
+    },
+    {
+      "id": "815ede67ecbc94d2bd7c636d",
+      "date": "2026-12-17T16:02:27+00:00",
+      "url": "https://www.vogue.it/article/guardaroba-secondo-cybex-famiglia-plus-one",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Il guardaroba secondo Cybex è una questione di famiglia (ma i genitori sono i plus one)",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "Cybexによると、保管室は家族の問題です(しかし、両親はプラス1です)",
+        "summary": ""
+      }
+    },
+    {
+      "id": "faf9627720b8388150168a8a",
+      "date": "2026-12-17T15:20:06+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/storie/caciosalame-molise-formaggio-salame-dogana-canada",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Il formaggio molisano inventato per nascondere un salame ai doganieri canadesi",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "カナダの税関にサラムを隠すために発明されたチーズ",
+        "summary": ""
+      }
+    },
+    {
+      "id": "fffa24f65f4a508045bc31d8",
+      "date": "2026-12-17T15:13:46+00:00",
+      "url": "https://www.gamberorosso.it/notizie/attualita/barra-futuro-ristorazione",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Tutti al bancone: cosa cerchiamo oggi al ristorante",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "今日のレストランで何を探しているのか",
+        "summary": ""
+      }
+    },
+    {
+      "id": "0718fe03fdf6fe82ae298f0f",
+      "date": "2026-12-17T15:11:09+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/poldo-gianna-bistrot-roma-retrobottega",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "A Roma, al posto di Retrobottega, ha aperto un bistrot di cucina romana e quinto quarto",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ローマでは、レトロボテガの代わりに、ローマ料理のビストロットと第5四をオープンしました。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "8b21b6db90ac07b0bcf91e51",
+      "date": "2026-12-17T15:29:24+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/17/news/facebook_instagram_limiti_adolescenti_usa-425803676",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Facebook e Instagram, stop allo scorrimento continuo e limiti d'uso per gli adolescenti Usa",
+        "summary": "Dopo l’accordo giudiziario con le autorità americane, Meta ha iniziato a introdurre le nuove protezioni.",
+        "detail": "Dopo l’accordo giudiziario con le autorità americane, Meta ha iniziato a introdurre le nuove protezioni. Da febbraio del 2027 saranno limitati anche gli accessi notturni. Le restrizioni non riguardano l’Italia"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "フェイスブックとインスタグラム、アメリカの青少年の継続的な流れや使用制限を停止",
+        "summary": "米国当局との法的合意の後、メタは新しい保護を導入し始めた。",
+        "detail": "米国当局との法的合意の後、メタは新たな保護を導入し始めた。2027年2月から夜間アクセスも制限される。"
+      }
+    },
+    {
+      "id": "b42470a34378ce12f32b021d",
+      "date": "2026-12-17T13:54:03+00:00",
+      "url": "https://www.istat.it/sistema-informativo-6/bilancio-demografico-mensile-settembre-2026",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Bilancio demografico mensile – settembre 2026",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "月間人口予算(2026年9月)",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1f5f70ca231ffd5cf1cacd9f",
+      "date": "2026-12-17T11:03:17+00:00",
+      "url": "https://www.vogue.it/article/golden-globes-2027-cosa-sapere-data-favoriti-chi-presenta",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Golden Globes 2027, tutto quello che c'è da sapere: data, favoriti, chi presenta",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ゴールデン・グローブ2027、知っておくべきこと:日付、お気に入り、誰が紹介するか",
+        "summary": ""
+      }
+    },
+    {
+      "id": "fab8e09c42343738679fdbeb",
+      "date": "2026-12-17T11:00:00+00:00",
+      "url": "https://www.istat.it/comunicato-stampa/matrimoni-unioni-civili-separazioni-e-divorzi-anno-2025",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Matrimoni, unioni civili, separazioni e divorzi – Anno 2025",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "結婚、民間連合、分離、離婚 - 2025年",
+        "summary": ""
+      }
+    },
+    {
+      "id": "ddcb50b5f7af9beb46a2c242",
+      "date": "2026-12-17T10:16:29+00:00",
+      "url": "https://www.vogue.it/article/balsam-hill-4-idee-per-addobbare-casa-e-albero-last-minute",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Balsam Hill salva il Natale: 4 idee per addobbare casa e albero last minute",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "バルサム・ヒルがクリスマスを救う4つのアイデア、家と木を最後の瞬間に埋め込む",
+        "summary": ""
+      }
+    },
+    {
+      "id": "d4110cd5e90a89f37a8367b6",
+      "date": "2026-12-17T10:00:14+00:00",
+      "url": "https://www.istat.it/comunicato-stampa/prezzi-delle-abitazioni-dati-provvisori-iii-trimestre-2026",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Prezzi delle abitazioni (dati provvisori) – III trimestre 2026",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "住宅価格(一時的なデータ) - 第3四半期2026年",
+        "summary": ""
+      }
+    },
+    {
+      "id": "67fbc46f06a5d1858ba4c826",
+      "date": "2026-12-17T09:00:00+00:00",
+      "url": "https://www.istat.it/comunicato-stampa/popolazione-residente-e-dinamica-demografica-anno-2025",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Popolazione residente e dinamica demografica – Anno 2025",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "住民人口と人口ダイナミクス - 2025年",
+        "summary": ""
+      }
+    },
+    {
       "id": "59f4a9c0a7a86e1ecadede57",
       "date": "2026-12-17T05:18:00+00:00",
       "url": "https://www.rainews.it/maratona/2026/12/g20-von-der-leyen-costa-e-burnham-in-sala-per-putin-per-condannare-linvasione-d7d73748-c7e6-4dd4-84f3-b65463e3181e.html",
