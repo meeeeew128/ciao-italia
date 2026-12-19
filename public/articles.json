@@ -1,6 +1,540 @@
 {
   "articles": [
     {
+      "id": "9107a1b2ca427dd46dfa3635",
+      "date": "2026-12-19T04:24:04+00:00",
+      "url": "https://www.rainews.it/rubriche/ar/video/2026/12/AR-del-19122026-e0a9b42b-80ce-4932-ba31-5a499a486226.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "AR del 19/12/2026",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "12月19日 / 2026",
+        "summary": ""
+      }
+    },
+    {
+      "id": "d844cc6fa75117af3237b54b",
+      "date": "2026-12-19T04:00:00+00:00",
+      "url": "https://www.repubblica.it/spettacoli/cinema/2026/12/19/news/diego_abatantuono_intervista_lavorare_stanca_preferisco_ridere-425808770",
+      "source": "la Repubblica",
+      "category": "cinema",
+      "it": {
+        "title": "Diego Abatantuono: “Lavorare stanca, preferisco ridere”",
+        "summary": "Le origini al Giambellino tra amici in galera oppure morti per droga.",
+        "detail": "Le origini al Giambellino tra amici in galera oppure morti per droga. La recitazione scoperta per caso. E poi le esperienze sul set con grandi registi, da Avati a Salvatores, senza prendersi troppo sul serio. Confessioni di un attore che ancora si diverte. “Non mi sono mai…"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ディエゴ・アバタントーノ「疲れた仕事をするより、笑うほうがいい」",
+        "summary": "ギャラリーにいる友人や麻薬で亡くなった友人の間のジャンブルの起源。",
+        "detail": "彼らは、彼らの友人とギャラリーや薬物で亡くなった間のジャンブリンの起源を発見し、その後、偉大な監督とのセットでの経験、アヴァティからサルバトレスまで、あまりにも真剣に受け止めずに、まだ楽しんでいる俳優の告白。"
+      }
+    },
+    {
+      "id": "d7f5ce3818e1c3dc08a93d70",
+      "date": "2026-12-19T05:00:00+01:00",
+      "url": "https://www.repubblica.it/economia/diritti-e-consumi/fisco/2026/12/19/news/precompilata_scuola_pubblica_mensa_scuolabus-425808703",
+      "source": "la Repubblica",
+      "category": "news",
+      "it": {
+        "title": "Precompilata più facile per chi ha figli alla scuola pubblica: dentro anche mensa e scuolabus",
+        "summary": "Dal prossimo anno l’Agenzia delle entrate inserirà in automatico anche le spese per cibo, trasporti e servizi integrativi come pre-scuola e post-scuola"
+      },
+      "tags": [
+        "diritti"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "公立学校に子どもがいる人にとっては、より簡単なプレコンピュータ:内にも食堂や学校バス",
+        "summary": "収入局は来年から、小学校や小学校などの食料、輸送、補足サービスの費用を自動的に追加する予定だ。"
+      }
+    },
+    {
+      "id": "6d6ba33fc0f2d5b004f57e81",
+      "date": "2026-12-19T03:58:00+00:00",
+      "url": "https://www.rainews.it/maratona/2026/12/media-governo-eisenkot-quattro-mesi-ad-hamas-per-il-disarmo-o-nuova-offensiva-922da56a-8a70-4d6a-b748-84f83b0a51dd.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Media, governo Eisenkot: \"Quattro mesi ad Hamas per il disarmo o nuova offensiva\"",
+        "summary": ""
+      },
+      "tags": [
+        "lavoro"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "メディア、イエゼンコット政府「ハマスは無武装または新たな攻撃のために4カ月」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "4e02991cb514c1d17db0d447",
+      "date": "2026-12-19T03:43:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/wall-street-record-per-anthropic-supera-i-2000-miliardi-di-capitalizzazione--0e1cb7d8-7c88-49f8-ab86-a99e0e0b855a.html",
+      "source": "RaiNews",
+      "category": "tech",
+      "it": {
+        "title": "Wall Street, record per Anthropic: supera i 2.000 miliardi di capitalizzazione",
+        "summary": ""
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ウォール・ストリート、アントロピックの記録:2000億ドルを超える",
+        "summary": ""
+      }
+    },
+    {
+      "id": "e31c9b9f562cda33687c8376",
+      "date": "2026-12-19T03:00:00+00:00",
+      "url": "https://www.rainews.it/maratona/2026/12/attacco-russo-a-zaporizhzhia-zelensky-vertice-usa-russia-ucraina-ad-abu-dhabi-dopo-le-feste-999fc6bc-ac5f-482b-933d-9839134ab981.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Attacco russo a Zaporizhzhia. Zelensky: \"Vertice Usa-Russia-Ucraina ad Abu Dhabi dopo le feste\"",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ゼレンスキー「フェスティバルの後、アブダビで米国・ロシア・ウクライナを巡る」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "106d8fbaf1446da8b325187a",
+      "date": "2026-12-19T01:59:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/rubio-somali-senza-la-green-card-possono-essere-espulsi-dagli-usa-5cdf8c6e-9948-4438-ad1d-35ce03acc1ff.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Rubio: \"Somali senza la Green Card possono essere espulsi dagli Usa\"",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ロビオ「グリーンカードなしのソマリア人は米国から追放される」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "710e1db056956ef67768a2f8",
+      "date": "2026-12-19T01:00:00+01:00",
+      "url": "https://www.repubblica.it/economia/2026/12/19/news/manovra_pubblica_amministrazione_sanita_exit_tax-425809055",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Manovra, capacità di calcolo per la PA: via libera ai colossi Usa",
+        "summary": "Salta l’emendamento che avrebbe escluso Amazon, Microsoft e Google dalle forniture di intelligenza artificiale nei settori strategici dello Stato.",
+        "detail": "Salta l’emendamento che avrebbe escluso Amazon, Microsoft e Google dalle forniture di intelligenza artificiale nei settori strategici dello Stato. La proposta, ora ritirata, riservava alle imprese europee indipendenti da gruppi extra Ue le commesse più delicate per la…"
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "マニュアル、PAの計算能力:米国コロッシーへの自由な道",
+        "summary": "この改正は、アマゾン、マイクロソフト、グーグルが国の戦略分野における人工知能の供給から排除されることになる。",
+        "detail": "アマゾン、マイクロソフト、グーグルが国の戦略分野における人工知能の供給を排除するという修正案が採択され、現在撤回された提案はEU以外のグループから独立したヨーロッパ企業に最も敏感な取り組みを与えていた。"
+      }
+    },
+    {
+      "id": "94e9a48c63fa507d7c5faf71",
+      "date": "2026-12-18T22:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/eloise-hess-water-falls-once-albisola-fotografia-raffaella-cortese-matta",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Eloise Hess e la memoria inafferrabile dell’acqua in mostra ad Albisola. L’intervista",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "エロイズ・ヘスと水の不透明な記憶がアルビソラで展示される。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "e8f90e5cf3a67da7c9d126ee",
+      "date": "2026-12-18T20:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/filippo-sorcinelli-nuovo-spazio-casa-oro-mondolfo",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Il sarto dei papi trasforma la casa d’infanzia in uno spazio d’arte. Nasce CASA ORO nelle Marche",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "教皇のサルトは幼稚園を芸術空間に変える。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "d19ea826699481d170712f00",
+      "date": "2026-12-18T18:07:20+00:00",
+      "url": "https://www.vogue.it/moda/article/mercatini-vintage-italia-shopping-guida-agenda",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Tutti i mercatini vintage da non perdere per trovare i regali di Natale perfetti",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "完璧なクリスマスプレゼントを見つけるために欠かせないすべてのヴィンテージマーケット",
+        "summary": ""
+      }
+    },
+    {
+      "id": "cb47fdee869c1741e285a23e",
+      "date": "2026-12-18T18:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/pomodoro-mostra-fotografia-soliera",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Chi fotografava Arnaldo Pomodoro? Cento scatti in mostra in un castello vicino a Modena",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "誰がアーナルド・ポモドロを撮影したのか? モデーナの近くの城で展示された100枚の写真",
+        "summary": ""
+      }
+    },
+    {
+      "id": "81f53f3a1969fb5468e67b55",
+      "date": "2026-12-18T17:54:28+00:00",
+      "url": "https://cinecittanews.it/gabriele-mainetti-il-premio-sergio-leone-2026-alla-regia",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "A Gabriele Mainetti il Premio Sergio Leone 2026 alla Regia",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ガブリエル・マネティが2026年セルジオ・レオン賞を受賞",
+        "summary": ""
+      }
+    },
+    {
+      "id": "8f2a337d9ca975613ee4a4a7",
+      "date": "2026-12-18T17:10:06+00:00",
+      "url": "https://www.vogue.it/article/migliori-sportive-italiane-2026",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Migliori Sportive Italiane del 2026: le 30 atlete che tra ori olimpici, record e imprese storiche sono diventate leggenda",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "2026年のイタリアのスポーツ選手:オリンピック、レコード、歴史的な企業の間で伝説となった30人の選手",
+        "summary": ""
+      }
+    },
+    {
+      "id": "2d79520b97e09d4263d6c1ed",
+      "date": "2026-12-18T17:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/biennale-dakar-2026",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Biennale di Dakar 2026: tra memoria, identità e sperimentazione",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "2026年ダカール・バイエナル:記憶、アイデンティティと実験の間",
+        "summary": ""
+      }
+    },
+    {
+      "id": "f988670e28bad212fb2b9bd2",
+      "date": "2026-12-18T16:46:03+00:00",
+      "url": "https://www.gamberorosso.it/notizie/attualita/chiara-pavan-francesco-brutto-addio-venissa-2027",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Chiara Pavan e Francesco Brutto lasciano Venissa. L’annuncio con dieci mesi di anticipo",
+        "summary": ""
+      },
+      "tags": [
+        "Venezia",
+        "ヴェネツィア"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "クリア・パヴァンとフランシスコ・ブリュトがベニサを離れる10カ月前の発表",
+        "summary": ""
+      }
+    },
+    {
+      "id": "00387f6977ccab70061e66d3",
+      "date": "2026-12-18T16:17:30+00:00",
+      "url": "https://cinecittanews.it/lultimo-re-del-blues-al-cinema-dal-21-gennaio-il-film-di-tizza-covi-e-rainer-frimmel",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "‘L’ultimo re del blues’, al cinema dal 21 gennaio il film di Tizza Covi e Rainer Frimmel",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "『ブルースの最後の王』は、1月21日から映画『ティザ・コヴィとレイナー・フリメル』に出演。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "08dd63bc2c94ac6afa929baf",
+      "date": "2026-12-18T16:50:00+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/18/news/videogame_trash_tiktok-425807956",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Sparare con Roggero, giocare al suono di Faccetta nera: i videogame trash apparsi su TikTok",
+        "summary": "Il social ha sperimentato in Italia la funzione \"Playable\", ma dopo essere stato invaso da contenuti estremi ha fatto sparire i minigiochi.",
+        "detail": "Il social ha sperimentato in Italia la funzione \"Playable\", ma dopo essere stato invaso da contenuti estremi ha fatto sparire i minigiochi. La replica della piattaforma: \"Moderazione rafforzata\""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ロジャーと一緒に撃ち落とし、黒い顔の音でプレイする:TikTokに現れたビデオゲームトラッシュ",
+        "summary": "ソーシャルはイタリアで「Playable」機能を体験したが、極端なコンテンツによって侵入された後、ミニゲームが消えた。"
+      }
+    },
+    {
+      "id": "7a3efbbd371fc8032cc2da7e",
+      "date": "2026-12-18T16:36:32+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/18/news/dati_personali_rubati_come_proteggersi-425807879",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Dati personali rubati in un attacco informatico, come proteggersi",
+        "summary": "Dalle password ai documenti d’identità, i rischi cambiano a seconda delle informazioni sottratte.",
+        "detail": "Dalle password ai documenti d’identità, i rischi cambiano a seconda delle informazioni sottratte. Come difendersi dalle truffe, quali spiegazioni chiedere all’azienda, quando rivolgersi al Garante e la possibilità di ottenere un risarcimento"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "コンピュータ攻撃で盗まれた個人データ、自分を守る方法",
+        "summary": "パスワードから身分証明書まで、リスクは引き出された情報に応じて変化します。",
+        "detail": "パスワードから身分証明書に至るまで、リスクは引き出された情報に応じて変化します.詐欺から自分自身を守る方法、会社に何の説明を求めるか、保証人に連絡するとき、および補償を受ける可能性"
+      }
+    },
+    {
+      "id": "76c7447af04522c674a3385c",
+      "date": "2026-12-18T15:04:37+00:00",
+      "url": "https://www.gamberorosso.it/notizie/attualita/libro-cucina-paul-bocuse-manuale-tecniche-chef",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Il libro di Paul Bocuse che insegna a cucinare come uno chef con 1.800 fotografie",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ポール・ボクセの本は、1800枚の写真で料理を教える。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5aaa8806ff3978b9eaa6df11",
+      "date": "2026-12-18T14:50:12+00:00",
+      "url": "https://www.gamberorosso.it/notizie/vino/alcamo-wine-fest-2027-programma",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Alcamo stappa la Sicilia: il 19 e 20 dicembre torna il Wine Fest",
+        "summary": ""
+      },
+      "tags": [
+        "Sicilia",
+        "シチリア"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "12月19日～20日にワインフェスティバルが復活。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "4ccc88c700135c7596f2e038",
+      "date": "2026-12-18T14:48:20+00:00",
+      "url": "https://cinecittanews.it/cena-giudiziaria-concluse-le-riprese-del-corto-di-tommaso-fabbri-e-andrea-santoro",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "‘Cena Giudiziaria’, concluse le riprese del corto di Tommaso Fabbri e Andrea Santoro",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "「Cena Giudiziaria」は、トマソ・ファブリとアンドレア・サントロの短編撮影を終えた。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "fe041c8412ef7abffbe72f2e",
+      "date": "2026-12-18T14:45:50+00:00",
+      "url": "https://www.vogue.it/article/campus-diffuso-manifesto-hdemy-group-rete-formativa-territori",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Con Campus Diffuso, Hdemy Group propone di ripensare il futuro della formazione creativa: «Non esistono periferie del talento. Esistono territori che nessuno ha ancora ascoltato»",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "広いキャンパスで、Hdemyグループはクリエイティブなトレーニングの未来を再検討することを提案しています:「才能の周辺はありません。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "76ac1b5b6f785d44117dcc53",
+      "date": "2026-12-18T14:37:53+00:00",
+      "url": "https://www.vogue.it/article/matita-occhi-champagne-tendenza-trucco",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Matita occhi champagne,colore freddo e satinato di tendenza per le feste",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "シャンパン、冷たい色とフェスティバルのトレンドのサチナ",
+        "summary": ""
+      }
+    },
+    {
+      "id": "ca30de35e23a89cde845b19c",
+      "date": "2026-12-18T13:00:00+00:00",
+      "url": "https://www.artribune.com/arti-performative/musica/2026/12/turku-fuuga-finlandia",
+      "source": "Artribune",
+      "category": "design",
+      "it": {
+        "title": "In Finlandia una sala da concerto diventa il nuovo salotto della città. Il centro musicale dell’antica Turku",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "フィンランドではコンサートルームが街の新しいホールとなり、古代トルクの音楽センター",
+        "summary": ""
+      }
+    },
+    {
+      "id": "9f00fbd3ea6c6b2d63c18f15",
+      "date": "2026-12-18T12:20:38+00:00",
+      "url": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/stop-nuovi-impianti-disaccordo-regioni",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Disaccordo tra Regioni: lo stop ai nuovi vigneti slitta ancora. Le associazioni chiedono intervento di Lollobrigida",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "安倍首相は、新規ワインの停止が再び崩壊し、協会はロルボリギダの介入を求める。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5eddae66b08731845f2f9851",
+      "date": "2026-12-18T11:30:00+00:00",
+      "url": "https://www.istat.it/tavole-di-dati/temperatura-e-precipitazione-dei-comuni-capoluogo-di-provincia-anno-2024-e-serie-storica-2006-2024",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Temperatura e precipitazione dei comuni capoluogo di provincia – Anno 2024 e Serie storica 2006-2024",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "市町村の気温と降雨量 - 年 2024 と歴史シリーズ 2006-2024",
+        "summary": ""
+      }
+    },
+    {
+      "id": "29126327cb3203c7fc806853",
+      "date": "2026-12-18T11:02:25+00:00",
+      "url": "https://www.istat.it/comunicato-stampa/dati-meteoclimatici-nelle-citta-anni-1971-2024",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Dati meteoclimatici nelle città – Anni 1971-2024",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "都市における気候データ - 1971年～2024年",
+        "summary": ""
+      }
+    },
+    {
+      "id": "a93e3809e3e82b6bab41cc55",
+      "date": "2026-12-18T10:01:04+00:00",
+      "url": "https://www.istat.it/sistema-informativo-6/estrazioni-di-risorse-minerali-non-energetiche-e-acque-minerali-naturali",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Estrazioni di risorse minerali non energetiche e acque minerali naturali",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "非エネルギー鉱物資源と天然鉱物水の抽出",
+        "summary": ""
+      }
+    },
+    {
+      "id": "d0e1bfe0cbd01e84c8244140",
+      "date": "2026-12-18T10:00:56+00:00",
+      "url": "https://www.istat.it/comunicato-stampa/produzione-nelle-costruzioni-ottobre-2026",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Produzione nelle costruzioni – Ottobre 2026",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "建設業生産(2026年10月)",
+        "summary": ""
+      }
+    },
+    {
       "id": "f1981e5d3d2bcf3d9f0b0e90",
       "date": "2026-12-18T04:44:00+00:00",
       "url": "https://www.rainews.it/maratona/2026/12/consiglio-ue-zelensky-avanti-coi-negoziati-kiev-ha-fatto-passi-avanti-3c9fd338-9be7-4f62-a3a6-9266e2fd0129.html",
