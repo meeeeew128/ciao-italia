@@ -1,6 +1,535 @@
 {
   "articles": [
     {
+      "id": "8a02ec9f17f1284da4b6aa78",
+      "date": "2026-12-20T04:36:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/singapore-arriva-lia-che-prevede-covid-e-influenza-fino-a-4-settimane-sei-modelli-per-i-picchi-malattie-ae2aba53-417b-4a25-abcb-c8c5506d88e7.html",
+      "source": "RaiNews",
+      "category": "tech",
+      "it": {
+        "title": "Singapore, arriva l'Ia che prevede Covid e influenza fino a 4 settimane: sei modelli per i picchi",
+        "summary": ""
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "シンガポール、4週間までコビドとインフルエンザを提供するIaが到着:ピークのための6つのモデル",
+        "summary": ""
+      }
+    },
+    {
+      "id": "04efe48828bf4cfdf803e13b",
+      "date": "2026-12-20T04:00:00+00:00",
+      "url": "https://www.repubblica.it/spettacoli/musica/2026/12/20/news/questo_grosso_grasso_natale_assediato_dalle_stelle_del_pop-425810672",
+      "source": "la Repubblica",
+      "category": "news",
+      "it": {
+        "title": "Le pazze hit di questo Natale: da Morissette a Sal Da Claus",
+        "summary": "Non solo “Last Christmas” quest’anno, più che mai, le star sfornano canzoni a tema festivo.",
+        "detail": "Non solo “Last Christmas” quest’anno, più che mai, le star sfornano canzoni a tema festivo. Troppe? A voi lettori l’ardua sentenza"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "このクリスマスの狂ったヒット:モリセッテからサル・ダ・クラウスへ",
+        "summary": "今年の「クリスマス」だけではなく、これまで以上に、スターはフェスティバルテーマの歌を演奏しています。",
+        "detail": "今年のクリスマスだけではなく、これまで以上に、スターは祭りのテーマの曲を提供しています。"
+      }
+    },
+    {
+      "id": "d8f1d21cfc7228878c47246b",
+      "date": "2026-12-20T02:39:00+00:00",
+      "url": "https://www.rainews.it/maratona/2026/12/media-governo-eisenkot-quattro-mesi-ad-hamas-per-il-disarmo-o-nuova-offensiva-cf433e7e-997e-4b53-8aec-34776eb01c5b.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Israele, proteste e scontri contro il governo: almeno 45 arresti e 43 agenti feriti",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "イスラエル、政府に対する抗議デモ:少なくとも45人が逮捕され43人が負傷",
+        "summary": ""
+      }
+    },
+    {
+      "id": "9e5f3f0fbd9538491eec40c2",
+      "date": "2026-12-20T02:37:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/ballando-con-le-stelle-noemi-bocchi-batte-aurora-ramazzotti-in-finale-4f8c4b89-3739-40df-8a09-f987a18c6860.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Ballando con le stelle, Noemi Bocchi batte Aurora Ramazzotti in finale",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "スターと踊りながら、ノエミ・ボッキーは決勝でアウロラ・ラマゾーティを打ち負かす。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "fdb69e181fae9a2d12e32508",
+      "date": "2026-12-20T01:08:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/ballando-con-le-stelle-noemi-bocchi-e-giovanni-pernice-vincono-la-21esima-edizione-d4f631de-095a-4668-b6cc-1277e9e68c29.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Ballando con le Stelle, Noemi Bocchi e Giovanni Pernice vincono la 21esima edizione",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "スターと踊りながら、ノエミ・ボッキーとジョヴァン・ペルニスが第21回優勝。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3c3831f7079259be1eeb6c38",
+      "date": "2026-12-20T01:01:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/ballando-con-le-stelle-ring-finale-il-boogie-di-aurora-ramazzotti-e-nikita-perotti-20c89436-863d-41fa-8090-3649c3c42d66.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Ring finale: il Boogie di Aurora Ramazzotti e Nikita Perotti",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "最後のリング:Aurora RamazzottiとNikita Perottiのブーギー",
+        "summary": ""
+      }
+    },
+    {
+      "id": "4245ae489606e4baa4225f8e",
+      "date": "2026-12-20T02:00:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/20/news/covid_contagi_mascherine_liguria_lombardia-425811580",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Covid, timori per i nuovi contagi. Casi raddoppiati in sette giorni",
+        "summary": "Oltre quattromila positivi tra il 10 e il 16 dicembre.",
+        "detail": "Oltre quattromila positivi tra il 10 e il 16 dicembre. Dalla Lombardia alla Liguria, scattano le prime precauzioni negli ospedali"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "新たな感染症の恐れ、7日間で2倍のケース",
+        "summary": "12月10日～16日の間に4000点以上。",
+        "detail": "12月10日から16日にかけて、ロンバルディアからリグリアに至るまで、病院で最初の予防措置を講じている。"
+      }
+    },
+    {
+      "id": "9e11836677439239d52f1b6d",
+      "date": "2026-12-20T01:00:00+01:00",
+      "url": "https://palermo.repubblica.it/cronaca/2026/12/20/news/lampedusa_strage_bare_lettere-425811735",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Lampedusa, strage infinita: i morti senza nome sono 19. “Sulle loro bare solo lettere”",
+        "summary": "Altre quattro vittime.",
+        "detail": "Altre quattro vittime. Piantedosi: nessuna sottovalutazione. Ira del centrosinistra. Si indaga sui soccorsi, caccia agli scafisti. Ipotesi che l’allarme sia scattato tardi"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "名無しの死者は19「彼らのバーには手紙しかない」",
+        "summary": "さらに4人の被害者。",
+        "detail": "さらに4人の犠牲者を追い出し、アラームが遅くなると疑問に思う。"
+      }
+    },
+    {
+      "id": "fa317b056b70646a98a2ebbf",
+      "date": "2026-12-20T01:00:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/20/news/mediterraneo_ferito_colore_sangue_lampedusa-425811090",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Il Mediterraneo ferito, dal colore del vino a quello del sangue",
+        "summary": "Cantato da Omero oggi è un cimitero di popoli.",
+        "detail": "Cantato da Omero oggi è un cimitero di popoli. Perché manca una strategia politica e l’ombra del postcolonialismo non aiuta"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "地中海は、ワインの色から血の色まで",
+        "summary": "オメルが歌う今日は、人々の墓地です。",
+        "detail": "オメロが歌う今日は、人々の墓地だから政治戦略が欠けていて、植民地主義の影は役に立たない。"
+      }
+    },
+    {
+      "id": "b723f8f1ca0e51547d64caa6",
+      "date": "2026-12-20T01:00:00+01:00",
+      "url": "https://palermo.repubblica.it/cronaca/2026/12/20/news/lampedusa_strage_donna_sopravvissuta-425811754",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "L’unica ragazza sopravvissuta: “Io sola, mi fa male il cuore”",
+        "summary": "Parla la donna del Sudan a cui il mare ha strappato la bambina dalle braccia"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "生き残った唯一の女の子は「私はひとりで、心臓が痛い」と言います。",
+        "summary": "サウジアラビアの女性が、海で少女を腕から追い出した。"
+      }
+    },
+    {
+      "id": "5ce9bf7ca0b20bb69090908d",
+      "date": "2026-12-20T01:00:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2026/12/20/news/bambino_gesu_intervista_babbo_natale_guardia_finanza_bambini-425810715",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "“Io, finanziere, sono diventato Babbo Natale al Bambino Gesù. E mi sono commosso”",
+        "summary": "Mirko Marelli: “Spero che i miei occhi lucidi non si siano notati troppo.",
+        "detail": "Mirko Marelli: “Spero che i miei occhi lucidi non si siano notati troppo. E’ un’esperienza che non lascia indifferenti. La sera l’ho raccontata anche ai miei figli”"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "「私は、資金調達して、赤ちゃんイエスのクリスマスパパとなりました。",
+        "summary": "ミルコ・マレーリ「私の明るい目があまり見えないことを願っています。",
+        "detail": "ミルコ・マレーリは「私の明るい目があまり気づかなかったことを願っていますが、それは無関心に残さない体験です。"
+      }
+    },
+    {
+      "id": "a32055e0664ffd0ab2401ad4",
+      "date": "2026-12-19T22:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/architettura/2026/12/duomo-dellaquila-riapertura-terremoto-2009",
+      "source": "Artribune",
+      "category": "design",
+      "it": {
+        "title": "Riapre il Duomo dell’Aquila dopo 17 anni dal terremoto",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "地震から17年後、水族館が復活。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "b8b8dbb8c6d8273e231145f3",
+      "date": "2026-12-19T17:00:00+00:00",
+      "url": "https://www.artribune.com/arti-performative/musica/2026/12/best-of-musica-2026",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Il meglio della musica 2026 secondo Artribune: gli album, i concerti e i festival dell’anno",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "Artribuneによると2026年のミュージックベスト:アルバム、コンサート、および今年のフェスティバル",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1277342f740a84b24329d8f0",
+      "date": "2026-12-19T16:00:00+00:00",
+      "url": "https://www.artribune.com/arti-performative/musica/2026/12/cesare-mazzonis-morto-carriera-scala-libri",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Muore Cesare Mazzonis, protagonista della cultura musicale italiana: tutta la carriera dalla Scala alla scrittura",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "イタリア・ミュージカル文化の主人公であるCesare Mazzonisが死去:スケールから書き込みまでのキャリア",
+        "summary": ""
+      }
+    },
+    {
+      "id": "4f1c29657777c0555976b728",
+      "date": "2026-12-19T15:00:00+00:00",
+      "url": "https://www.artribune.com/editoria/2026/12/libri-regali-natale",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "10 nuovi libri per lettori curiosi da regalare a Natale",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "クリスマスにプレゼントする好奇心のある読者のための10の新しい本",
+        "summary": ""
+      }
+    },
+    {
+      "id": "e1c2926a000772572c3cf2f9",
+      "date": "2026-12-19T11:49:50+00:00",
+      "url": "https://cinecittanews.it/e-morta-marta-meszaros-prima-regista-donna-a-vincere-lorso-doro",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "È morta Márta Mészáros, prima regista donna a vincere l’Orso d’oro",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "マルタ・メザリス、ゴールデンウォーズを獲得した最初の女性監督が亡くなった。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "57cd0e8be308ccb3cbc54cd4",
+      "date": "2026-12-19T11:17:01+00:00",
+      "url": "https://www.gamberorosso.it/notizie/ricette/calamari-ripieni-broccoletti-salsiccia-ricetta-formia-chinappi",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Nel basso Lazio si farciscono i calamari con salsiccia e broccoletti. La ricetta per le feste",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ラジオの下に、サルシッカとブロコレットでカラマリーが詰め込まれます。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "f6c0bcd4321fe5a137f24c7b",
+      "date": "2026-12-19T09:18:17+00:00",
+      "url": "https://cinecittanews.it/cinecitta-aperta-il-regalo-degli-studi-alle-maestranze-uno-show-immersivo-celebra-il-lavoro-dietro-la-macchina-da-presa",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Cinecittà Aperta: il regalo degli studi alle maestranze, uno show immersivo celebra il lavoro dietro la macchina da presa",
+        "summary": ""
+      },
+      "tags": [
+        "lavoro"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "オープン・シネシティ:海外留学の贈り物、浸透的なショーはキャッチマシンの背後の仕事を祝う",
+        "summary": ""
+      }
+    },
+    {
+      "id": "fd374e07bb57f56f2d669c9a",
+      "date": "2026-12-19T09:13:55+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/storie/fleischkase-salume-cotto-alto-adige-storia-val-sarentino",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Il salume altoatesino che sembra un filone di pane e si chiama “formaggio di carne”",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "パンのように見えるハリウッドサルムは「肉の焼き」と呼ばれています。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "45a940a7d9eebdbf38d3b00c",
+      "date": "2026-12-19T09:10:23+00:00",
+      "url": "https://cinecittanews.it/la-vita-e-meravigliosa-ottantanni-di-un-miracolo-cinematografico",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "‘La vita è meravigliosa’, ottant’anni di un miracolo cinematografico",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "『人生は素晴らしい』 映画奇跡の80年",
+        "summary": ""
+      }
+    },
+    {
+      "id": "66dbca4b3fe30f85865644a4",
+      "date": "2026-12-19T09:01:24+00:00",
+      "url": "https://cinecittanews.it/morta-a-84-anni-genevieve-bujold-lanna-bolena-di-anna-dei-mille-giorni",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Morta a 84 anni Geneviève Bujold, l’Anna Bolena di ‘Anna dei Mille Giorni’",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "84歳のジェネヴィエフ・ブジョルド、『千日間のアンナ』のアンナ・ボレーナが亡くなった。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "72e6832696a87bdfd4f090c3",
+      "date": "2026-12-19T08:56:33+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/storie/mostaccioli-soriano-calabro-biscotti-miele-forme-storia",
+      "source": "Gambero Rosso",
+      "category": "art",
+      "it": {
+        "title": "In Calabria si fanno biscotti a forma di sirene e santi che un tempo si offrivano come ex voto",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "カラブリアでは、かつて元投票として提供されたシレナと聖人の形のケーキを作ります。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6a313ab2ac48d7be096d61e9",
+      "date": "2026-12-19T08:40:37+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/storie/lavoratori-indiani-allevamento-bufale-caseificio-costanzo",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "I cinque allevatori che si prendono cura di 800 bufale in un caseificio campano",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "五人の飼い主がカンボジアの家で800本のブーファルを世話",
+        "summary": ""
+      }
+    },
+    {
+      "id": "d3e01e019f8f29555f20ea2d",
+      "date": "2026-12-19T08:16:32+00:00",
+      "url": "https://www.vogue.it/article/taller-marmo-party-perfetto-look-intervista",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Taller Marmo e il party perfetto (che è lontano dai red carpet)",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "マルモワークショップと完璧なパーティー(レッドカーペットから遠く離れている)",
+        "summary": ""
+      }
+    },
+    {
+      "id": "13e94362cb5491f3245cb74b",
+      "date": "2026-12-19T08:01:10+00:00",
+      "url": "https://www.gamberorosso.it/notizie/vino/castel-sallegg-175-anni-vino-milian",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Castel Sallegg, 175 anni di storia e un vino per raccontarli",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "サルレッグ城、175年の歴史とワインを伝える",
+        "summary": ""
+      }
+    },
+    {
+      "id": "bead42cd54f46e8176cd4b70",
+      "date": "2026-12-19T07:30:00+00:00",
+      "url": "https://www.vogue.it/article/attori-registi-coppie-8-sodalizi-piu-iconici-cinema",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Attori e registi: gli 8 sodalizi più iconici del cinema",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "俳優と監督:映画の中で最も有名な8つのサダリヤ",
+        "summary": ""
+      }
+    },
+    {
+      "id": "26b6733190481b564d5aee95",
+      "date": "2026-12-19T07:19:21+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/storie/pomodoro-cannellino-flegreo-cuma-campi-flegrei-recupero-dop",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Nei Campi Flegrei i contadini hanno salvato un pomodoro troppo delicato per l’agricoltura industriale",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "田舎の農家たちは、工業農業にあまりにも繊細なトマトを救った。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "853d38ecb86e7a7b13ef2126",
+      "date": "2026-12-19T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/woop-metodo-ideato-da-psicologa-per-trasformare-sogni-in-realta",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "WOOP: il metodo ideato da una psicologa per trasformare i sogni in realtà",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "WOOP:心理学者が夢を現実に変える方法",
+        "summary": ""
+      }
+    },
+    {
+      "id": "475fcc21e24045263daa1bde",
+      "date": "2026-12-19T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/allenamento-fa-bene-alla-pelle-benefici-viso-piu-giovane",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "L'allenamento fa bene alla pelle: 6 benefici che rendono il viso più giovane",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "トレーニングは肌に良い:顔を若くする6つの利点",
+        "summary": ""
+      }
+    },
+    {
+      "id": "2406bde5e26ca2061ab61c64",
+      "date": "2026-12-19T06:00:00+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/19/news/quali_sono_i_modelli_ai_piu_potenti_la_classifica_2026-425800261",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Quali sono i Modelli AI più potenti: la classifica 2026",
+        "summary": "Quali sono i modelli AI più potenti?",
+        "detail": "Quali sono i modelli AI più potenti? La classifica aggiornata di Artificial Analysis, con punteggi, benchmark, costi e confronti tra OpenAI, Anthropic, Google e Meta"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "最も強力なAIモデルは何ですか:2026ランキング",
+        "summary": "最も強力なモデルは何ですか?",
+        "detail": "最も強力なAIモデルは何ですか? 評価、ベンチマーク、コストおよびOpenAI、Anthropic、Google、Metaの比較を含む人工分析の更新ランキング"
+      }
+    },
+    {
       "id": "9107a1b2ca427dd46dfa3635",
       "date": "2026-12-19T04:24:04+00:00",
       "url": "https://www.rainews.it/rubriche/ar/video/2026/12/AR-del-19122026-e0a9b42b-80ce-4932-ba31-5a499a486226.html",
