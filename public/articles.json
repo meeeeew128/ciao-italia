@@ -1,6 +1,542 @@
 {
   "articles": [
     {
+      "id": "332800f3d9cab44b1338d1e1",
+      "date": "2026-12-21T06:23:20+01:00",
+      "url": "https://www.repubblica.it/spettacoli/2026/12/21/news/frankie_valli_e_morto_la_voce_dei_the_four_seasons_aveva_92_anni-425814177",
+      "source": "la Repubblica",
+      "category": "cinema",
+      "it": {
+        "title": "Frankie Valli è morto, la voce dei The Four Seasons aveva 92 anni",
+        "summary": "Aveva interrotto le tournée a causa di problemi di salute"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "フランキー・ヴァリーが死去、『四季』の声は92歳。",
+        "summary": "健康上の問題でツアーを中断した。"
+      }
+    },
+    {
+      "id": "e2760ef126d021068a40a68e",
+      "date": "2026-12-21T05:07:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/il-maltempo-sferza-litalia-frane-e-smottamenti-al-nord-donna-salvata-con-elicottero-la-perturbazione-8ed61eb7-01f8-4bff-aa98-ee025923ce45.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Il maltempo sferza l'Italia, frane e smottamenti al Nord. Donna salvata con elicottero",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "悪天候がイタリアを揺るがし、北部に暴動や爆発が起こり、ヘリコプターで救出された女性",
+        "summary": ""
+      }
+    },
+    {
+      "id": "09dc2314a7925a78d344edb1",
+      "date": "2026-12-21T04:48:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/maltempo-nelludinese-canaline-in-difficolta-per-la-pioggia-intensa-friuli-venezia-giulia-64685e34-9a71-4c65-8db8-19fad20aa451.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Maltempo nell'udinese, canaline in difficoltà per la pioggia intensa",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ウディネスで悪天候、大雨に苦しんでいるカナリン",
+        "summary": ""
+      }
+    },
+    {
+      "id": "03c05cda0491244094862bac",
+      "date": "2026-12-21T04:43:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/il-fiume-si-gonfia-minaccioso-le-intense-precipitazioni-ingrossano-il-torrente-arzino-nelludinese-video-del-maltempo-in-friuli-268dfe08-c75d-4774-ad65-a5213a973820.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Il fiume si gonfia minaccioso: le intense precipitazioni ingrossano il torrente Arzino nell'udinese",
+        "summary": ""
+      },
+      "tags": [
+        "Venezia",
+        "ヴェネツィア"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "川は危険に満ちている:激しい降水量がウディネスにおけるアルジノの流れを拡大",
+        "summary": ""
+      }
+    },
+    {
+      "id": "fe92f9e67634229943af893a",
+      "date": "2026-12-21T04:40:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/il-drone-in-volo-su-madesimo-le-case-coperte-di-bianco-3-giornate-di-neve-non-stop-video-9d5d5ffc-f6a4-4058-9453-fe8f2aeb9d90.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Il drone in volo su Madesimo: le case coperte di bianco, 3 giornate di neve non-stop",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "マデシモに飛ぶドローン:ホワイトカバーハウス、3日間の無休雪",
+        "summary": ""
+      }
+    },
+    {
+      "id": "d67859774672712ac61375a9",
+      "date": "2026-12-21T05:26:58+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/21/news/openai_disattiva_un_modello_sperimentale_agiva_in_autonomia-425814165",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "OpenAI disattiva un modello sperimentale: “Agiva in autonomia”",
+        "summary": "Gli agenti del modello EIM1 davano priorità a obiettivi scelti in violazione dei protocolli di sicurezza"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "オープンAIが実験モデルを無効にする「自主的に働く」",
+        "summary": "EIM1のエージェントは、セキュリティプロトコルに違反して選択された目標を優先する。"
+      }
+    },
+    {
+      "id": "677428c157646ebc89787d59",
+      "date": "2026-12-21T04:20:00+00:00",
+      "url": "https://www.rainews.it/maratona/2026/12/maltempo-allerta-arancione-su-emilia-romagna-friuli-e-campania-gialla-in-14-regioni-meteo-e2c797f7-0c48-4762-8966-8dc5730a5ac3.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Maltempo, allerta arancione su Emilia-Romagna, Friuli e Campania, gialla in 14 regioni",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "エミリア・ロマグナ、フリウル、カンパニア、14地域で黄色いオレンジ警報",
+        "summary": ""
+      }
+    },
+    {
+      "id": "27ac688908546fd31f9dd994",
+      "date": "2026-12-21T01:00:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/21/news/il_papa_di_arianna_morta_sotto_la_frana_le_aveva_lasciato_il_posto_cosi_parcheggi_vicino_a_casa-425813953",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Il papà di Arianna, morta sotto la frana, le aveva lasciato il posto: “Così parcheggi vicino a casa”",
+        "summary": "La disperazione di Gianfranco Giorgio: “Quando ho sentito quel boato sono uscito fuori e ho iniziato a scavare.",
+        "detail": "La disperazione di Gianfranco Giorgio: “Quando ho sentito quel boato sono uscito fuori e ho iniziato a scavare. Adesso senza lei la mia vita è finita”"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ブレーキの下で亡くなったアリアナの父親は、彼女にその場所を残した、「このような駐車場は家の近くにある」",
+        "summary": "ジャンフランコ・ジョージオの絶望は、「その音を聞いたとき、私は外に出て掘り始めた。",
+        "detail": "ジャンフランコ・ジョルジオの絶望は、「その鳴き声を聞いたとき、私は外に出て掘り始めた。"
+      }
+    },
+    {
+      "id": "fd4579c8d3a435dd5465aadd",
+      "date": "2026-12-21T01:00:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/21/news/amy_pope_direttrice_oim_intervista_lampedusa_diritti_umani-425813786",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Pope: “Prima delle frontiere vengono i diritti umani. La remigrazione non esiste”",
+        "summary": "Intervista alla direttrice generale dell’Organizzazione internazionale delle migrazioni oggi in Italia. “ Nel 2027, 234 milioni di persone avranno bisogno di assistenza umanitaria.",
+        "detail": "Intervista alla direttrice generale dell’Organizzazione internazionale delle migrazioni oggi in Italia. “ Nel 2027, 234 milioni di persone avranno bisogno di assistenza umanitaria. Il nostro piano da 5 miliardi”."
+      },
+      "tags": [
+        "diritti"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "「国境の前には人権があって、移住は存在しない」",
+        "summary": "国際移民機関(IMO)事務局長のインタビューで、「2027年までに234百万人が人道支援を必要とする。",
+        "detail": "「2027年には234百万人が人道支援を必要とし、我々の計画は5億ドルだ」"
+      }
+    },
+    {
+      "id": "f0404890eb30b33c716e43d5",
+      "date": "2026-12-21T01:00:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2026/12/21/news/bambini_dopo_peso_e_altezza_arrivano_le_curve_di_crescita_delle_difese_immunitarie-425807802",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Bambini, dopo peso e altezza arrivano le curve di crescita delle difese immunitarie",
+        "summary": "Uno studio coordinato dal Boston Children's Hospital, con il Bambino Gesù, punta a prevedere il rischio di asma, allergie e infezioni fin dalla nascita"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "子どもの体重と身長の後、免疫防衛の成長曲線が到達します。",
+        "summary": "ボストン児童病院(Boston Children's Hospital)とベビー・イエスとの連携で行われた研究では、生まれてから喘息、アレルギー、感染のリスクを予測することを目指しています。"
+      }
+    },
+    {
+      "id": "a0d292c23cafeb23666eb5ef",
+      "date": "2026-12-21T00:01:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/21/news/previsioni_meteo_settimana_di_natale_avvio_con_pioggia_e_neve_poi_migliora_per_le_feste-425813872",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Previsioni meteo, settimana di Natale: avvio con pioggia e neve, poi migliora per le feste",
+        "summary": "Flussi atlantici e vortice sulla Sardegna, nevicate fino a quote collinare sull’estremo Nord-Ovest"
+      },
+      "tags": [
+        "Sardegna",
+        "サルデーニャ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "天気予報、クリスマス週間:雨と雪で始まり、その後パーティーのための改善",
+        "summary": "サルディーニャの大西洋流れ、極北西部の山岳水準まで降雪"
+      }
+    },
+    {
+      "id": "429007cb737faff72b7cfe87",
+      "date": "2026-12-20T22:00:00+00:00",
+      "url": "https://www.artribune.com/arti-performative/musica/2026/12/museo-del-suono-canto-a-tenore-sound-art-bitti",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "In un paese della Sardegna nasce un museo che fa dialogare canto a tenore e sound art. Da Brian Eno a Pinuccio Sciola",
+        "summary": ""
+      },
+      "tags": [
+        "Sardegna",
+        "サルデーニャ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "サルディーニャの国で、音楽と音声アートを対話する博物館が生まれ、ブライアン・エノからピヌチョ・シオラまで",
+        "summary": ""
+      }
+    },
+    {
+      "id": "55da69a5955d385754fbe0f7",
+      "date": "2026-12-20T20:00:00+00:00",
+      "url": "https://www.artribune.com/arte-contemporanea-2/2026/12/piccolo-teatro-di-milano-installazione-light-design-arte-pubblica",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Dopo l’installazione temporanea sulla luce, il Piccolo Teatro di Milano dovrebbe scommettere sull’arte pubblica",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "光に一時的に設置された後、ミラノの小劇場は公共芸術を賭けるべきだ。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3b921b408f2236481b333c80",
+      "date": "2026-12-20T19:57:29+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/20/news/gela-reggina_guerriglia_fra_ultras_fuori_dallo_stadio_diversi_feriti-425813481",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Gela-Reggina, guerriglia fra ultras fuori dallo stadio: diversi feriti",
+        "summary": "Scontri a colpi di bottiglia e bastoni a fine partita.",
+        "detail": "Scontri a colpi di bottiglia e bastoni a fine partita. La polizia interviene per separare le due tifoserie. Da chiarire come i gruppi siano riusciti a entrare in contatto"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ゲラ・レギナ、スタジアム外のウルトラ間戦争:複数の負傷者",
+        "summary": "ボトルやボタンで試合終了。",
+        "detail": "ボトルとボトルの衝撃に直面し、試合終了時点で警察は2つのテーブルシリーズを分離するために介入します。"
+      }
+    },
+    {
+      "id": "c507cd456fa2fad9f5022be0",
+      "date": "2026-12-20T18:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/collezione-pinacoteca-montoro-massimo-bignardi",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "“Ecco perché dono alla Pinacoteca di Montoro le mie opere”. Intervista allo storico dell’arte Massimo Bignardi",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "「ここで、私はモントロのピナコテカに私の作品を贈ります」 芸術史家マシム・ビンガルディへのインタビュー",
+        "summary": ""
+      }
+    },
+    {
+      "id": "0137121f9664218fb2cf59af",
+      "date": "2026-12-20T17:50:08+00:00",
+      "url": "https://cinecittanews.it/chiusura-con-oltre-2-350-presenze-a-praga-per-il-mittelcinemafest",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Chiusura con oltre 2.350 presenze a Praga per il MittelCinemaFest",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "プラハで2350人以上の出席者を含む中映画フェストの閉鎖",
+        "summary": ""
+      }
+    },
+    {
+      "id": "451394c9a3fc31c52a2ce02e",
+      "date": "2026-12-20T17:40:23+00:00",
+      "url": "https://cinecittanews.it/tarantino-fincher-e-larte-di-dividersi-un-film",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Tarantino, Fincher e l’arte di dividersi un film",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "タランティーノ、フィンチャーと映画の分割の芸術",
+        "summary": ""
+      }
+    },
+    {
+      "id": "aeb2d16dd030ca58580fb03c",
+      "date": "2026-12-20T17:00:00+00:00",
+      "url": "https://www.artribune.com/editoria/2026/12/10-migliori-libri-2026",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "I 10 migliori libri del 2026 tra arte, design e cultura contemporanea",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "現代の芸術、デザイン、文化の間で2026年のベスト10冊",
+        "summary": ""
+      }
+    },
+    {
+      "id": "cb1abd7b33a279b8ff312754",
+      "date": "2026-12-20T15:00:00+00:00",
+      "url": "https://www.artribune.com/professioni-e-professionisti/who-is-who/2026/12/intervista-giovanna-cristina-vivinetto",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Intervista alla poeta Giovanna Cristina Vivinetto che pubblica la sua terza raccolta",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "詩人ジョヴァンナ・クリスティーナ・ヴィビネッツ(Jovanna Cristina Vivinetto)が3回目のコレクションを公開",
+        "summary": ""
+      }
+    },
+    {
+      "id": "51b6fe152386f156d9874b10",
+      "date": "2026-12-20T14:00:31+00:00",
+      "url": "https://cinecittanews.it/un-magico-natale-in-streaming-con-harry-potter-cliff-booth-e-pif",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Un magico Natale in streaming con Harry Potter, Cliff Booth e Pif",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ハリー・ポッター、クリフ・ブース、ピフの魔法のクリスマスストリーミング",
+        "summary": ""
+      }
+    },
+    {
+      "id": "da7fc6a811be443becc1b8d2",
+      "date": "2026-12-20T12:07:53+00:00",
+      "url": "https://www.gamberorosso.it/notizie/vino/degustazioni/fiano-avellino-lapio-macchie-santa-maria",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Vendeva uve fino al 2010, oggi conquista il primo Tre Bicchieri con un Fiano di Avellino nato nel “Grand Cru” di Lapio",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "2010年までワインを売っていたが、現在はラピオの「グランドクルー」で生まれたアベリノ・フィアノと共に最初の3つのビッチャーを獲得している。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "9e175a18ac5ce35c46d50893",
+      "date": "2026-12-20T11:00:00+00:00",
+      "url": "https://www.vogue.it/article/daniel-mendelsohn-intervista-scrittore-e-grecista-sull-eterno-richiamo-dei-classici",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Daniel Mendelsohn, intervista: «Ogni volta che rileggiamo un classico, scopriamo qualcosa che prima non sapevamo di noi stessi»",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ダニエル・メンデルソン(Daniel Mendelsohn)は「クラシックを読むたびに、私たちが自分自身について知らなかったことを発見する」と語った。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "fca61306739aa0f2276d1de5",
+      "date": "2026-12-20T09:53:53+00:00",
+      "url": "https://www.vogue.it/article/solstizio-d-inverno-21-dicembre-2026-rituali-per-celebrarlo",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Solstizio d'inverno, 21 dicembre 2026: 5 rituali per celebrare il ritorno della luce e iniziare una nuova fase della vita",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "冬の日没、2026年12月21日:光の帰還を祝う5つの儀式と人生の新しい段階を始める",
+        "summary": ""
+      }
+    },
+    {
+      "id": "53682d0835f3e274b114d128",
+      "date": "2026-12-20T08:09:10+00:00",
+      "url": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/bilancio-vino-piemonte-2026",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Nove stelle su dieci alla vendemmia piemontese. In arrivo il nuovo Osservatorio vitivinicolo regionale",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "平成10年9月9日(木) ワイン・ウォーキング・オブジェクトの新規展覧会が開催",
+        "summary": ""
+      }
+    },
+    {
+      "id": "7bf6eb1da30ae9d49511122c",
+      "date": "2026-12-20T07:51:17+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/storie/lasagna-dumpling-ravioli-cinesi-ricetta-virale-social",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "La lasagna cinese che si prepara con la pasta dei ravioli e si cuoce senza forno",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "中国のラザンナは、レビオールパスタで作り、オーブンなしで調理します。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1b57734a1d6b03fd9784cf61",
+      "date": "2026-12-20T07:00:00+00:00",
+      "url": "https://cinecittanews.it/il-ciclone-30-anni-dopo-la-felicita-ha-il-passo-imprevisto-del-vento",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "‘Il ciclone’, 30 anni dopo. La felicità ha il passo imprevisto del vento",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "30年後の『サイクロン』「幸福は風の予期せぬ一歩を踏み出す」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "ad1e502d685f8c722ff9fb1b",
+      "date": "2026-12-20T06:18:04+00:00",
+      "url": "https://www.gamberorosso.it/notizie/ristoranti/al-cambio-bologna-migliore-pasta-fresca-lasagna-sette-strati",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "La lasagna a sette strati del ristorante di Bologna premiato per la migliore pasta fresca",
+        "summary": ""
+      },
+      "tags": [
+        "Bologna",
+        "ボローニャ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ベストフリーパスタ賞を受賞したボローニャレストランの7層ラザンナ",
+        "summary": ""
+      }
+    },
+    {
+      "id": "fd102cedddb031cb4268e24f",
+      "date": "2026-12-20T06:00:00+00:00",
+      "url": "https://www.vogue.it/article/la-vita-e-meravigliosa-film-frank-capra-1946",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "La vita è meravigliosa, il film di Frank Capra dopo 80 anni continua ad essere la più grande (e inarrivabile) storia d'amore natalizia",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "人生は素晴らしい、80年後のフランク・カプラの映画は、クリスマスの恋愛史の中で最大(そして不可欠)である。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "89b09a97f2a8326cef15a7c0",
+      "date": "2026-12-20T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/bere-acqua-e-limone-al-mattino-benefici-a-cosa-serve-parere-medico",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Bere acqua e limone al mattino fa bene? Il parere del medico",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "朝に水とレモンを飲むことは良いですか? 医師の意見",
+        "summary": ""
+      }
+    },
+    {
+      "id": "ce419144f87dda66ffb8558b",
+      "date": "2026-12-20T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/barbara-currado-gioielli-storia-brand-intervista",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Secondo Barbara Currado, nel gioiello «è la gemma stessa, con le sue caratteristiche uniche, a decidere quale forma assumere»",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "バーバラ・クルラドによると、宝石には「ユニークな特徴を持つ宝石自体が、どのような形態を取るかを決定する」",
+        "summary": ""
+      }
+    },
+    {
       "id": "8a02ec9f17f1284da4b6aa78",
       "date": "2026-12-20T04:36:00+00:00",
       "url": "https://www.rainews.it/articoli/2026/12/singapore-arriva-lia-che-prevede-covid-e-influenza-fino-a-4-settimane-sei-modelli-per-i-picchi-malattie-ae2aba53-417b-4a25-abcb-c8c5506d88e7.html",
