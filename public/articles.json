@@ -1,6 +1,533 @@
 {
   "articles": [
     {
+      "id": "c392dedfe7e1f1b0e271f6f4",
+      "date": "2026-12-22T06:21:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/guasto-ai-sistemi-di-raffreddamento-della-iss-disattivate-alcune-apparecchiature-5d2b9e62-0ae6-479e-b65e-3bf6170c9802.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Guasto ai sistemi di raffreddamento della Iss, disattivate alcune apparecchiature",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "Issの冷却システムにエラー、いくつかの機器を無効にする",
+        "summary": ""
+      }
+    },
+    {
+      "id": "c5c5d00e5c9ed72ed8c506b2",
+      "date": "2026-12-22T06:00:00+00:00",
+      "url": "https://www.vogue.it/article/franca-sozzani-scarpe-manolo-blahnik-stile-look",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Franca Sozzani: le sue scarpe preferite sono di Manolo Blahnik",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "フランカ・ソザニ:彼女のお気に入りの靴はマノロ・ブラヒニック",
+        "summary": ""
+      }
+    },
+    {
+      "id": "dfcc4cabbd72b04cd0b09449",
+      "date": "2026-12-22T05:59:00+00:00",
+      "url": "https://www.rainews.it/maratona/2026/12/zelensky-approvate-nuove-operazioni-in-territorio-russo-1ca05b37-fb64-4bf5-8cf4-50e86ccda883.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Zelensky: approvate nuove operazioni in territorio russo. Mosca, colpito altro ponte a Zaporizhzhia",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ゼレンスキー:ロシア領土での新たな作戦が承認され、モスクワ、ザポリジジャのもう一つの橋が襲われた",
+        "summary": ""
+      }
+    },
+    {
+      "id": "88426b9cbeec061653f7a1a3",
+      "date": "2026-12-22T05:45:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/la-mers-torna-in-cina-dopo-11-anni-cose-e-la-differenza-con-sars-e-covid-1dac9ba7-90e4-439f-99df-88f623f6ec99.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "La Mers torna in Cina dopo 11 anni: cos'è e la differenza con Sars e Covid",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "Mersが11年後に中国に戻る:SarsとCovidとの違いは何ですか?",
+        "summary": ""
+      }
+    },
+    {
+      "id": "58893f4d26c77b4d9e17eac5",
+      "date": "2026-12-22T05:35:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/la-nasa-prepara-la-futura-base-lunare-comando-centralizzato-per-gestire-le-operazioni-0ad78e5b-bb9a-4a05-9ec1-f1c3365c18cb.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "La Nasa prepara la futura base lunare: comando centralizzato per gestire le operazioni",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "NASAは将来の月面ベースを準備する:作戦管理のための中央コマンド",
+        "summary": ""
+      }
+    },
+    {
+      "id": "60efc7ac76fb6697eb7a2d96",
+      "date": "2026-12-22T05:21:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/ravioli-richiamati-per-presenza-di-alcaloidi-quattro-lotti-interessati-e8306db7-b421-4298-9e77-404555f0de5d.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Ravioli ritirati dai supermercati per presenza di alcaloidi: quattro lotti interessati",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "スーパーマーケットからアルカロイドの存在を理由に撤退:関心のある4つのロット",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5878798ba4b278660b747516",
+      "date": "2026-12-22T01:00:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/22/news/archivio_abusivo_aisi_server_segreto-425816617",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "File, appunti, intercettazioni: nascosto in un server segreto l’archivio abusivo dell’Aisi",
+        "summary": "Scoperto un gigantesco database, documenti che dovevano essere distrutti.",
+        "detail": "Scoperto un gigantesco database, documenti che dovevano essere distrutti. Nell’inchiesta sull’ex direttore Del Deo emerge materiale raccolto da anni"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ファイル、ノート、交差点:秘密サーバーに隠されたアシスの不正なアーカイブ",
+        "summary": "巨大なデータベースが発見され、破壊されるべき文書。",
+        "detail": "デル・デオの元ディレクターについての調査では、長年にわたって収集された資料が明らかになった。"
+      }
+    },
+    {
+      "id": "fe2103a58d7cdb67d598e968",
+      "date": "2026-12-21T22:13:59+00:00",
+      "url": "https://cinecittanews.it/giuliano-fratini-racconta-marlen-chuciev-un-realista-lirico-in-occasione-della-proiezione-di-unfading-dawn",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Giuliano Fratini racconta ‘Marlen Chuciev. Un realista lirico’ in occasione della proiezione di ‘Unfading Dawn’",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ジュリアーノ・フラティニが『Unfading Dawn』のプロジェクションで『Marlen Chuciev: A Lyric Realist』を語る。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1a17fcf75fdfafb2a7752c8e",
+      "date": "2026-12-21T22:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/design/2026/12/massimo-lunardon-designer-vetro-intervista",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Questo artigiano da 40 anni trasforma in vetro le idee di artisti e designer. Intervista a Massimo Lunardon",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "この40年間の芸術家は、アーティストやデザイナーのアイデアをガラスに変えています。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "d7b706703826e3b5ced1180d",
+      "date": "2026-12-21T20:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/arte-giovani-artisti-mostre-hotel-lombardia",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "L’arte entra negli hotel della Lombardia: un progetto dà spazio ai giovani artisti in albergo",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ロンバルディアのホテルへの芸術入り:プロジェクトが若いアーティストにホテルのスペースを与える",
+        "summary": ""
+      }
+    },
+    {
+      "id": "c4cd57084b5a4d37a2ebcb70",
+      "date": "2026-12-21T19:53:07+00:00",
+      "url": "https://www.vogue.it/gallery/copertine-vogue-italia-2026",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Tutte le copertine di Vogue Italia nel 2026: vota la tua preferita!",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "2026年 ヴォーグ・イタリアのすべてのカバー:お気に入りの投票!",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1aa32a9829014f344137fda1",
+      "date": "2026-12-21T20:00:08+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/21/news/commercialista_trieste_ia_vendetta_claude_fbi-425816216",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Commercialista chiede all’IA come vendicarsi sui magistrati. Claude lo segnala all’Fbi",
+        "summary": "L’uomo voleva colpire giudici e consulente di parte per una sentenza da lui ritenuta ingiusta ma Anthropic lo blocca e lui si ritrova la polizia in casa"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "トランプ氏は、裁判官を復<unk>する方法についてIAに尋ねる。",
+        "summary": "男は不公平と判断された判決のために裁判官やカウンセラーを攻撃しようとしたが、アントロピックは彼をブロックし、彼は自宅で警察を見つけた。"
+      }
+    },
+    {
+      "id": "4375812dedfd676ef52d471a",
+      "date": "2026-12-21T19:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/archeologia-arte-antica/2026/12/villa-albani-torlonia-statue-vandalizzate-foto",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Le drammatiche foto delle statue vandalizzate di Villa Albani Torlonia a Roma",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ローマのヴィラ・アルバニ・トルロニア(Villa Albani Torlonia)",
+        "summary": ""
+      }
+    },
+    {
+      "id": "cbd3aa0683886f38a294b44c",
+      "date": "2026-12-21T18:04:00+00:00",
+      "url": "https://cinecittanews.it/the-exorcist-i-martiri-scarlett-johansson-tra-horror-e-crime",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "‘The Exorcist – I Martiri’, Scarlett Johansson tra horror e crime",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "『The Exorcist: The Martyrs』 スカレット・ジョハンソン『ホラーと犯罪の間』",
+        "summary": ""
+      }
+    },
+    {
+      "id": "2dbcd432622e97b957aa5154",
+      "date": "2026-12-21T18:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/2026/12/guendalina-urbani-venezia-mostra",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Controllo e illusioni nella mostra di Guendalina Urbani a Venezia. La recensione",
+        "summary": ""
+      },
+      "tags": [
+        "Venezia",
+        "ヴェネツィア"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ヴェネツィアのガンダリナ・ウルバニ展でコントロールと幻想。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "77eab7758f43a7ebb8ccd000",
+      "date": "2026-12-21T18:50:23+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/21/news/spid_poste_id_pagamento_alternative_gratuite_cie-425815993",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Spid, Poste Id da gennaio diventa a pagamento. Le alternative gratuite per accedere ai servizi Pa",
+        "summary": "In base ai servizi offerti si possono trovare diverse soluzioni.",
+        "detail": "In base ai servizi offerti si possono trovare diverse soluzioni. Da considerare anche l’app CieID e l’uso della Cns"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "Spid, Poste ID は 1 月から有料になります. Pa のサービスへのアクセスのための無料の選択肢",
+        "summary": "提供されるサービスに基づいて、さまざまなソリューションが見つかります。",
+        "detail": "さまざまなソリューションが提供されるサービスに基づいて、CIEIDアプリとCNSの使用も考慮されます。"
+      }
+    },
+    {
+      "id": "4dd5a3e1ba4019fe232d3282",
+      "date": "2026-12-21T17:39:28+00:00",
+      "url": "https://cinecittanews.it/vieto-ai-minorati-il-ritorno-al-cinema-di-angelo-duro",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "‘Vieto ai minorati’, il ritorno al cinema di Angelo Duro",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "アンジェロ・ドゥルーの映画『少数派への復帰』",
+        "summary": ""
+      }
+    },
+    {
+      "id": "894092b7c6b92c204596e682",
+      "date": "2026-12-21T17:24:16+00:00",
+      "url": "https://cinecittanews.it/arriva-blue-lock-tratto-dal-manga-di-kaneshiro-nomura",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Arriva ‘Blue Lock’, tratto dal manga di Kaneshiro & Nomura",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "「Blue Lock」は、カネシロ&ノムーラのマンガ。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "2f8c1314fe1e8069d8181184",
+      "date": "2026-12-21T17:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/2026/12/mostre-vienna-natale-2026",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Le mostre da vedere a Vienna durante le feste di Natale 2026",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ウィーンで2026年のクリスマスフェスティバルを開催する展示会",
+        "summary": ""
+      }
+    },
+    {
+      "id": "e39668c46c6d22fcfd9e5187",
+      "date": "2026-12-21T16:49:19+00:00",
+      "url": "https://www.vogue.it/article/franca-sozzani-legacy-10-anni-eredita-video-vogue-italia",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "A 10 anni dalla morte di Franca Sozzani, 10 studenti di moda raccontano perché la sua eredità è ancora inesauribile. E per sempre contemporanea",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "フランカ・ソザニの死から10年後、10人のファッション生徒が彼の遺産がまだ絶滅できない理由を語る。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "8bea0a95db59fbcb2ee630fe",
+      "date": "2026-12-21T16:35:03+00:00",
+      "url": "https://www.vogue.it/article/come-ci-vestivamo-davvero-anni-2000-editor-vogue",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Come ci vestivamo (davvero) negli anni 2000. I look YK2 degli editor di Vogue",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "2000年代にどのように着ていたか、Vogueの編集者のYK2の見た目",
+        "summary": ""
+      }
+    },
+    {
+      "id": "70b42e81144f36d704f9a572",
+      "date": "2026-12-21T16:33:18+00:00",
+      "url": "https://www.vogue.it/article/migliori-cantanti-rivelazione-2026-best-of",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "I migliori cantanti rivelazione del 2026: da Slayyyter a Sissi e Tinashe, il Best of di Vogue Italia tra le nostre ossessioni musicali di quest'anno",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "2026年の最高の歌手発表:SlayyyterからSisiとTinasheまで、今年のミュージカルオクセッションの中でVogueのベスト・オブ・イタリア",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5c36126e8b253feb26bb8974",
+      "date": "2026-12-21T13:42:19+00:00",
+      "url": "https://www.gamberorosso.it/notizie/attualita/pranzo-natale-menu-ristorante-fipe",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Quest’anno il pranzo di Natale costerà di più: 85 euro a testa per mangiare al ristorante",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "今年のクリスマスランチは、レストランでご飯を食べるのに85ユーロがかかります。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6d175c2a2a1862dc7601ea4a",
+      "date": "2026-12-21T14:17:15+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/21/news/muse_trento_futuro_ia-425815261",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Una sfera parlante al MUSE di Trento per esplorare il futuro delle IA",
+        "summary": "Al Museo delle Scienze di Trento debutta la grande mostra “Io&AI” dove i visitatori interrogano l'algoritmo impugnando un dispositivo interattivo.",
+        "detail": "Al Museo delle Scienze di Trento debutta la grande mostra “Io&AI” dove i visitatori interrogano l'algoritmo impugnando un dispositivo interattivo. Un percorso espositivo in sette sezioni ideato per trasformare l'uso della tecnologia in una scelta consapevole e critica"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "トレント・ミュージアムで、AIの未来を調べるためのスピーチスペース",
+        "summary": "トレントの科学博物館では「Io&AI」展が始まり、訪問者はインタラクティブなデバイスでアルゴリズムを問いかける。",
+        "detail": "トレント科学博物館では、訪問者がインタラクティブなデバイスでアルゴリズムを疑う「Io&AI」展覧会が始まります。7つのセクションの展示コースは、技術の使用を意識的かつ批判的な選択に変えるように設計されています。"
+      }
+    },
+    {
+      "id": "1c2964dd8827a2736980f05f",
+      "date": "2026-12-21T12:07:03+00:00",
+      "url": "https://www.istat.it/microdati/rilevazione-sulle-forze-di-lavoro-dati-longitudinali-a-3-mesi-di-distanza",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Forze di Lavoro - dati longitudinali a 3 mesi",
+        "summary": ""
+      },
+      "tags": [
+        "lavoro"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "労働力 - 3ヶ月の長期データ",
+        "summary": ""
+      }
+    },
+    {
+      "id": "e2d1af3ee8746bacb129f139",
+      "date": "2026-12-21T11:43:14+00:00",
+      "url": "https://www.gamberorosso.it/notizie/attualita/farm-bill-stati-uniti-rischio-dop-italiane-parmigiano-grana",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Da Grana e Parmigiano a Montepulciano e Aglianico: il piano Usa per usurpare le Dop italiane sui mercati esteri",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "グラナとパルミジャーノからモンテプルチアンとアグリアニコへ:米国が海外市場でイタリアのドップをウズルファーする計画",
+        "summary": ""
+      }
+    },
+    {
+      "id": "77a6b633258f62140d76ea87",
+      "date": "2026-12-21T11:38:01+00:00",
+      "url": "https://www.istat.it/bando-di-gara/licenze-duso-della-piattaforma-deque-systems",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Licenze d’uso della piattaforma Deque Systems",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "Deque Systems プラットフォームのライセンス",
+        "summary": ""
+      }
+    },
+    {
+      "id": "641cd9063512c1c52cc25692",
+      "date": "2026-12-21T11:35:06+00:00",
+      "url": "https://www.gamberorosso.it/notizie/ristoranti/anima-trattoria-provincia-soave-locanda-damaranto",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Nel borgo di Soave c’è una trattoria di giovani dove si mangia bene e si può dormire",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ソーヴェの町には、若い人たちのトレクトリアがあり、よく食べて寝ることができます。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "b4bcab27301dafbf1f25691e",
+      "date": "2026-12-21T11:32:43+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/storie/pane-sardo-ciccioli-pani-cun-gerda-tradizione",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Il pane sardo con i ciccioli nato quando l’olio d’oliva era un lusso",
+        "summary": ""
+      },
+      "tags": [
+        "Sardegna",
+        "サルデーニャ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "オリーブオイルが贅沢だったときに生まれたチキリの黄色いパン",
+        "summary": ""
+      }
+    },
+    {
+      "id": "99b28be9e3b25ad710253751",
+      "date": "2026-12-21T11:14:00+00:00",
+      "url": "https://www.istat.it/sistema-informativo-6/banca-dati-territoriale-per-le-politiche-di-sviluppo",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Indicatori territoriali per le politiche di sviluppo",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "開発政策の領土指標",
+        "summary": ""
+      }
+    },
+    {
       "id": "332800f3d9cab44b1338d1e1",
       "date": "2026-12-21T06:23:20+01:00",
       "url": "https://www.repubblica.it/spettacoli/2026/12/21/news/frankie_valli_e_morto_la_voce_dei_the_four_seasons_aveva_92_anni-425814177",
