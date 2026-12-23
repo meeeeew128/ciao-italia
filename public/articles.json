@@ -1,6 +1,532 @@
 {
   "articles": [
     {
+      "id": "9f541edae0655d46de39d4e2",
+      "date": "2026-12-23T05:50:02+00:00",
+      "url": "https://www.gamberorosso.it/notizie/vino/degustazioni/cossignani-spumante-sangiovese-tre-bicchieri-2027",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Lui sommergibilista, lei studia Giurisprudenza: oggi producono bollicine premiate nelle Marche",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "彼はサムジビリストで、彼女は法学を勉強しています:今日はマーケットで賞品のボリュームを作っています。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "427a1e73416690be770f4eec",
+      "date": "2026-12-23T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/film-attesi-2027-cinema",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Film più attesi del 2027 da vedere al cinema: ecco tutti i titoli e le date",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "映画『2027年』で最も期待される映画:すべてのタイトルと日付",
+        "summary": ""
+      }
+    },
+    {
+      "id": "0840cd30bc6cb2b57d8bf54f",
+      "date": "2026-12-23T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/courmayeur-guida-dove-dormire-mangiare-shopping",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Guida di Courmayeur, tra locali, avventure e posti da conoscere",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "Courmayeurのガイド、場所、冒険と知るべき場所",
+        "summary": ""
+      }
+    },
+    {
+      "id": "97ece65d33b6f25882f89095",
+      "date": "2026-12-23T05:02:12+00:00",
+      "url": "https://www.repubblica.it/spettacoli/2026/12/23/diretta/morte_clint_eastwood_le_reazioni-425820012",
+      "source": "la Repubblica",
+      "category": "news",
+      "it": {
+        "title": "Morte Clint Eastwood, le reazioni. Schwarzenegger: \"Avrei voluto essere lui\"",
+        "summary": "Numerosi i messaggi di cordoglio che sono apparsi sui social alla notizia della scomparsa del grande attore"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "クリント・イーストウッドの死、反応 シュワルツェネガー「私は彼になりたかった」",
+        "summary": "ソーシャルメッセージが広がり、俳優の行方不明のニュースに"
+      }
+    },
+    {
+      "id": "c1472ea27c8905f21327cc60",
+      "date": "2026-12-23T05:00:00+00:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/23/news/superluna_fredda_24_dicembre_vigilia_natale_dove_a_che_ora_vederla-425819346",
+      "source": "la Repubblica",
+      "category": "news",
+      "it": {
+        "title": "La Superluna piena illumina la vigilia di Natale: è vicinissima alla Terra e più grande del 7%",
+        "summary": "Nella notte tra il 23 e il 24 dicembre il satellite raggiungerà il perigeo e sembrerà più ampio e luminoso"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "満月はクリスマスの夜明けを照らし、地球に近づいて7パーセント大きくなります。",
+        "summary": "12月23日～24日の夜、衛星は周辺に到達し、より広く、明るく見える。"
+      }
+    },
+    {
+      "id": "8da5f071ceeb4d730a2c2bca",
+      "date": "2026-12-23T04:56:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/i-giornali-di-oggi-nella-rassegna-stampa-di-rainews24-6d318548-7460-4916-8e8b-9199c97c2a83.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "I giornali di oggi nella rassegna stampa di Rainews24",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "レイネウス24の記者会見",
+        "summary": ""
+      }
+    },
+    {
+      "id": "9f01227876672f9d2b0ee623",
+      "date": "2026-12-23T04:24:02+00:00",
+      "url": "https://www.rainews.it/rubriche/centralparkwest/video/2026/12/Central-Park-West-del-23122026-d31bad1d-e66b-4ff9-8581-300f31b20210.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Central Park West del 23/12/2026",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "セントラル・パーク・ウエスト 23/12/2026",
+        "summary": ""
+      }
+    },
+    {
+      "id": "2e8eb984c607846947f1c4ff",
+      "date": "2026-12-23T04:04:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/clint-eastwood-e-il-jazz-laltra-grande-passione-di-una-vita-c396d2ce-c3b0-4949-a2bd-7f7deaa10006.html",
+      "source": "RaiNews",
+      "category": "cinema",
+      "it": {
+        "title": "Clint Eastwood e il jazz, l’altra grande passione di una vita",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "クリント・イーストウッドとジャズ、人生のもう一つの大きな情熱",
+        "summary": ""
+      }
+    },
+    {
+      "id": "247e59888cea53c15ace9ab9",
+      "date": "2026-12-23T01:00:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/23/news/allarme_cybersicurezza_aumentano_durante_le_feste_i_rischi_di_attacchi_hacker-425819691",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Allarme cybersicurezza: “Aumentano durante le feste i rischi di attacchi hacker”",
+        "summary": "Con le ferie natalizie i criminali informatici possono trovare condizioni favorevoli per colpire aziende e istituzioni"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "サイバーセキュリティ警報「ハッカー攻撃のリスクが高まる」",
+        "summary": "クリスマス休暇では、コンピュータ犯罪者は企業や機関に影響を与えるための有利な条件を見つけることができます。"
+      }
+    },
+    {
+      "id": "a230b429a65732a37934710d",
+      "date": "2026-12-23T01:00:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/23/news/archivio_abusivo_indagato_parente_l_ex_capo_dei_servizi_sentito_dai_pm-425819637",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Archivio abusivo, indagato Parente: l’ex capo dei Servizi sentito dai pm",
+        "summary": "Si allarga il campo delle verifiche sul database Nexus e Giuseppe Del Deo.",
+        "detail": "Si allarga il campo delle verifiche sul database Nexus e Giuseppe Del Deo. E sul perché il Parlamento non fosse stato informato"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "トップページ > アーカイブ・アルファベット > 元社長が聞いたこと",
+        "summary": "Nexus データベースと Giuseppe Del Deo の検証フィールドを拡大します。",
+        "detail": "Nexus データベースと Giuseppe Del Deo の検査の領域を拡大し、議会がなぜ通知されなかったのかについて"
+      }
+    },
+    {
+      "id": "ad999a6786fb7fe0d3f7bafb",
+      "date": "2026-12-23T00:01:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/23/news/previsioni_meteo_natale_anticiclone_nord_piogge_al_sud-425819554",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Previsioni meteo, Natale tra anticiclone al Centro-Nord e un po' di instabilità al Sud",
+        "summary": "Italia divisa in due per le feste: vento e qualche piovasco tra medio-basso Adriatico e meridione, tempo sereno nel resto della penisola"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "天気予報, 中央北部の抗サイクロンと南部の不安定さの間のクリスマス",
+        "summary": "イタリアはフェスティバルのために2つに分かれています:風と中低アドリアと南部の間のいくつかの雨水、半島の残りの平和な時間"
+      }
+    },
+    {
+      "id": "308b49b717e9baf0e96ddeeb",
+      "date": "2026-12-22T22:00:00+00:00",
+      "url": "https://www.artribune.com/professioni-e-professionisti/mercato/2026/12/report-ponte-fine-2026",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Fatturati in crescita nel 2026 per la casa d’aste Il Ponte. Il report di fine anno",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "2026年には、アスティール・ブリッジ・ハウスの成長率が上昇する。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5eaf43e850f0dcc9fd112413",
+      "date": "2026-12-22T21:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/2026/12/costellazioni-biennale-internae-calabria",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Quattro paesini della Calabria uniti per costruire un nuovo progetto culturale",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "4つのカラブリアの国々が新しい文化プロジェクトを構築するために合併",
+        "summary": ""
+      }
+    },
+    {
+      "id": "24e25639f99f5b3268bc1eaa",
+      "date": "2026-12-22T20:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/2026/12/mostre-piemonte-valle-daosta-natale-2026",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Mostre di Natale 2026 da vedere in Piemonte e Valle d’Aosta: la guida",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ピエモントとアウスタ谷で2026年のクリスマスショーを見る:ガイド",
+        "summary": ""
+      }
+    },
+    {
+      "id": "21e1f2a1939c7f98ad0dcde0",
+      "date": "2026-12-22T20:52:06+01:00",
+      "url": "https://www.repubblica.it/politica/2026/12/22/news/meloni_regalo_natale_ministri_diffusore_ambienti_candela_profumo-425819415",
+      "source": "la Repubblica",
+      "category": "design",
+      "it": {
+        "title": "Il regalo di Natale di Meloni ai ministri, un diffusore per ambienti al profumo “Frutto proibito”",
+        "summary": "Gli auguri durante il Cdm, la premier dona il cofanetto di Fornasetti, storica casa di design milanese, da 200 euro a candela.",
+        "detail": "Gli auguri durante il Cdm, la premier dona il cofanetto di Fornasetti, storica casa di design milanese, da 200 euro a candela. Poi cassette di kiwi e mele per i dipendenti di Palazzo Chigi: “Mangiate troppo, vi aspetto ancora più determinati”"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "メロニのクリスマスプレゼントは、大臣に「禁じられた果物」の香りの環境を広める。",
+        "summary": "ミラノの歴史的なデザインハウスであるフォルナセッティ(Fornasetti)のカフェを200ユーロで祝福します。",
+        "detail": "ミラノの歴史的なデザインハウスであるフォルナセッティ(Fornasetti)のカフェを200ユーロから祝福します。その後、チジ宮殿の従業員にキウイとリンゴのカセット: 「食べ過ぎて、あなたがたをさらに決定的に待っている」"
+      }
+    },
+    {
+      "id": "47fff485c88c84a6789302aa",
+      "date": "2026-12-22T19:27:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/attacchi-hacker-con-agenti-ai-scatta-lallarme-natalizio-9b89b224-5dbe-4a10-ac93-361df5d01db8.html",
+      "source": "RaiNews",
+      "category": "tech",
+      "it": {
+        "title": "Attacchi hacker con agenti AI: scatta l'allarme natalizio",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "AIエージェントによるハッカー攻撃:クリスマスアラームを発射",
+        "summary": ""
+      }
+    },
+    {
+      "id": "4e46e3b7e2d8fb2d6d8e746e",
+      "date": "2026-12-22T18:03:19+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/22/news/anthropic-claude-costituzione-coscienza-diritti-ia-425818823",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Anthropic cambia la Costituzione di Claude: più attenzione ai diritti e al benessere dell’IA",
+        "summary": "La società ha aggiornato il documento che definisce il comportamento dei suoi modelli, introducendo limiti al whistleblowing e ampliando la riflessione sulla coscienza artificiale.",
+        "detail": "La società ha aggiornato il documento che definisce il comportamento dei suoi modelli, introducendo limiti al whistleblowing e ampliando la riflessione sulla coscienza artificiale. Intanto, nei laboratori dell'azienda, c'è chi discute persino della possibilità di retribuire le IA"
+      },
+      "tags": [
+        "diritti"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "AnthropicはClaudeの憲法を変える:AIの権利と福祉に注意を払う",
+        "summary": "同社は、モデルの行動を定義する文書を更新し、ウィストレブロウの制限を導入し、人工意識について考えることを拡大しました。",
+        "detail": "同社は、モデルの行動を定義する文書を更新し、ウィストルブロウの制限を導入し、人工意識について考えることを拡大しました。"
+      }
+    },
+    {
+      "id": "35332ce38fc71d09513d9dfe",
+      "date": "2026-12-22T17:02:16+00:00",
+      "url": "https://cinecittanews.it/david-2027-definito-il-calendario-di-voto",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "David 2027, definito il calendario di voto",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "デイヴィッド2027、投票日程を定義",
+        "summary": ""
+      }
+    },
+    {
+      "id": "bdf9e06318b0ddd36543cfaf",
+      "date": "2026-12-22T17:00:00+00:00",
+      "url": "https://www.artribune.com/arte-contemporanea-2/2026/12/matteo-attruia-noemi-durighello-udine",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "A Udine una mostra supera le distanze tra pittura e arte concettuale",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ウディーンでは、絵画とコンセプト芸術の間の距離を超える展覧会が開催されます。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "53fe794c7a48d69a2e21e331",
+      "date": "2026-12-22T16:36:28+00:00",
+      "url": "https://cinecittanews.it/love-me-love-me-2-ad-aprile-su-prime-video",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "‘Love Me Love Me 2’ ad aprile su Prime Video",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "『Love Me Love Me 2』は4月のプレミアムビデオ",
+        "summary": ""
+      }
+    },
+    {
+      "id": "adbdf4d71eb56748a60efe86",
+      "date": "2026-12-22T15:52:58+00:00",
+      "url": "https://cinecittanews.it/lestranea-tra-i-migliori-film-internazionali-secondo-variety",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "‘L’estranea’ tra i migliori film internazionali secondo “Variety”",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "世界最高の映画「Variety」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "483a3ce61ce5002322d5a2fe",
+      "date": "2026-12-22T15:50:10+00:00",
+      "url": "https://www.vogue.it/article/migliori-panettoni-natale-belli-buoni",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "I migliori panettoni del Natale 2026: da Dior a Fornasetti, i più chic da regalare",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "2026年の最高のクリスマスパンツ:ディオールからフォーナセッティまで、プレゼントできる最優秀パンツ",
+        "summary": ""
+      }
+    },
+    {
+      "id": "afc05d911f4dbfc2907fde3a",
+      "date": "2026-12-22T15:39:22+00:00",
+      "url": "https://www.gamberorosso.it/notizie/attualita/corso-foraging-erbe-spontanee-regalo-natale",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Il regalo di Natale per imparare a riconoscere e cucinare le erbe selvatiche",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "クリスマスプレゼントは、野生のハーブを認識し、調理することを学ぶために",
+        "summary": ""
+      }
+    },
+    {
+      "id": "4c510f4c703ee2b70ca22a3e",
+      "date": "2026-12-22T15:37:28+00:00",
+      "url": "https://www.gamberorosso.it/notizie/attualita/set-fonduta-regalo-natale-ricetta-formaggi",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Il regalo di Natale per chi ama mangiare in compagnia: una pentola per fare la fonduta",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "クリスマスプレゼントは、会社で食べるのが好きな人にとって:フンダットを作るためのパンフレット",
+        "summary": ""
+      }
+    },
+    {
+      "id": "9adee19efb408519a9b5157f",
+      "date": "2026-12-22T15:31:53+00:00",
+      "url": "https://www.vogue.it/article/unghie-cinnamon-sugar-manicure-tendenza-natale-smalto-scintillante",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Unghie Cinnamon Sugar: la manicure del Natale 2026 naturale scintillante",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "Cinnamon Sugar ナイフ: 2026 クリスマスマニキュアの自然な輝く",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1205f76427614a8a0d36d9c9",
+      "date": "2026-12-22T15:13:23+00:00",
+      "url": "https://www.gamberorosso.it/notizie/ristoranti/locanda-belvedere-stefano-rufo-castelnuovo-volturno-molise",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Nel cuore del Molise c’è una trattoria di famiglia dove si mangia bene e si può dormire",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "モリスの中心部には、家族のトレクトリアがあり、よく食べて寝ることができます。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "41107d468bfe1f3df56770de",
+      "date": "2026-12-22T12:27:24+00:00",
+      "url": "https://www.agid.gov.it/it/notizie/open-data-maturity-report-2026-litalia-sale-al-quarto-posto-tra-i-paesi-dellunione-europea",
+      "source": "AgID",
+      "category": "tech",
+      "it": {
+        "title": "Open Data Maturity Report 2026: l’Italia sale al quarto posto tra i Paesi dell’Unione Europea",
+        "summary": ""
+      },
+      "tags": [
+        "lavoro"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "Open Data Maturity Report 2026: イタリアが欧州連合(EU)の4位にランクイン",
+        "summary": ""
+      }
+    },
+    {
+      "id": "b744bc1bcc00585aff648b27",
+      "date": "2026-12-22T09:00:00+00:00",
+      "url": "https://www.istat.it/comunicato-stampa/prezzi-alla-produzione-dellindustria-e-delle-costruzioni-novembre-2026",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Prezzi alla produzione dell’industria e delle costruzioni – Novembre 2026",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "工業・建設産業の価格(2026年11月)",
+        "summary": ""
+      }
+    },
+    {
+      "id": "f4a42c8fe261b7fbfcc9141e",
+      "date": "2026-12-22T08:43:44+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/chiara-pannozzo-ufo-milano-nuovo-ristorante",
+      "source": "Gambero Rosso",
+      "category": "design",
+      "it": {
+        "title": "Dopo un anno in viaggio, Chiara Pannozzo torna a Milano per cucinare in un’ex fabbrica",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "一年の旅の後、キアラ・パノジョは元工場で料理をするためにミラノに戻る。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1b986b284de08303ef054c63",
+      "date": "2026-12-22T08:08:56+00:00",
+      "url": "https://www.istat.it/bando-di-gara/cig-bbb3dd1e38-avviso-di-indizione-gara-servizio-di-vigilanza-armata-fissa-da-remoto-delle-sedi-istat-situate-nel-territorio-di-roma",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "CIG BBB3DD1E38 – Servizio di vigilanza armata fissa sedi Istat di Roma",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "CIG BBB3DD1E38 - ローマのイスタット固定軍事監視サービス",
+        "summary": ""
+      }
+    },
+    {
       "id": "c392dedfe7e1f1b0e271f6f4",
       "date": "2026-12-22T06:21:00+00:00",
       "url": "https://www.rainews.it/articoli/2026/12/guasto-ai-sistemi-di-raffreddamento-della-iss-disattivate-alcune-apparecchiature-5d2b9e62-0ae6-479e-b65e-3bf6170c9802.html",
