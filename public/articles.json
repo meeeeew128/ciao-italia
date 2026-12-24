@@ -1,6 +1,547 @@
 {
   "articles": [
     {
+      "id": "5d9f0b9e7b89cdf06f74a859",
+      "date": "2026-12-24T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/ienki-ienki-storia-brand-piumini",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Ienki Ienki compie 10 anni. E c'è un perché tutte le cool girl indossano i suoi piumini, pop e mai banali",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "アインキ・イエンキーは10歳を迎え、すべてのクールな女の子が彼女のパンツ、ポップ、そして決してバナナルを着ている理由があります。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "a0f3c8f116e7cd9ca6631071",
+      "date": "2026-12-24T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/rossetto-glitter-tendenza-trucco-labbra-look-festivi-y2k",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Rossetto Glitter, la tendenza beauty per look Y2K e regali scintillanti",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ロセット・グリッター、Y2Kの美しさと輝くプレゼントへのトレンド",
+        "summary": ""
+      }
+    },
+    {
+      "id": "d4af68bf3092e147d2e3fa7c",
+      "date": "2026-12-24T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/tendenze-matrimonio-2027-cosa-e-di-moda-e-cosa-no",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Le tendenze matrimonio del 2027: cosa è di moda e cosa no il prossimo anno",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "2027年の結婚のトレンド:何がファッションであり、何が来年ではないか",
+        "summary": ""
+      }
+    },
+    {
+      "id": "f7675b0e3a580d97cc0942c7",
+      "date": "2026-12-24T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/nutrienti-essenziali-per-le-donne-dopo-40-anni",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "6 nutrienti essenziali per le donne dopo i 40 anni",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "40歳以降の女性に必要な6つの栄養素",
+        "summary": ""
+      }
+    },
+    {
+      "id": "680bcc0ff2b7b6c215a568ef",
+      "date": "2026-12-24T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/rituale-natale-islandese-insegna-altro-modo-di-festeggiare-jolabokaflod",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Questo rituale del Natale islandese ci insegna che un altro modo di festeggiare è possibile",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "このアイスランドのクリスマスの儀式は、祝う別の方法が可能であることを教えます。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5c98586d4aec8bd5f3bc5128",
+      "date": "2026-12-24T05:22:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/six-kings-slam-musetti-ce-ma-nel-poster-gioca-il-rovescio-a-due-mani-il-programma-e-dove-vederlo-bee52d49-465f-49d6-88c1-219f8eef87ec.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Six Kings Slam, Musetti c'è ma nel poster gioca il rovescio a due mani: il programma e dove vederlo",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "Six Kings Slam、Musettiは存在しますがポスターでは2つの手で逆転を演じます:番組と見る場所",
+        "summary": ""
+      }
+    },
+    {
+      "id": "a97ba7cf787f14b93650bdfd",
+      "date": "2026-12-24T05:15:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/zaporizhzhia-sotto-attacco-unora-prima-del-cessate-il-fuoco-natalizio-con-la-russia-video-d274e8b5-ac36-48fe-aabd-92cc5dfcbd1a.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Zaporizhzhia sotto attacco un'ora prima del cessate il fuoco natalizio con la Russia",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ロシアとのクリスマス停戦の1時間前、ザポリジジャが攻撃された。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "961577097ec06bd25067c4d1",
+      "date": "2026-12-24T05:00:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/campi-flegrei-il-drone-in-volo-su-edificio-danneggiato-e-su-pozzuoli-157c5431-6a16-4f01-9a52-70b8a128d11b.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Campi Flegrei, il drone in volo su edificio danneggiato dallo sciame sismico",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ドローンが地震で破壊された建物に飛び込んだ。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "7f721b3f2e3209efece96d74",
+      "date": "2026-12-24T04:51:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/la-carezza-per-natale-di-papa-leone-xiv-ai-bambini-negli-ospedali-b62efd89-fbf0-430b-a849-380a8bbfbe06.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "“La carezza per Natale” di Papa Leone XIV ai bambini negli ospedali",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "教皇レオン14世の「クリスマスへの愛情」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "042f2811b00ba1c8f09d7f2c",
+      "date": "2026-12-24T04:47:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/meteo-natale-con-il-caldo-instabilita-residua-ma-in-arrivo-lanticiclone-delle-azzorre-le-previsioni-del-tempo-20ab0aef-a200-4d0d-9eb4-6869c228ebf2.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Meteo, Natale con il caldo: instabilità residua ma in arrivo l'Anticiclone delle Azzorre",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "天気、クリスマスと暑さ:不安定な残りですが、アズロールの反サイクロンが到着",
+        "summary": ""
+      }
+    },
+    {
+      "id": "60f2c3d53a84d1523f25cba4",
+      "date": "2026-12-24T04:00:00+00:00",
+      "url": "https://www.repubblica.it/spettacoli/cinema/2026/12/24/news/tra_nostalgia_e_denuncia_l_america_spaccata_di_clint_eastwood-425822838",
+      "source": "la Repubblica",
+      "category": "cinema",
+      "it": {
+        "title": "Tra nostalgia e denuncia l’America spaccata di Clint Eastwood",
+        "summary": "Repubblicano alla Lincoln, mai cinico alla spaghetti western, allergico ai burocrati, bonario con gli avversari, favorevole a nozze gay e tutela dell’ambiente, Clint soffre…",
+        "detail": "Repubblicano alla Lincoln, mai cinico alla spaghetti western, allergico ai burocrati, bonario con gli avversari, favorevole a nozze gay e tutela dell’ambiente, Clint soffre nell’America polarizzata"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "クリント・イーストウッド(Clint Eastwood)がアメリカを破壊した。",
+        "summary": "リンカーン共和党人、ウエスタン・スパゲットに嫉妬深く、官僚に対するアレルギー性、敵とのボナリオ、ゲイの結婚や環境保護に優しいクリントは苦しんでいます。",
+        "detail": "リンカーン共和国人、ウエスタン・スパゲットに嫉妬心を持たず、官僚に対するアレルギー性、反対派とのボナリズム、同性愛の結婚や環境保護に優しいクリントはポラル化されたアメリカで苦しんでいます。"
+      }
+    },
+    {
+      "id": "128957ae9887917661564f03",
+      "date": "2026-12-24T01:00:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/24/news/denaro_potere_segreti_quei_contratti_milionari_dell_ex_numero_due_degli_007-425823084",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Denaro, potere, segreti: quei contratti milionari dell’ex numero due degli 007",
+        "summary": "Verifiche dei magistrati su una serie di commesse affidate da Del Deo negli anni in cui gestiva i fondi riservati dell’agenzia"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "お金、権力、秘密: 007 の元番号2の億万長者契約",
+        "summary": "裁判官の審査は、デル・ディオが機関の保証資金を管理する年間に与えられた一連の任務について"
+      }
+    },
+    {
+      "id": "f902addd829aa7ed6f786211",
+      "date": "2026-12-24T01:00:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/24/news/il_doppio_femminicidio_l_uomo_confessa_mi_sono_vendicato_perche_mi_hanno_rovinato_la_vita-425822615",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Il doppio femminicidio, l’uomo confessa: “Mi sono vendicato perché mi hanno rovinato la vita”",
+        "summary": "Mohamed El Haouzi uccide la moglie a La Spezia e la figlia vicino a Pescara: il corpo della compagna abbandonato in strada, la ragazza di 22 anni accoltellata durante il mercato"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "二重女性殺人事件、男は「私の人生を破壊したから復<unk>された」と告白",
+        "summary": "モハメド・エル・ハウジ(Mohamed El Haouzi)が妻と娘を殺し、ペスカラの近くで遺体を捨てられ、22歳の少女が市場に襲われた。"
+      }
+    },
+    {
+      "id": "fe64e95731f83a6b5d4961d2",
+      "date": "2026-12-24T01:00:00+01:00",
+      "url": "https://genova.repubblica.it/cronaca/2026/12/24/news/il_doppio_femminicidio_l_incubo_di_fatima_lmouden_tornata_dal_marocco_era_reclusa_in_casa-425823122",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Il doppio femminicidio, l’incubo di Fatima Lmouden tornata dal Marocco: “Era reclusa in casa”",
+        "summary": "Si era separata dal marito ma poi aveva deciso di rientrare in Italia: “In paese era come un fantasma” dicono il sindaco e i vicini"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "モロッコから帰国したファティマ・ルムーデンの暗闇「彼女は自宅で拘束された」",
+        "summary": "彼女は夫と離婚したが、その後イタリアに戻ることを決めた「この国には幽霊のようなものだった」と市長と隣人は言う。"
+      }
+    },
+    {
+      "id": "5f35a7d63f3c2ce8ea3749d3",
+      "date": "2026-12-24T01:00:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2026/12/24/news/pietro_cuore_nuovo_bambino_gesu-425820142",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Il primo Natale di Pietro a casa con un cuore nuovo: “Il dono è la speranza”",
+        "summary": "Il bimbo ha trascorso venti mesi al Bambino Gesù in attesa del trapianto.",
+        "detail": "Il bimbo ha trascorso venti mesi al Bambino Gesù in attesa del trapianto. I genitori: “Aveva sette anni all’inizio, è cresciuto lì dentro con gli infermieri che gli cantavano la ninna nanna prima di dormire. Abbiamo trovato tanta umanità”"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ペテロのクリスマスの初めは、新しい心で「贈り物は希望です」",
+        "summary": "イエス・キリストの子は移植を待って20ヶ月を過ごした。",
+        "detail": "赤ちゃんは移植を待って20ヶ月を過ごしたイエス・ベビーの両親:「最初に7歳で、彼は寝る前に母乳育児を歌っていた看護師と一緒にそこで成長しました。"
+      }
+    },
+    {
+      "id": "d22bc5082589d82ad7786e48",
+      "date": "2026-12-23T22:30:00+00:00",
+      "url": "https://www.artribune.com/professioni-e-professionisti/fiere/2026/12/napoli-contemporary-fiera-arte-ex-ospedale-militare",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "A Napoli aprirà una nuova fiera d’arte contemporanea negli spazi dell’ex Ospedale Militare",
+        "summary": ""
+      },
+      "tags": [
+        "Napoli",
+        "ナポリ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ナポリでは、元軍事病院のスペースで新たな現代芸術展が開かれる。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "15daff84063a11cf036942c2",
+      "date": "2026-12-23T22:05:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/007-servizi-segreti-aisi-nexus-giuseppe-del-deo-mario-parente-archivio-intercettazioni-documenti-classificati-inchiesta-procura-roma-af7d49cf-badf-411a-b90f-b149e39e258b.html",
+      "source": "RaiNews",
+      "category": "tech",
+      "it": {
+        "title": "File classificati in un archivio non autorizzato: indagine sugli ex vertici degli 007",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "未認定ファイルに分類されたファイル: 007 の元端の調査",
+        "summary": ""
+      }
+    },
+    {
+      "id": "74835bc3044497fb410654b9",
+      "date": "2026-12-23T22:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/mostra-kaari-upson-masi-lugano",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Quando la casa smette di proteggerci. Corpi e ricordi nella mostra di Kaari Upson a Lugano",
+        "summary": ""
+      },
+      "tags": [
+        "Venezia",
+        "ヴェネツィア"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "家が私たちを守るのをやめるとき ルガーナのカアリ・ウプソンの展示会で遺体と記憶",
+        "summary": ""
+      }
+    },
+    {
+      "id": "59f3211332ab8274b8f84394",
+      "date": "2026-12-23T20:28:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/007-servizi-segreti-interni-aisi-nexus-giuseppe-del-deo-mario-parente-archivio-abusivo-intercettazioni-documenti-classificati-video-25df186b-fbaa-4add-bc05-30c3aa1657e8.html",
+      "source": "RaiNews",
+      "category": "tech",
+      "it": {
+        "title": "Maxi-archivio abusivo su server privati: indagati gli ex capi degli 007 italiani",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "プライベートサーバーのマクシー・アーカイブ:イタリアの007の元リーダーを調査",
+        "summary": ""
+      }
+    },
+    {
+      "id": "e8815e11d4d748f70b391f84",
+      "date": "2026-12-23T21:23:38+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/23/news/falso_rimborso_inps_730_euro-425822902",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Falso rimborso INPS da 730 euro, i truffatori guidano la vittima fino al pagamento",
+        "summary": "Una falsa comunicazione dell’ente previdenziale promette denaro e conduce a un sito controllato da un criminale.",
+        "detail": "Una falsa comunicazione dell’ente previdenziale promette denaro e conduce a un sito controllato da un criminale. L’inganno può indurre chi attende il rimborso a confermare una spesa con l’app della propria banca"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "730ユーロの偽りのINPS返金、詐欺師が被害者を支払うまで導く",
+        "summary": "警備機関からの偽の通知は、お金を約束し、犯罪者が監視するサイトへと導きます。",
+        "detail": "保証機関からの偽りのメッセージは、お金を約束し、犯罪者が監視するサイトへと導きます。詐欺は、返済を待つ人々が自分の銀行のアプリで支出を確認するよう促す可能性があります"
+      }
+    },
+    {
+      "id": "6ee191343be1b4cac87c50e9",
+      "date": "2026-12-23T20:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/mostre-marche-abruzzo-natale-2026",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Da Andy Warhol ai cavalli di de Chirico. A Natale le grandi mostre si vedono in provincia, tra Marche e Abruzzo",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "アンディ・ウォーホルからデ・チリコの馬まで、クリスマスには広大な展覧会がマルチェとアブルツォの間で見られる。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3524fe47b626fcbba8b37379",
+      "date": "2026-12-23T20:47:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/23/news/femminicidio_fatiha_el_haouzi_intervista_datore_lavoro-425821712",
+      "source": "la Repubblica",
+      "category": "travel",
+      "it": {
+        "title": "Il datore di lavoro di Fatiha: “Ho visto il suo assassino con il coltello in mano. Per noi era una figlia, le avevamo dato una casa e un avvocato”",
+        "summary": "Dopo il femminicidio della 22enne a Città Sant’Angelo parla Bruno Carletti, titolare del ristorante Belvedere: “Era riservata ma molto generosa.",
+        "detail": "Dopo il femminicidio della 22enne a Città Sant’Angelo parla Bruno Carletti, titolare del ristorante Belvedere: “Era riservata ma molto generosa. Non conosceva nessuno, durante il giorno libero usciva soltanto per fare la spesa”"
+      },
+      "tags": [
+        "lavoro"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ファティハの雇用主は、「私は彼女の殺人犯をナイフで手で見たが、私たちにとって彼女は娘であり、私たちは彼女に家と弁護士を与えた。",
+        "summary": "セントアンジェロ市で22歳の女性を殺害した後、ベルヴェデールレストランのオーナーであるブルーノ・カーレッティ氏は、「彼女は秘密であったが非常に寛大だった。",
+        "detail": "セントアンジェロ市で22歳の女性殺人事件を起こした後、ベルヴェデールレストランのオーナーであるブルーノ・カーレッティは、「彼女は秘密だったが非常に寛大であった。"
+      }
+    },
+    {
+      "id": "13c9d8ca67d41aa2e3fb9491",
+      "date": "2026-12-23T18:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/fotografia/2026/12/battaglia-tranchina-camera-torino",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Tempo e luce sono protagonisti da CAMERA a Torino grazie alle fotografie di Letizia Battaglia e Davide Tranchina",
+        "summary": ""
+      },
+      "tags": [
+        "Torino",
+        "トリノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "時間と光は、Letizia BattagliaとDavide Tranchinaの写真のおかげでCAMERAからトリノに主演しています。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "ed471f7a4e3caaad4d1de633",
+      "date": "2026-12-23T18:00:00+00:00",
+      "url": "https://www.artribune.com/arte-contemporanea-2/2026/12/mostra-ruth-asawa-basilea",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Oltre il confine tra arte e artigianato. La mostra di Ruth Asawa a Basilea",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "芸術と工芸の境界を越えて、バゼルでRuth Asawaの展覧会",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6d39e7f9eef06a9bc9962338",
+      "date": "2026-12-23T17:23:20+00:00",
+      "url": "https://cinecittanews.it/werwulf-robert-eggers-film",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "‘Werwulf’, corpi e folklore nella lunga notte di Eggers",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "『Werwulf』、エーガーズの長い夜の遺体と民俗",
+        "summary": ""
+      }
+    },
+    {
+      "id": "43e8c08662b0a0431a14690c",
+      "date": "2026-12-23T15:50:14+00:00",
+      "url": "https://cinecittanews.it/il-problema-dei-3-corpi-il-trailer-della-seconda-stagione",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "‘Il problema dei 3 corpi’, il trailer della seconda stagione",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "『3つの体の問題』シーズン2のトレーラー",
+        "summary": ""
+      }
+    },
+    {
+      "id": "72eff3ba1303310aabb0c4e7",
+      "date": "2026-12-23T15:12:48+00:00",
+      "url": "https://cinecittanews.it/tre-film-luce-cinecitta-sotto-lalbero-di-prime-video",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Tre film Luce Cinecittà sotto l’albero di Prime Video",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "原題:Light Cinecity Under the Tree of Prime Video",
+        "summary": ""
+      }
+    },
+    {
+      "id": "f7fac34d2b57b5dbf96b1aab",
+      "date": "2026-12-23T14:58:03+00:00",
+      "url": "https://cinecittanews.it/biennale-eastwood-straordinario-cineasta-indipendente",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Biennale: “Eastwood straordinario cineasta indipendente”",
+        "summary": ""
+      },
+      "tags": [
+        "Venezia",
+        "ヴェネツィア"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "イーストウッド「独立した映画監督」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6650264a841dfd0601bec4be",
+      "date": "2026-12-23T11:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/architettura/2026/12/architettura-scicli-opionioni",
+      "source": "Artribune",
+      "category": "design",
+      "it": {
+        "title": "A Scicli rifanno una scuola nuova ma facendo finta che sia antica. Riflessioni",
+        "summary": ""
+      },
+      "tags": [
+        "Sicilia",
+        "シチリア"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "新しい学校を再開するが、古いことを考える。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5133099eb3ab473861a7ab90",
+      "date": "2026-12-23T10:40:50+00:00",
+      "url": "https://www.agid.gov.it/it/notizie/spid-teamsystem-cessa-lattivita-di-gestore-dellidentita-digitale",
+      "source": "AgID",
+      "category": "tech",
+      "it": {
+        "title": "SPID: TeamSystem cessa l’attività di gestore dell’identità digitale",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "SPID:チームシステムがデジタルアイデンティティマネージャーの活動を停止",
+        "summary": ""
+      }
+    },
+    {
       "id": "9f541edae0655d46de39d4e2",
       "date": "2026-12-23T05:50:02+00:00",
       "url": "https://www.gamberorosso.it/notizie/vino/degustazioni/cossignani-spumante-sangiovese-tre-bicchieri-2027",
