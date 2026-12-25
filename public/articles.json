@@ -1,6 +1,544 @@
 {
   "articles": [
     {
+      "id": "e7bebc8f82e515ae27adb6ca",
+      "date": "2026-12-25T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/psicologia-della-neve-perche-ci-rende-felici",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Psicologia della neve, perché i paesaggi innevati trasmettono benessere, quiete e rimandano alla gioia dell’infanzia",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "雪の心理学は、雪に満ちた風景が福祉、静けさ、子供時代の喜びを伝えるためです。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "df9c12275f83503e7aa8467d",
+      "date": "2026-12-25T05:30:00+00:00",
+      "url": "https://www.vogue.it/gallery/matrimonio-in-provenza-natasha-e-julian-abito-da-sposa-vintage-personalizzato-in-jacquard",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Un bucolico matrimonio in Provenza. L'abito da sposa vintage in jacquard avorio",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ヴィンテージの花嫁のドレス ジャックワード エボリウム",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3ce58bb559657c97617645b6",
+      "date": "2026-12-25T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/fashion-breakup-effect-moda-desiderio-nostalgia-second-hand-vintage-resale",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Fashion Breakup Effect, ovvero «l’effetto ex» nella moda: perché desideriamo ciò che non possiamo più avere?",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ファッション・ブレイク・エフェクト(Fashion Breakup Effect):なぜ私たちは、もはや持つことができないものを望むのか?",
+        "summary": ""
+      }
+    },
+    {
+      "id": "e5f37ffb23961800fb3bf2fd",
+      "date": "2026-12-25T06:28:52+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/25/news/meteo_natale_santo_stefano_pioggia_sole-425824977",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Meteo, Italia divisa in due durante le feste: sole al Centro-Nord, pioggia al Sud",
+        "summary": "A Natale tempo variabile, neve sui settori alpini"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "イタリアの天気は、祭りの間に2つに分かれています:中北の太陽、南の雨",
+        "summary": "クリスマス天気変動、アルプスの雪"
+      }
+    },
+    {
+      "id": "8b107d8bc3f938ec75344fe3",
+      "date": "2026-12-25T05:04:00+00:00",
+      "url": "https://www.rainews.it/maratona/2026/12/pizzaballa-a-betlemme-per-la-messa-di-natale-della-vigilia-tornano-i-pellegrini-medio-oriente-gaza-c5bb64c6-6705-4f88-ab62-8344ab5237aa.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Pizzaballa a Betlemme per la messa. Media: violenti scontri in Yemen tra Houthi e coalizione saudita",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "メディア:イエメンでヒューチとサウジアラビアの連合との暴力的な衝突",
+        "summary": ""
+      }
+    },
+    {
+      "id": "c3480601a8b0cff5b6569f68",
+      "date": "2026-12-25T04:56:00+00:00",
+      "url": "https://www.rainews.it/maratona/2026/12/tregua-di-natale-putin-esclude-proroga-f84e9134-a718-403c-9c1f-3778c7fce3e5.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Ucraina: accuse di violazioni tra Kiev e Mosca, ma tregua regge",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ウクライナ:キエフとモスクワの間で違反が起訴",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1755327b5bf051da0dd09daa",
+      "date": "2026-12-25T04:37:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/le-previsioni-del-tempo-per-venerdi-25-dicembre-c275fd6b-32d3-44db-803f-2b5006659dbe.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Le previsioni del tempo per venerdì 25 dicembre",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "12月25日金曜日の天気予報",
+        "summary": ""
+      }
+    },
+    {
+      "id": "57b4d51587815532d9eded9c",
+      "date": "2026-12-25T05:00:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/25/news/auguri_buon_natale_2026_frasi_immagini-425824174",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Auguri di Buon Natale 2026: le frasi e immagini più belle da inviare",
+        "summary": "Il Natale è l’occasione perfetta per dedicare un pensiero alle persone care.",
+        "detail": "Il Natale è l’occasione perfetta per dedicare un pensiero alle persone care. Ecco una raccolta di auguri e frasi di Natale, dalle più emozionanti alle più divertenti, da condividere con chi si ama"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "クリスマスおめでとう2026:最も美しいフレーズと画像を送信する",
+        "summary": "クリスマスは、大切な人々に心を捧げるための素晴らしい機会です。",
+        "detail": "クリスマスは、愛する人々に思考を捧げるための完璧な機会です。ここでは、最もエキサイティングから最も楽しいクリスマスの祝福とフレーズのコレクションで、あなたが愛している人と共有することができます"
+      }
+    },
+    {
+      "id": "44d9165a85d6fca6a2047eeb",
+      "date": "2026-12-25T03:09:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/corruzione-allanagrafe-di-palermo-15-indagati-e-44-episodi-accertati-d840b9f2-5599-4f2d-bb6d-89ef4e0df82d.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Corruzione all'Anagrafe di Palermo, 15 indagati e 44 episodi accertati",
+        "summary": ""
+      },
+      "tags": [
+        "Palermo",
+        "パレルモ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "パレルモのアナグラフで汚職、15件の調査と44件の事件が確認された。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1443067de7bef3ffd74e441a",
+      "date": "2026-12-24T23:35:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/natale-il-papa-la-pace-possa-crescere-e-diffondersi-in-tutto-il-mondo-ac1a45e5-a5cf-403e-b5b2-a8f57a9b5e0f.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Natale, il Papa: \"La pace possa crescere e diffondersi in tutto il mondo\"",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "教皇のクリスマス「平和は世界中で成長し、広がることができる」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "4967935bfa560b46a0d7a501",
+      "date": "2026-12-24T22:00:00+00:00",
+      "url": "https://www.artribune.com/professioni-e-professionisti/politica-e-pubblica-amministrazione/2026/12/bando-ministero-della-cultura-direttori-musei-parchi-archeologici",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Il Ministero della Cultura cerca 5 nuovi direttori per musei e parchi archeologici italiani. Ecco il bando",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "文化省は、イタリアの博物館や考古学公園の5人の新しいディレクターを探しています。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "694845ac160b3a5ffde8a668",
+      "date": "2026-12-24T22:58:26+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/24/news/messa_natale_2026_papa_leone_san_pietro-425824920",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Leone XIV: “La pace del Natale possa crescere e diffondersi in tutto il mondo”",
+        "summary": "Messa del Papa a San Pietro: la nascita di Gesù porta luce a una “umanità ferita e umiliata”"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "レオン14世「クリスマスの平和は、世界中で成長し、広がることができる」",
+        "summary": "教皇の聖ペテロへのメッセージ:イエスの誕生は「傷つき、屈辱された人類」に光をもたらす"
+      }
+    },
+    {
+      "id": "4f0de4ff368518c67ee65087",
+      "date": "2026-12-24T21:05:16+01:00",
+      "url": "https://torino.repubblica.it/cronaca/2026/12/24/news/auto_fuori_strada_nel_biellese_bambina-425824913",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Auto fuori strada nel Biellese, grave una bambina di 10 anni",
+        "summary": "Trasportata in ospedale in codice rosso, non sarebbe in pericolo di vita"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "バルセロナで車を運転し、10歳の少女に重傷",
+        "summary": "レッドコードで病院に運ばれ、命が危ない。"
+      }
+    },
+    {
+      "id": "95dd689479a62734bb7731f6",
+      "date": "2026-12-24T19:32:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/sotto-lalbero-giocattoli-che-parlano-e-ascoltano-ma-attenzione-ai-dati-dei-bambini-d056df2e-c0a7-4edf-9c51-c7c42e379c9d.html",
+      "source": "RaiNews",
+      "category": "tech",
+      "it": {
+        "title": "Sotto l'albero giocattoli che parlano e ascoltano, ma attenzione ai dati dei bambini",
+        "summary": ""
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "木の下で話し、聞くおもちゃですが、子供のデータに注意してください。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "9ae34053e4ff6bc881576720",
+      "date": "2026-12-24T18:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/2026/12/pasolini-mostra-serre-di-rapolano",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Sabbia, colla e spumante. Così dipingeva Pasolini (la mostra in Toscana)",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "パスリニ(トスカナの展覧会)を描いた。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6b7d8c16ec484e326c4c1d0b",
+      "date": "2026-12-24T17:21:13+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/24/news/elettricita_marzo_fine_tutele_graduali_intelligenza_artificiale_scelta_libero_mercato-425824376",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Elettricità, a marzo finiscono le tutele graduali. L’IA può aiutare nella scelta del gestore",
+        "summary": "Anche se potrebbe esserci una proroga molti italiani che non rientrano tra ‘vulnerabili’ saranno costretti a optare per un fornitore del mercato libero.",
+        "detail": "Anche se potrebbe esserci una proroga molti italiani che non rientrano tra ‘vulnerabili’ saranno costretti a optare per un fornitore del mercato libero. L’intelligenza artificiale potrà guidare nella selezione. Lo studio di Accenture"
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "電気は3月の段階的な保護が終わり、AIはマネージャーを選択するのに役立ちます",
+        "summary": "たとえ延長が可能であっても、多くのイタリア人が「フルネラル」に属していないとしても、自由市場のサプライヤーを選択することを余儀なくされます。",
+        "detail": "多くのイタリア人が「フルネラル」に属していない可能性があるにもかかわらず、自由市場のプロバイダーを選択することを余儀なくされます。"
+      }
+    },
+    {
+      "id": "e3c849dcb4e2c38a452b35a3",
+      "date": "2026-12-24T17:09:00+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/24/news/elijah_dale_barclays_spacex_suicidio_80_ore_lavoro_causa_elon_musk-425824544",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Dipendente di SpaceX si suicida: era malato ma lavorava 80 ore a settimana. La madre fa causa a Musk",
+        "summary": "Elijah Dale Barclays soffriva di spondiloartrite assiale.",
+        "detail": "Elijah Dale Barclays soffriva di spondiloartrite assiale. Per i ritmi di lavoro ha dovuto saltare anche alcune visite mediche"
+      },
+      "tags": [
+        "lavoro"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "スペースXの従業員が自殺:彼は病気で週80時間働いていた。",
+        "summary": "エリヤ・デール・バークレイズはアシア性スポンディロアトリスに苦しんでいた。",
+        "detail": "エリヤ・デール・バークレイズはアシアスポンディロアトリスに苦しんでいた。仕事のリズムのために、彼はまたいくつかの医療訪問をジャンプしなければならなかった"
+      }
+    },
+    {
+      "id": "90815603d29ef048454aec11",
+      "date": "2026-12-24T16:00:00+00:00",
+      "url": "https://www.artribune.com/arti-performative/musica/2026/12/teatro-valle-concerto-musica-barocca-pastori-bettelemme",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Un concerto al Teatro Valle di Roma per rivivere la notte di Natale di quasi 400 anni fa con musiche barocche",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ローマのヴァレル劇場で、約400年前のクリスマスの夜をバロック音楽で再生するためのコンサート",
+        "summary": ""
+      }
+    },
+    {
+      "id": "c54afb904cb5a3dbfc580d3b",
+      "date": "2026-12-24T16:33:38+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/24/news/occhiali-meta-vietati-paesi-bassi-privacy-425824015",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "I Paesi Bassi vietano la vendita degli occhiali IA di Meta per violazione della privacy",
+        "summary": "Il tribunale di Amsterdam blocca la vendita degli smart glasses e vieta l'utilizzo delle registrazioni per addestrare l'intelligenza artificiale.",
+        "detail": "Il tribunale di Amsterdam blocca la vendita degli smart glasses e vieta l'utilizzo delle registrazioni per addestrare l'intelligenza artificiale. Secondo i giudici, i dispositivi espongono le persone al rischio di essere riprese a loro insaputa"
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "オランダ、メタのAI眼鏡を売却禁止",
+        "summary": "アムステルダムの裁判所はスマートガラスの販売を阻止し、人工知能を訓練するために記録を使用することを禁止した。",
+        "detail": "アムステルダムの裁判所はスマートガラスの販売をブロックし、人工知能を訓練するために記録を使用することを禁止しています。"
+      }
+    },
+    {
+      "id": "74c837e32c2375898cf7793e",
+      "date": "2026-12-24T16:08:15+01:00",
+      "url": "https://genova.repubblica.it/cronaca/2026/12/24/news/il_femminicidio_di_fatima_e_fatiha_haouzi_pescara_spezia_l_ex_moglie_costretta_a_fare_la_colf_del_marito_che_l_ha_uccisa-425823896",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "I femminicidi di Fatima e Fatiha: forse la madre costretta dall’ex a rivelare dove era la figlia",
+        "summary": "Dipendenza economica e permesso di soggiorno dietro il duplice omicidio di Spezia e Pescara.",
+        "detail": "Dipendenza economica e permesso di soggiorno dietro il duplice omicidio di Spezia e Pescara. Primi rilievi medico legali in Liguria: la donna accoltellata più volte al torace"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ファティマとファティハの女性殺人事件:おそらく母親は元から娘がどこにいるかを明らかにするために強制された",
+        "summary": "経済的依存とスペシアとペスカラの二重殺人事件の背後にある滞在許可。",
+        "detail": "経済的依存とスペイザとペスカラの二重殺人事件の背後にある滞在許可 リグリアにおける法的医療記録:女性が何度も首に襲われた"
+      }
+    },
+    {
+      "id": "ca942a0a55ad891a742ef1d4",
+      "date": "2026-12-24T15:25:59+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/24/news/trento_base_jumper_inglese_muore_monte_brento-425824154",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Trento, un base jumper inglese precipita dal Monte Brento e muore",
+        "summary": "Ha perso quota e i compagni hanno lanciato l’allarme.",
+        "detail": "Ha perso quota e i compagni hanno lanciato l’allarme. Il corpo è rimasto incastrato tra le rocce. I soccorritori si sono calati dall’elicottero con un verricello per recuperarlo"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "イギリスのジャンパーベースがブレント山から降りて死ぬ。",
+        "summary": "出荷を失い、同僚が警報を発表した。",
+        "detail": "救助隊はヘリコプターから降りて行き、同僚が警報を投げ出した。遺体は岩の中に閉じ込められていた。"
+      }
+    },
+    {
+      "id": "de21060d0d7dfc4f982bc87b",
+      "date": "2026-12-24T14:24:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/ia-e-privacy-altman-chiede-unagenzia-federale-nei-paesi-bassi-stop-agli-occhiali-di-meta-f3637cfe-7aab-47ec-9991-8aae0ec17988.html",
+      "source": "RaiNews",
+      "category": "tech",
+      "it": {
+        "title": "IA e privacy, Altman chiede un’agenzia federale. Nei Paesi Bassi stop agli occhiali di Meta",
+        "summary": ""
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "インテリジェンスとプライバシー、アルトマンは連邦機関を求める。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "04fd6dc252aae4ecda62d578",
+      "date": "2026-12-24T14:00:00+00:00",
+      "url": "https://www.artribune.com/arte-contemporanea-2/2026/12/franco-vaccari-installazione-modena-monumento",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Dopo 56 anni torna a Modena un’installazione di Franco Vaccari (che fa riflettere su monumenti e arte pubblica)",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "56年後、モデーナにフランコ・ヴァカリのインストールが戻ってくる(記念碑や公共芸術を反映する)",
+        "summary": ""
+      }
+    },
+    {
+      "id": "b8ff06188ed6caa6c4e27272",
+      "date": "2026-12-24T11:54:20+00:00",
+      "url": "https://cinecittanews.it/buon-natale-dalla-redazione-di-cinecittanews",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Buon Natale dalla redazione di CinecittàNews",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "クリスマスおめでとう、映画編集",
+        "summary": ""
+      }
+    },
+    {
+      "id": "9fe78dfbb9f4f1ea87b550c0",
+      "date": "2026-12-24T11:25:58+00:00",
+      "url": "https://www.vogue.it/article/come-truccare-le-labbra-dopo-i-50-anni-consigli-make-up-artist",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Come truccare le labbra dopo i 50 anni: 3 astuzie per averle piene e idratate",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "50歳以降の唇をマッサージする方法:それらを満たし、水分化するための3つのアドバイス",
+        "summary": ""
+      }
+    },
+    {
+      "id": "ca5f5f4f2175cc69165b40cc",
+      "date": "2026-12-24T10:44:44+00:00",
+      "url": "https://cinecittanews.it/capri-hollywood-celebra-il-cinema-internazionale-e-i-giovani-talenti",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Capri, Hollywood celebra il cinema internazionale e i giovani talenti",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "カプリ、ハリウッドは国際映画と若い才能を祝う",
+        "summary": ""
+      }
+    },
+    {
+      "id": "fc369acbc600f2092c82e94e",
+      "date": "2026-12-24T10:25:36+00:00",
+      "url": "https://cinecittanews.it/follemente-capitolo-ii-le-immagini-dal-set",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "‘FolleMente – Capitolo II’, le immagini dal set",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "『FolleMente - Chapter II』の画像一覧",
+        "summary": ""
+      }
+    },
+    {
+      "id": "b6b9f1b4ee86911ad9b43931",
+      "date": "2026-12-24T10:05:52+00:00",
+      "url": "https://cinecittanews.it/natale-al-cinema-con-miniero-milani-e-jumanji",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Natale al cinema con Miniero, Milani e Jumanji",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "クリスマス映画館、ミラノとジュマンジー",
+        "summary": ""
+      }
+    },
+    {
+      "id": "607b09bc31386699ed6e26be",
+      "date": "2026-12-24T09:00:08+00:00",
+      "url": "https://cinecittanews.it/cameron-crowe-uno-sfigato-di-successo",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Cameron Crowe, uno sfigato di successo",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "キャメロン・クロウ「成功した選手」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "78c52a1a4ba3f471e48acd7a",
+      "date": "2026-12-24T06:00:00+00:00",
+      "url": "https://www.vogue.it/article/regency-core-y2k-estetica-delle-ragazze-nel-2026",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "L'estetica delle ragazze nel 2026, tra regency core e Y2K. I mondi che hanno ispirato le fughe estetiche della gen z",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "女の子の美しさは2026年、レゲンシーコアとY2Kの間で。",
+        "summary": ""
+      }
+    },
+    {
       "id": "5d9f0b9e7b89cdf06f74a859",
       "date": "2026-12-24T05:30:00+00:00",
       "url": "https://www.vogue.it/article/ienki-ienki-storia-brand-piumini",
