@@ -1,6 +1,551 @@
 {
   "articles": [
     {
+      "id": "2261b2d8b7df81e82b08b8a1",
+      "date": "2026-12-26T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/migliori-film-capodanno-da-vedere",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "24 film sul Capodanno da vedere per festeggiare comodamente sul divano di casa",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ホームソファーで快適に過ごすために見る24の新年映画",
+        "summary": ""
+      }
+    },
+    {
+      "id": "72c5f4821452516d1c536276",
+      "date": "2026-12-26T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/black-and-white-ball-truman-capote-60-anni",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Il Black and White Ball di Truman Capote: 60 anni dal ballo del secolo",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "トルーマン・キャポテのブラック&ホワイトボール(60年)",
+        "summary": ""
+      }
+    },
+    {
+      "id": "f56014c1f385c87a978b30ff",
+      "date": "2026-12-26T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/cervello-umano-intelligenza-artificiale-saremo-ancora-capaci-di-ragionare-da-soli",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Cervello e intelligenza artificiale: in futuro saremo meno capaci di pensare da soli?",
+        "summary": ""
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "脳と人工知能:将来、私たちは単独で考える能力が少なくなりますか?",
+        "summary": ""
+      }
+    },
+    {
+      "id": "de6bfa7f5f347b6bb74ef6f3",
+      "date": "2026-12-26T05:00:00+00:00",
+      "url": "https://www.vogue.it/article/elizaveta-porodina-intervista-libro-found-dreams-fotografia",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Elizaveta Porodina ci racconta di cosa sono fatti i sogni col suo nuovo libro Found Dreams",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "エリザベタ・ポロディーナは、彼女の新しい本「夢を見つけた」で夢が何であるかを教えてくれます。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "8988aaf9bc62555c316bed60",
+      "date": "2026-12-26T04:53:00+00:00",
+      "url": "https://www.rainews.it/maratona/2026/12/allarme-missilistico-ed-esplosioni-a-kiev-poco-dopo-la-fine-della-tregua-aabd013b-295e-4b09-8ebb-155350b13a3a.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Seconda ondata di attacchi missilistici su Kiev",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "キエフへのミサイル攻撃の第二波",
+        "summary": ""
+      }
+    },
+    {
+      "id": "84b635e221ba35a833bd1869",
+      "date": "2026-12-26T04:52:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/offensiva-russa-dopo-la-tregua-colpita-kiev-lesplosione-del-missile-video-1e068b6e-2086-40ca-ade0-d2e3106eac4e.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Offensiva russa dopo la tregua: colpita Kiev, l'esplosione del missile",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ロシアの攻撃:キエフに衝突、ミサイル爆発",
+        "summary": ""
+      }
+    },
+    {
+      "id": "05cc3d1ad3959edb167241ac",
+      "date": "2026-12-26T04:44:04+00:00",
+      "url": "https://www.rainews.it/rubriche/ar/video/2026/12/AR-del-26122026-1741ea3c-43a1-466a-9bc6-8e451951f8f3.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "AR del 26/12/2026",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "12月26日 / 2026",
+        "summary": ""
+      }
+    },
+    {
+      "id": "b1faeb42398059674adea38a",
+      "date": "2026-12-26T01:39:00+00:00",
+      "url": "https://www.rainews.it/maratona/2026/12/israele-fissa-al-15-aprile-la-scadenza-per-il-disarmo-di-hamas-1197d53d-7f5f-4558-ae45-e318caa33a49.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Channel 13: Israele fissa al 15 aprile la scadenza per il disarmo di Hamas",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "チャンネル13:イスラエルは4月15日にハマスの解体の期限を定める。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "0a6461923e23c9404005efa9",
+      "date": "2026-12-26T01:00:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/26/news/funghetti_magici_depressione_psilocibina_fda_usa-425826114",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Funghetti magici contro la depressione: nel 2027 negli Usa il primo allucinogeno per fini medici",
+        "summary": "La psilocibina, il principio attivo dei funghi, ha ottenuto una corsia preferenziale per l’approvazione dell’Fda.",
+        "detail": "La psilocibina, il principio attivo dei funghi, ha ottenuto una corsia preferenziale per l’approvazione dell’Fda. Sarà seguita da ecstasy e Lsd. Ma le sostanze resteranno illegali al di fuori degli scopi terapeutici"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "2027年 米国初の医療用アルクシノゲン",
+        "summary": "真菌の活性成分であるピシロシビンは、FDAの承認に優先順位を獲得しました。",
+        "detail": "真菌の活性成分であるpsilocibineはFDAの承認に優先順位を獲得しましたが、エクスタシーとLsdによって続きます。"
+      }
+    },
+    {
+      "id": "6c846ec1cd7e6fa0b2d479d5",
+      "date": "2026-12-25T23:36:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/le-previsioni-del-tempo-per-sabato-26-dicembre-bd0895e9-e79e-4fd2-b841-fb5acb86540b.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Le previsioni del tempo per sabato 26 dicembre",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "12月26日 土曜日の天気予報",
+        "summary": ""
+      }
+    },
+    {
+      "id": "82f7c7cb5442de6a79240734",
+      "date": "2026-12-26T00:05:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2026/12/26/news/libri_corsi_progetti_e_crociere_da_cracco_a_bottura_quando_lo_chef_va_in_corsia-425825968",
+      "source": "la Repubblica",
+      "category": "travel",
+      "it": {
+        "title": "Libri, corsi, progetti e crociere: da Cracco a Bottura, quando lo chef va in corsia",
+        "summary": "Ricette gourmet e non solo: così l’alta cucina si è alleata con la medicina.",
+        "detail": "Ricette gourmet e non solo: così l’alta cucina si è alleata con la medicina. L’esempio di Tortellante, a Modena"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "書籍、コース、プロジェクト、クロス:クラッコからボチュラまで、コーヒーがコースへ行くとき",
+        "summary": "レシピだけでなく、高級料理は医学と結びついています。",
+        "detail": "ガーメットのレシピだけでなく、高級料理が医学と結びついたので、モデナにあるTortellanteの例"
+      }
+    },
+    {
+      "id": "e2eee4d68f56e7783f017052",
+      "date": "2026-12-25T22:51:07+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/incidente-stradale-nell-astigiano-gravissimo-un-bimbo-di-4-anni-608085f1-5653-4a47-8aa8-9f16edb4e393.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Incidente stradale nell'Astigiano, gravissimo un bimbo di 4 anni",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "北海道で交通事故、4歳児が重傷",
+        "summary": ""
+      }
+    },
+    {
+      "id": "d51a5fb08111d67adace3309",
+      "date": "2026-12-25T23:10:55+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/25/news/cede_il_ghiaccio_del_lago_st_moritz_diversi_italiani_feriti-425826138",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Cede il ghiaccio del lago St. Moritz, diversi italiani feriti",
+        "summary": "Una decina di persone coinvolte.",
+        "detail": "Una decina di persone coinvolte. L’episodio dovuto anche alle temperature sopra allo zero. Il Comune aveva avvertito di evitare il luogo"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "サン・モリッツ湖の氷が降り、イタリア人が負傷",
+        "summary": "関与する数十人。",
+        "detail": "何十人もの人々が関与している。この事件は、ゼロの温度を超えるためにも起こりました.市町村は避けることを警告しました"
+      }
+    },
+    {
+      "id": "2b489680b1003a0bb94b38fa",
+      "date": "2026-12-25T22:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/2026/12/mina-spazio-indipendente-milano",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Storia di MINA, lo spazio di Milano dedicato all’arte, alla fotografia e alle idee indipendenti",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ミラノの歴史は、独立した芸術、写真、アイデアに捧げられた空間です。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "4ac3087856fdadbd8a040f34",
+      "date": "2026-12-25T18:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/2026/12/monet-van-gogh-palazzo-diamanti-mostra",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "La mostra di Ferrara che racconta il passaggio dalla pittura di paesaggio all’astrattismo tra Monet, Van Gogh e Kandinsky",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "フェララの展覧会は、景観絵画からモネト、ヴァン・ゴッホ、カンディンスキーの間のアストラティズムへの移行を語ります。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "52477666657e6d17c03af9b7",
+      "date": "2026-12-25T18:49:58+01:00",
+      "url": "https://bologna.repubblica.it/cronaca/2026/12/25/news/zuppi_messa_natale_morti_mare_cuba_gaza_pace-425825370",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Zuppi: “I morti in mare non sono nemici, guai a offenderli con l’indifferenza”",
+        "summary": "L’arcivescovo ha celebrato la notte di Natale in cattedrale e in stazione, dove ha preso parola Claudio Imprudente: “Il diverso non è un errore, lo insegna la mia storia”.",
+        "detail": "L’arcivescovo ha celebrato la notte di Natale in cattedrale e in stazione, dove ha preso parola Claudio Imprudente: “Il diverso non è un errore, lo insegna la mia storia”. Monito contro la guerra: “Si allunghi la tregua in Ucraina, si arrivi alla pace”. Colletta per Cuba e Gaza"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "「海で死んだ人は敵ではない、無関心で彼らを傷つけるのは困難だ」",
+        "summary": "主教はカトリックと駅でクリスマスの夜を祝い、そこでクラウド・インプラデントの言葉を取った、「異なることは間違いではない、私の歴史が教えてくれる」。",
+        "detail": "主教はカトリックと駅でクリスマスの夜を祝い、「異なることは間違いではない、私の歴史が教えてくれる」という言葉を取ったクラウド・インプルデント。"
+      }
+    },
+    {
+      "id": "749f0ac522310948681c826b",
+      "date": "2026-12-25T18:08:06+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/25/news/sardegna_morta_donna_ospedale_ferite_traumi_sulcis-425825912",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Sardegna, morta una donna arrivata in ospedale con ferite e traumi. Interrogato un uomo",
+        "summary": "Silvia Congia, 37 anni, era madre di una bimba di 7 anni.",
+        "detail": "Silvia Congia, 37 anni, era madre di una bimba di 7 anni. Viveva a Buggerru, nel Sulcis"
+      },
+      "tags": [
+        "Sardegna",
+        "サルデーニャ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "サルダニアで死亡した女性が怪我とトラウマで病院に到着",
+        "summary": "37歳のシルヴィア・コンギアは、7歳の子どもの母親でした。",
+        "detail": "シルヴィア・コンギア(37歳)は、7歳の少女の母であった。"
+      }
+    },
+    {
+      "id": "fafc4da96498f7bab3dd729d",
+      "date": "2026-12-25T18:07:23+01:00",
+      "url": "https://torino.repubblica.it/cronaca/2026/12/25/news/cervino-alpinista-bloccato-cresta-leone-425825445",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Cervino, salvato l’alpinista bloccato a 3.700 metri: “Non avrebbe resistito a un’altra notte”",
+        "summary": "Il vento forte aveva impedito per ore l’intervento degli elicotteri.",
+        "detail": "Il vento forte aveva impedito per ore l’intervento degli elicotteri. I soccorritori italiani e svizzeri lo hanno raggiunto via terra e recuperato con il gancio baricentrico. Trasportato ad Aosta per accertamenti"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "3700メートル離れた登山者を救出したセルヴィン「もう一晩は耐えられなかった」",
+        "summary": "強い風がヘリコプターの動きを何時間も妨げた。",
+        "detail": "イタリアとスイスの救助隊が地上から彼に到達し、バリセントガンジで回復した。"
+      }
+    },
+    {
+      "id": "83d7e4064bd64eefe369a94c",
+      "date": "2026-12-25T17:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/2026/12/intervista-ai-fondatori-di-arsonars",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "ARSONARS, il sonar che scandaglia i giovani talenti creativi. Intervista ai fondatori",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ARSONARS、若いクリエイティブな才能をスキャンダルするソナール。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "8ae87e6a9ed6b7e965aadfa0",
+      "date": "2026-12-25T17:40:35+01:00",
+      "url": "https://www.repubblica.it/spettacoli/musica/2026/12/25/news/last_christmas_dei_wham_batte_il_record_per_la_terza_volta_numero_uno_a_natale_nel_regno_unito-425825767",
+      "source": "la Repubblica",
+      "category": "cinema",
+      "it": {
+        "title": "“Last Christmas” dei Wham! fa il record: per la terza volta canzone di Natale n.1 nel Regno Unito",
+        "summary": "Il primato apparteneva ai Queen, che avevano piazzato il colpo nel 1975 e poi nel 1991, sulla scia emotiva della morte di Freddie Mercury.",
+        "detail": "Il primato apparteneva ai Queen, che avevano piazzato il colpo nel 1975 e poi nel 1991, sulla scia emotiva della morte di Freddie Mercury. E così, nel decennale della sua scomparsa, George Michael viene consegnato alla storia della musica britannica dalla sua canzone “maledetta”"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "Wham!の「Last Christmas」は、イギリスで3度目のクリスマス・ナンバー1曲。",
+        "summary": "クイーンは1975年、そしてその後1991年にフレディ・メルキュリーの死の感情的なシーンに衝撃を与えた。",
+        "detail": "クイーンは1975年、そしてその後1991年にフレディ・メルキュリーの死のエキサイティングなシーンに衝撃を与えたが、彼の行方不明の10年間でジョージ・マイケルは彼の歌「悪魔」からイギリスの音楽史に引き渡される。"
+      }
+    },
+    {
+      "id": "b3a2a172e7976b35e7c17f9b",
+      "date": "2026-12-25T16:32:07+01:00",
+      "url": "https://www.repubblica.it/spettacoli/cinema/2026/12/25/news/scott_e_alison_eastwood_ricordano_papa_clint_sui_social_e_ringraziano_sentiamo_il_vostro_affetto-425825689",
+      "source": "la Repubblica",
+      "category": "cinema",
+      "it": {
+        "title": "Scott e Alison Eastwood ricordano papà Clint sui social e ringraziano: “Sentiamo il vostro affetto”",
+        "summary": "Il figlio pubblica una foto in cui è bambino sulle spalle del padre, Alison ricorda l’amore del grande attore e regista per gli animali e la natura. “Un fiero protettore dei…",
+        "detail": "Il figlio pubblica una foto in cui è bambino sulle spalle del padre, Alison ricorda l’amore del grande attore e regista per gli animali e la natura. “Un fiero protettore dei vulnerabili e di chi non ha voce”"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "スコットとアリソン・イーストウッドは、ソーシャルメディアでクリントの父親を思い出し、「私たちはあなたの愛情を感じます」と感謝します。",
+        "summary": "息子は父親の背中に子供がいる写真を公開し、アリソンは偉大な俳優と動物や自然のための監督の愛を思い出します。",
+        "detail": "息子は父親の背中に子供がいる写真を公開し、アリソンは偉大な俳優と動物や自然への監督の愛情を思い出します。"
+      }
+    },
+    {
+      "id": "324521d95cdb9aeb3ae483ce",
+      "date": "2026-12-25T15:00:00+00:00",
+      "url": "https://www.artribune.com/arte-contemporanea-2/2026/12/fausta-squatriti-milano-mostra",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Come Fausta Squatriti faceva dialogare Buster Keaton, geometria e arte. La mostra a Milano",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ",
+        "lavoro"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ファウスタ・スカトリティがバスター・キアトン、地質学と芸術を対話する方法。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "eac252f9bbd9aa5b1c55ed53",
+      "date": "2026-12-25T15:54:30+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/25/news/delitti_veleno_carlo_nigrisoli_uccise_moglie_curaro_amante-425825596",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Il caso Nigrisoli: il dottore che uccise la moglie con il curaro sognando un nuovo matrimonio",
+        "summary": "Delitti al veleno, puntata 4.",
+        "detail": "Delitti al veleno, puntata 4. Il medico bolognese Carlo Nigrisoli fu condannato per aver tolto la vita a Ombretta Galeffi con delle iniezioni alla sincurarina il 14 marzo 1963. Una vicenda che fece scalpore"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ナイグリソリ事件:妻とカラオケを殺害した医師が新しい結婚を夢見る",
+        "summary": "毒殺事件、第4話"
+      }
+    },
+    {
+      "id": "942675f2d7f5ace87af2611a",
+      "date": "2026-12-25T15:33:58+01:00",
+      "url": "https://www.repubblica.it/spettacoli/cinema/2026/12/25/news/riccardo_pizzuti_morto_cattivo_bud_spencer_terence_hill_lo_chiamavano_trinita-425825425",
+      "source": "la Repubblica",
+      "category": "cinema",
+      "it": {
+        "title": "Riccardo Pizzuti, addio al “cattivo” dei film di Bud Spencer e Terence Hill",
+        "summary": "Attore, grandissimo stuntman, si è spento in Francia a 91 anni.",
+        "detail": "Attore, grandissimo stuntman, si è spento in Francia a 91 anni. In quasi 90 film ha dato volto ai pistoleri e agli scagnozzi delle celebri commedie d’azione. Sempre temibili “villain”"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "リカルド・ピズチ「バッド・スペンサーとテレンシュ・ヒルの映画に別れを告げる」",
+        "summary": "偉大なスタントマン、俳優は91歳でフランスに亡くなった。",
+        "detail": "アーティスト、非常に偉大なスタンタマンは91歳でフランスで出演しました ほぼ90の映画では、有名なアクションコメディのピストルやスキャンダルに顔を向けました いつも恐ろしい「ヴィライン」"
+      }
+    },
+    {
+      "id": "6fb75dbf4f302b7235806438",
+      "date": "2026-12-25T14:29:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/gucci-il-caso-della-borsa-marmont-che-costa-2000-euro-fatta-con-40-di-pelle-finisce-allantitrust-d3818f4a-0413-4ae1-a6f6-e863f8342bb4.html",
+      "source": "RaiNews",
+      "category": "style",
+      "it": {
+        "title": "Gucci, il caso della borsa Marmont che costa 2000 euro fatta con 40 di pelle, finisce all’Antitrust",
+        "summary": ""
+      },
+      "tags": [
+        "Firenze",
+        "フィレンツェ",
+        "Gucci"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "マルモントの財布は、40皮で作られた2000ユーロを費やし、アンティトロストに終わる。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "88220ab3f89b7dd9f325000a",
+      "date": "2026-12-25T15:00:00+01:00",
+      "url": "https://www.repubblica.it/spettacoli/musica/2026/12/25/news/tricarico_la_parolaccia_non_fa_piu_scandalo_si_dice_di_tutto_e_cosi_non_si_dice_piu_niente-425825580",
+      "source": "la Repubblica",
+      "category": "cinema",
+      "it": {
+        "title": "Tricarico: “La parolaccia non fa più scandalo: si dice di tutto e così non si dice più niente”",
+        "summary": "Il cantautore milanese torna con “Immensamente”: “Ho fatto il padre, non si può essere una rockstar e un papà presente allo stesso tempo”"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "トリカリコ「スローガンはもはやスキャンダルを起こさない:すべてを語り、何も言わない」",
+        "summary": "ミラノの歌手は「私は父親を作った、あなたはロックスターとパパが同時に存在することはできません」"
+      }
+    },
+    {
+      "id": "df25582e682bbbf1965382f5",
+      "date": "2026-12-25T12:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/2026/12/vogelsbergstrasse-archivio-digitale-chiavetta-usb",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Ci sono degli artisti che si passano chiavette USB di città in città per costruire un archivio condiviso",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "アーティストが都市から都市にUSBキーを移動して共有アーカイブを作成する",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1dbb23059371189ff254e097",
+      "date": "2026-12-25T10:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/2026/12/nasce-spazzi-archivio-digitale-sud-italia-produzioni-culturali",
+      "source": "Artribune",
+      "category": "cinema",
+      "it": {
+        "title": "Quattro creativi mappano dimore, masserie e fabbriche del Sud Italia e le trasformano in location per cinema e foto",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "4人のクリエイティブが南イタリアの住宅、マッサージ、工場を地図化し、映画や写真のための場所に変える。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "06fc5d01af4c0597196e2c8c",
+      "date": "2026-12-25T09:00:00+00:00",
+      "url": "https://www.artribune.com/arte-contemporanea-2/2026/12/disobedience-archive-marco-scotini-intervista",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Cosa farà l’archivio che da vent’anni porta le proteste di piazza nei musei? Intervista a Marco Scotini",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "20年間、博物館で広場デモを起こしてきたアーカイブはどうするだろうか? マルコ・スコティーニのインタビュー",
+        "summary": ""
+      }
+    },
+    {
+      "id": "28eaf336a19ed6c25127763a",
+      "date": "2026-12-25T06:00:00+00:00",
+      "url": "https://www.vogue.it/article/le-feste-piu-belle-dei-film-scene",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Le feste più belle dei film: da Eyes Wide Shut a Il grande Gatsby",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "映画「Eyes Wide Shut」から「The Great Gatsby」へ",
+        "summary": ""
+      }
+    },
+    {
       "id": "e7bebc8f82e515ae27adb6ca",
       "date": "2026-12-25T05:30:00+00:00",
       "url": "https://www.vogue.it/article/psicologia-della-neve-perche-ci-rende-felici",
