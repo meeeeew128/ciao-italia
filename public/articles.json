@@ -1,6 +1,549 @@
 {
   "articles": [
     {
+      "id": "e1c9aff324d4cc2eb8467c5e",
+      "date": "2026-12-27T05:30:00+00:00",
+      "url": "https://www.vogue.it/moda/article/timothee-chalamet-stile-look",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Timothée Chalamet, che oggi compie 31 anni, è l'icona swag che infrange ogni tabù della moda",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "現在31歳のティモテイ・チャラメットは、ファッションのタブーを破るスワグアイコンです。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "b4250d8d30d43acd296f8fa4",
+      "date": "2026-12-27T05:30:00+00:00",
+      "url": "https://www.vogue.it/gallery/spa-futuro-longevita-indirizzi-da-provare",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "La SPA del futuro? Dimenticate i massaggi rilassanti, ora si va per vivere meglio (e più a lungo): ecco gli indirizzi da provare",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "将来のSPA? リラックスマッサージを忘れ、今はより良い生活(そしてより長く):ここで試すべきアドレス",
+        "summary": ""
+      }
+    },
+    {
+      "id": "43082c2978590f88e18b71f4",
+      "date": "2026-12-27T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/silenzio-punitivo-dopo-litigio-come-riconoscerlo-e-reagire",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Silenzio punitivo: come funziona e come reagire alla manipolazione emotiva",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "刑罰沈黙:それがどのように機能し、感情的な操作に対応する方法",
+        "summary": ""
+      }
+    },
+    {
+      "id": "b2eca4654b0d2babe0da9b2a",
+      "date": "2026-12-27T05:11:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/marlene-dietrich-125-anni-fa-nasceva-la-diva-che-disse-no-a-hitler-4286d728-d5f0-4c41-af67-4a2ebe06a425.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Marlene Dietrich, 125 anni fa nasceva la diva che disse no a Hitler",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "マルレーン・ディトリヒは125年前、ヒトラーに「ノー」と言ったデヴァを生み出した。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "9bdaa593f7f6db3723298b6c",
+      "date": "2026-12-27T05:00:00+00:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/27/news/giovani_boomer_michele_serra_protagonisti_2027-425816177",
+      "source": "la Repubblica",
+      "category": "news",
+      "it": {
+        "title": "I giovani visti da un boomer: perché dobbiamo ascoltarli davvero",
+        "summary": "“Bisogna che noi anziani cominciamo a domandarci come rendere più decente, e anche più interessante, la convivenza con le nuove generazioni.",
+        "detail": "“Bisogna che noi anziani cominciamo a domandarci come rendere più decente, e anche più interessante, la convivenza con le nuove generazioni. La via diretta per farlo è chiedere a loro chi sono e cosa vogliono e non affrettarci a dire come vorremmo che fossero”"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ブーメアで見た若者:なぜ私たちは本当に彼らに耳を傾けなければならないのか",
+        "summary": "「私たち高齢者は、どのようにして新しい世代との共存をより適切かつさらに興味深いものにするかを考え始めなければなりません。",
+        "detail": "「私たち高齢者は、新しい世代との共存をどのようにより適切かつさらに興味深いものにするかを考え始めなければなりません。それを行うための直接的な方法は、彼らが誰であり、何を望んでいるのかを尋ねることです。"
+      }
+    },
+    {
+      "id": "1df47b079ae38ce67068f41b",
+      "date": "2026-12-27T04:47:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/le-previsioni-del-tempo-per-domenica-27-dicembre-bc1b0350-bd92-452d-8b49-5ccc948d12e0.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Le previsioni del tempo per domenica 27 dicembre",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "12月27日 日曜日の天気予報",
+        "summary": ""
+      }
+    },
+    {
+      "id": "f2947c96c48cb7a079c4f626",
+      "date": "2026-12-27T04:46:00+00:00",
+      "url": "https://www.rainews.it/photogallery/2026/12/fotorassegna-stampa-le-prime-pagine-dei-quotidiani-di-domenica-27-dicembre-9d4d96e6-d2d8-4ef2-8eff-e339f570ae49.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Fotorassegna stampa, le prime pagine dei quotidiani di domenica 27 dicembre",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "12月27日 日曜日の新聞の記事一覧",
+        "summary": ""
+      }
+    },
+    {
+      "id": "fe2a8f593a2c19ca8bb15fdc",
+      "date": "2026-12-27T04:44:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/torna-il-sereno-sullitalia-neve-e-sole-fino-a-capodanno-725c26e6-429f-49b8-93cb-51709b8ccf6d.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Torna il sereno sull'Italia, neve e sole fino a Capodanno",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "イタリア、雪と太陽が新年まで。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "e5803f2bd17e3df580697a77",
+      "date": "2026-12-27T04:00:00+00:00",
+      "url": "https://www.repubblica.it/spettacoli/people/2026/12/27/news/milena_vukotic_io_la_pina_sulla_cover_di_playboy_la_vita_me_la_sono_goduta_per_davvero-425827221",
+      "source": "la Repubblica",
+      "category": "cinema",
+      "it": {
+        "title": "Milena Vukotic: “Io, la Pina sulla cover di Playboy, la vita me la sono goduta per davvero”",
+        "summary": "L’infanzia, la danza, i film, i registi e gli incontri nei ricordi dell’attrice, 91 anni, testimone del Novecento ma anche “eterna bambina, e non per calcolo”. “Villaggio mi disse:…",
+        "detail": "L’infanzia, la danza, i film, i registi e gli incontri nei ricordi dell’attrice, 91 anni, testimone del Novecento ma anche “eterna bambina, e non per calcolo”. “Villaggio mi disse: siamo tutti maschere. Aveva ragione, vita e cinema si confondono”. “Quando lo incontrai Fellini…"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ミレーナ・ヴォコティック「私は、プレイボーイのカバー上のピナで、人生を本当に楽しみました」",
+        "summary": "幼少期、ダンス、映画、監督や出会いは91歳の女優の思い出で、19世紀の目撃者でも「永遠の少女であり、計算ではなく」です。",
+        "detail": "幼少期、ダンス、映画、監督と出会いは女優の思い出で、91歳、19世紀の証人ですが、「永遠の少女ではなく計算」です。"
+      }
+    },
+    {
+      "id": "5774e47ef200e4fbf7af0e58",
+      "date": "2026-12-27T02:24:04+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/27/news/incidente_nautico_in_laguna_a_venezia_muore_un_trentenne-425827794",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Incidente nautico in laguna a Venezia, muore un trentenne",
+        "summary": "I sommozzatori dei pompieri hanno svolto perlustrazioni e ricerche nelle acque gelide nelle vicinanze del Ponte della Libertà per accertare che non ci fossero altre persone coinvolte"
+      },
+      "tags": [
+        "Venezia",
+        "ヴェネツィア"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ヴェネツィアの湖で水道事故、30人死亡",
+        "summary": "消防団は、自由の橋の近くの冷たい水域で検査や調査を行い、他の人々が関与していないことを確認した。"
+      }
+    },
+    {
+      "id": "5dc06c0da48f358a214c6e9a",
+      "date": "2026-12-27T01:00:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/27/news/gucci_caso_borse_de_meo_bellettini-425827553",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "“Consumatori fregati”, il caso delle borse che imbarazza Gucci",
+        "summary": "Dopo l’ad di Kering de Meo che ha definito depressi i dipendenti è bufera per le frasi di Bellettini relative alla gestione precedente"
+      },
+      "tags": [
+        "Gucci"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "「ゴールデンウィーク」は、Gucciを恥ずかしがるポケットのケース。",
+        "summary": "Kering de Meoのアドの後、従業員は前回の管理に関連するBellettiniのフレーズに不満を抱いています。"
+      }
+    },
+    {
+      "id": "09122c70bba9396f25171c81",
+      "date": "2026-12-27T01:00:00+01:00",
+      "url": "https://www.repubblica.it/economia/2026/12/27/news/cyberattacchi_hacker_ia-425827724",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Cyberattacchi nell’era dell’IA: “Nel nuovo anno andrà peggio”",
+        "summary": "Tra luglio e novembre gli assalti informatici assistiti dall’intelligenza artificiale si sono moltiplicati per 91.",
+        "detail": "Tra luglio e novembre gli assalti informatici assistiti dall’intelligenza artificiale si sono moltiplicati per 91. Zanero, docente al Politecnico di Milano, avverte: “A rischio anche treni, aerei e ospedali”. Truffa della voce clonata: gli esperti consigliano una parola in..."
+      },
+      "tags": [
+        "Milano",
+        "ミラノ",
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "IT時代のサイバー攻撃「新年は悪化する」",
+        "summary": "7月から11月の間、人工知能によるコンピュータ攻撃は91倍に増加した。",
+        "detail": "7月から11月にかけて、人工知能が支援するコンピュータ攻撃は91.ミラノのポリテクニコの教師であるZaneroは、「電車や航空機や病院も危険にさらされている」と警告しています。"
+      }
+    },
+    {
+      "id": "359d00112917b89ce00c0968",
+      "date": "2026-12-27T01:00:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/27/news/archivio_degli_007_il_segreto_di_stato_puo_bloccare_l_inchiesta-425827669",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Archivio degli 007, il segreto di Stato può bloccare l’inchiesta",
+        "summary": "Centinaia di migliaia di file su almeno 500 banchieri, imprenditori, finanzieri.",
+        "detail": "Centinaia di migliaia di file su almeno 500 banchieri, imprenditori, finanzieri. Per le autorizzazioni dovrà decidere Palazzo Chigi"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "007の秘密が捜査を阻止",
+        "summary": "少なくとも500人の銀行家、起業家、金融家の数十万のファイル。"
+      }
+    },
+    {
+      "id": "552b08894b25ee8fb450dc48",
+      "date": "2026-12-27T00:01:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/27/news/previsioni_meteo_fine_anno_con_una_nuova_perturbazione_piogge_sul_tirreno_e_neve_sulle_alpi-425827704",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Previsioni meteo, fine anno con una nuova perturbazione: piogge sul Tirreno e neve sulle Alpi",
+        "summary": "Da martedì sull’arco alpino sono attese nevicate oltre gli ottocento metri"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "天気予報、年末に新たな混乱:ティレノの雨とアルプスの雪",
+        "summary": "火曜日から、8メートル以上の雪が予想される。"
+      }
+    },
+    {
+      "id": "45ce1f77e371dae53224bbe1",
+      "date": "2026-12-26T22:00:00+00:00",
+      "url": "https://www.artribune.com/professioni-e-professionisti/mercato/2026/12/fenomeni-piu-importanti-mercato-arte-2026-best-of",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "I 6 fatti e fenomeni più importanti del mercato dell’arte nel 2026",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "2026年の芸術市場で最も重要な6つの事実と現象",
+        "summary": ""
+      }
+    },
+    {
+      "id": "97d8caaca138b29ee575bd0f",
+      "date": "2026-12-26T19:52:56+00:00",
+      "url": "https://www.gamberorosso.it/notizie/attualita/e-morto-antonello-pilloni",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "È morto Antonello Pilloni, l’uomo che ha rivoluzionato la cooperazione del vino in Sardegna",
+        "summary": ""
+      },
+      "tags": [
+        "Sardegna",
+        "サルデーニャ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "アントネロ・ピローニ(Antonello Pilloni)は、サルディーナのワイン協力を革命させた。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "cca33b8007359680ef5364b2",
+      "date": "2026-12-26T19:30:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/sam-altman-ed-i-padroni-dellai-costruiscono-bunker-contro-la-rivolta-delle-macchine-58521dd3-ce4d-484f-97cc-e048aa6f7192.html",
+      "source": "RaiNews",
+      "category": "tech",
+      "it": {
+        "title": "Sam Altman ed i padroni dell'IA costruiscono bunker contro la rivolta delle macchine",
+        "summary": ""
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "サム・アルトマンとAIのマスターが機械反乱にバンカーを建設",
+        "summary": ""
+      }
+    },
+    {
+      "id": "ebd7de1c3cfa848c3c1dae9e",
+      "date": "2026-12-26T18:14:47+00:00",
+      "url": "https://www.gamberorosso.it/notizie/attualita/e-morto-pierangelo-boatti",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Oltrepò Pavese in lutto: è morto Pierangelo Boatti, anima di Monsupello",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ポルトペオ・パヴェス:死去したPierangelo Boatti、モンソペロの魂",
+        "summary": ""
+      }
+    },
+    {
+      "id": "8897d686f3b194655e5b2f0d",
+      "date": "2026-12-26T19:07:06+01:00",
+      "url": "https://genova.repubblica.it/cronaca/2026/12/26/news/fatiha_el_haouzi_la_22enne_uccisa_a_pescara_dal_padre_e__ossessivo_mi_controlla_di_continuo-425826436",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Duplice femminicidio, la 22enne Fatiha El Haouzi uccisa dal padre con più di dieci coltellate",
+        "summary": "Il Gip del Tribunale di Pescara ha convalidato il fermo e disposto la custodia cautelare in carcere per Mohamed El Haouzi.",
+        "detail": "Il Gip del Tribunale di Pescara ha convalidato il fermo e disposto la custodia cautelare in carcere per Mohamed El Haouzi. La figlia e la moglie colpite a morte con lo stesso coltello"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "22歳のファティア・エル・ハウジが父親によって殺害された。",
+        "summary": "ペスカラ裁判所のギップは逮捕を承認し、モハメド・エル・ハウジの刑務所での監禁を確立した。",
+        "detail": "ペスカラ裁判所のギップは逮捕を承認し、モハメド・エル・ハウジに対する刑務所監禁を準備しました。"
+      }
+    },
+    {
+      "id": "c37ff93609b1793d90b50d77",
+      "date": "2026-12-26T18:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/2026/12/picabia-dada-mostra-milano",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Francis Picabia e il movimento Dada: la storia dietro la mostra di Milano",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "フランシス・ピカビアとダダ運動:ミラノ展の背後の歴史",
+        "summary": ""
+      }
+    },
+    {
+      "id": "f0963042146fb3cbd69bad36",
+      "date": "2026-12-26T18:57:11+01:00",
+      "url": "https://www.repubblica.it/spettacoli/cinema/2026/12/26/news/claudio_bisio_alessandro_siani_bentornati_al_sud_film_natale-425827154",
+      "source": "la Repubblica",
+      "category": "cinema",
+      "it": {
+        "title": "Bisio e Siani, i trionfatori di Natale: “Altro che Avengers, ci siamo svegliati ed eravamo Zalone”",
+        "summary": "“Bentornati al Sud” il 25 dicembre ha battuto tutti i concorrenti.",
+        "detail": "“Bentornati al Sud” il 25 dicembre ha battuto tutti i concorrenti. Qui i due mattatori del film commentano il risultato. E svelano la formula della comicità: “I nostri modelli? Dario Fo e Jerry Lewis”"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "クリスマスの勝利者であるビシオとシーアニは、「アベンジャーズ以外、私たちは目が覚め、ザロンだった」と語った。",
+        "summary": "12月25日(土)は、全ての競争相手を打ち負かした。",
+        "detail": "12月25日、『南に囲まれた』はすべての競争相手を打ち負かした。ここで映画の2人の殺人者が結果をコメントし、漫画の公式「私たちのモデル? ダリオ・フォーとジェリー・ルイス」を明らかにします。"
+      }
+    },
+    {
+      "id": "f41dca62e6acde6d7d8f5cb2",
+      "date": "2026-12-26T17:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/2026/12/giulia-napoleone-mostra-roma-2",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "La grammatica dei segni di Giulia Napoleone in mostra a Roma. L’intervista",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ジュリア・ナポレオンの記号の文法がローマで展示される。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "64479d37e46852d67d002f5f",
+      "date": "2026-12-26T17:51:52+01:00",
+      "url": "https://www.repubblica.it/spettacoli/cinema/2026/12/26/news/hilary_swank_terzo_figlio_addio_clint_eastwood-425826941",
+      "source": "la Repubblica",
+      "category": "cinema",
+      "it": {
+        "title": "A 52 anni Hilary Swank annuncia: “Di nuovo mamma”",
+        "summary": "L’attrice due volte Oscar, uno dei quali per “Million Dollar Baby” di Eastwood a cui due giorni fa ha dato l’addio, difende la sua terza maternità arrivata in età matura e replica…",
+        "detail": "L’attrice due volte Oscar, uno dei quali per “Million Dollar Baby” di Eastwood a cui due giorni fa ha dato l’addio, difende la sua terza maternità arrivata in età matura e replica alla critiche: “Forse è ora di adeguarsi ai tempi”. Ritratto di una signora di Hollywood lontana..."
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "52歳のヒラリー・スワンクが「再び母」を発表",
+        "summary": "イーストウッドの『ミリオン・ドル・ベイビー』で2日前に別れを告げたオスカー女優は、成熟した年齢に到達した3回目の母性を擁護する。",
+        "detail": "イーストウッドの『ミリオン・ドル・ベイビー』で2日前に別れを告げたオスカー女優は、成熟した3度目の母性を擁護し、「時間に適応する時が来るかもしれない」という批判に答えた。"
+      }
+    },
+    {
+      "id": "19adafaef5fcec0bc74a308c",
+      "date": "2026-12-26T16:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/nan-goldin-artista-11-opere-arte-urbana-inghilterra",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "La grande artista Nan Goldin trasforma i cartelloni pubblicitari di nove città britanniche in una galleria d’arte",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "偉大なアーティストのナン・ゴールディンが9つのイギリスの都市の広告ポスターを芸術ギャラリーに変える",
+        "summary": ""
+      }
+    },
+    {
+      "id": "78e0fe1309702efbb4d733d7",
+      "date": "2026-12-26T16:56:07+01:00",
+      "url": "https://www.repubblica.it/spettacoli/rubriche/multischermo/2026/12/26/news/john_e_yoko_one_to_one_docufilm_da_new_york_con_passione-425826936",
+      "source": "la Repubblica",
+      "category": "cinema",
+      "it": {
+        "title": "John e Yoko, da New York con passione",
+        "summary": "Multischermo / “One to One”, passato su Sky Arte e disponibile su Sky e Now, è una sontuosa rievocazione di mesi cruciali tra il 1971 e il 1973: i Beatles non ci sono né ci saranno più"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ジョンとヨコ、ニューヨークから熱心に",
+        "summary": "「One to One」は、スカイアートに移り、Sky&Nowで利用可能であり、1971年から1973年の間の重要な月々を終えて再現します:ビートルズは存在しなくなります。"
+      }
+    },
+    {
+      "id": "34b0ac7edbc32381629df16c",
+      "date": "2026-12-26T12:54:16+00:00",
+      "url": "https://www.vogue.it/article/feste-campagna-inglese-cotswolds-idee-da-cui-prendere-ispirazione",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Celebrare le feste nella campagna inglese: 5 idee da cui prendere ispirazione",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "イギリスのキャンペーンでパーティーを祝う:インスピレーションを得る5つのアイデア",
+        "summary": ""
+      }
+    },
+    {
+      "id": "15dc4670cb45408d7bd8f0c3",
+      "date": "2026-12-26T12:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/2026/12/case-pan-di-zenzero-competizioni-architetti",
+      "source": "Artribune",
+      "category": "design",
+      "it": {
+        "title": "L’insospettabile mondo delle architettura in pan di zenzero (fanno anche le gare)",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "アーキテクチャの目に見えない世界(レースも行う)",
+        "summary": ""
+      }
+    },
+    {
+      "id": "0e3661e1eae8398eb8da1d93",
+      "date": "2026-12-26T11:03:28+00:00",
+      "url": "https://www.vogue.it/article/best-of-2026-video-vogue-italia",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Il best of 2026 dei video di Vogue Italia: tra un risotto alla milanese con Alex Consani, un momento beauty con Irina Shayk e il dietro le quinte del matrimonio di Damiano David e Dove Cameron",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ヴォーグ・イタリアの2026ビデオのベスト:アレックス・コンサニとのミラノ出演、イリーナ・シャイクとの美しさの瞬間、ダミアーノ・デイヴィッドとドゥーブ・キャメロンとの結婚式の背景",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5ded893cbcc56f4031216672",
+      "date": "2026-12-26T10:00:00+00:00",
+      "url": "https://www.artribune.com/arti-performative/cinema/2026/12/the-other-bennet-sister-serie-tv-successo",
+      "source": "Artribune",
+      "category": "cinema",
+      "it": {
+        "title": "Perché piace così tanto la serie su Mary Bennet, la sorella meno interessante di Orgoglio e Pregiudizio?",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "なぜメアリー・ベネット(Mary Bennet)は、誇りと偏見の最も興味深い姉妹です。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "b416d4635ddd0eead9fe8fef",
+      "date": "2026-12-26T09:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/2026/12/yet-office-architettura",
+      "source": "Artribune",
+      "category": "design",
+      "it": {
+        "title": "Usare l’architettura per dare visibilità a luoghi dimenticati: la pratica di YET Office",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "忘れられた場所を視覚化するためのアーキテクチャを使用する:YET Officeの実践",
+        "summary": ""
+      }
+    },
+    {
       "id": "2261b2d8b7df81e82b08b8a1",
       "date": "2026-12-26T05:30:00+00:00",
       "url": "https://www.vogue.it/article/migliori-film-capodanno-da-vedere",
