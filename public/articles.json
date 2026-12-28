@@ -1,6 +1,564 @@
 {
   "articles": [
     {
+      "id": "c88be277a7b9fef83addbd10",
+      "date": "2026-12-28T05:55:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/donna-uccisa-in-casa-a-torino-santa-rita-marito-arrestato-per-femminicidio-3accbfc7-8939-4fc2-9744-3cd35e7ebe7d.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Donna uccisa in casa a Torino, marito arrestato per femminicidio: \"Non la sopportavo più\"",
+        "summary": ""
+      },
+      "tags": [
+        "Torino",
+        "トリノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "トリノの自宅で女性殺人事件を起こした妻、夫が逮捕され、「もう彼女は耐えられなかった」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "9473253a1d52a7178db9f0cf",
+      "date": "2026-12-28T05:48:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/missile-ucraino-su-smolensk-attacco-ad-uno-stabilimento-aeronautico-il-video-sui-social-il-raid-di-kiev-dca76cc6-f1b5-4e1e-b449-57775eeded4a.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Missile ucraino su Smolensk, attacco ad uno stabilimento aeronautico: il video sui social",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ウクライナのミサイル、スモレンスクへの攻撃:ソーシャルネットワークビデオ",
+        "summary": ""
+      }
+    },
+    {
+      "id": "316e66f7761881d1897b149f",
+      "date": "2026-12-28T05:42:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/alto-adige-137-centimetri-di-neve-in-valle-aurina-mai-cosi-tanta-a-natale-in-45-anni-66e18b13-71be-43b8-a652-3c610e993baa.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Alto Adige, 137 centimetri di neve in Valle Aurina: mai così tanta a Natale in 45 anni",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "アルト・アディゲ、137センチの雪でオーリーナ谷:45年後のクリスマスにはそんなに多くはない",
+        "summary": ""
+      }
+    },
+    {
+      "id": "7c22fa15531ca49492a772ed",
+      "date": "2026-12-28T05:30:00+00:00",
+      "url": "https://www.vogue.it/gallery/migliori-beauty-look-sfoggiati-dalle-star-nel-2026",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "I 20 migliori beauty look sfoggiati dalle star nel 2026",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "スターが2026年に発表したベスト20の美しさの見た目",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6090b51c44bc0274fcba9d17",
+      "date": "2026-12-28T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/bilancio-della-musica-2026-wrapped-scelte-algoritmi",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Non il solito bilancio della musica del 2026: quante canzoni abbiamo ascoltato senza sceglierle veramente?",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "2026年の音楽予算:どれだけの曲を聴いたか、それらを選択しなかったのか?",
+        "summary": ""
+      }
+    },
+    {
+      "id": "dbb435cbb40619d743aa8fe4",
+      "date": "2026-12-28T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/mario-valentino-scarpe-borse-storia",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "La storia di Mario Valentino, che fin dagli inizi del 900 punta tutto sull'artigianalità. Le sue scarpe hanno fatto sognare anche dive internazionali",
+        "summary": ""
+      },
+      "tags": [
+        "Napoli",
+        "ナポリ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "マリオ・ヴァレンティーノの物語は、900年代初頭から芸術性についてすべてを指摘しています。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "a7e33b037f2685e8279e97b3",
+      "date": "2026-12-28T05:06:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/femmincidio-omicidio-graziella-carena-uccisa-nel-letto-senza-un-perche-si-cerca-il-movente-95dd2b6a-008f-4241-a641-1c79992324d4.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Graziella Carena, uccisa nel letto dal marito: \"Non la sopportavo più\"",
+        "summary": ""
+      },
+      "tags": [
+        "Torino",
+        "トリノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "グラジエラ・カレーナ、夫がベッドで殺された「もう彼女を耐えられなかった」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "54c00d65991c10b2eb4cc34f",
+      "date": "2026-12-28T02:24:00+00:00",
+      "url": "https://www.rainews.it/maratona/2026/12/medio-oriente-guerre-israele-bombarda-libano-ucciso-coman-dante-hezbollah-raid-gaza-morti-inclusi-bambini-cdb86797-e0b9-484c-9d9a-5894dd01573f.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Israele bombarda il Libano, tra i morti anche un comandante Hezbollah. Yemen, 18 morti a Taiz",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "イスラエルがレバノンを爆撃、ヒズボラの指揮官1人が死亡、イエメンで18人が死亡",
+        "summary": ""
+      }
+    },
+    {
+      "id": "7a9745767a830c7aa490b26f",
+      "date": "2026-12-28T01:00:00+01:00",
+      "url": "https://milano.repubblica.it/cronaca/2026/12/28/news/addestratori_intelligenza_artificiale_chi_sono_precari_professionisti-425829397",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Filosofi, storici e linguisti: ecco chi sono i precari che addestrano l’intelligenza artificiale",
+        "summary": "Fino a 100 euro all’ora per i professionisti che insegnano agli agenti a trattare con gli umani: “Il colloquio lo fa il chatbot”.",
+        "detail": "Fino a 100 euro all’ora per i professionisti che insegnano agli agenti a trattare con gli umani: “Il colloquio lo fa il chatbot”. In prima fila professori e ricercatori"
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "哲学者、歴史家、言語学者:人工知能を訓練する不確実な人々",
+        "summary": "1時間あたり100ユーロまで、エージェントに人と対処する方法を教える専門家には、「チャットボットは会話をする」という言葉があります。",
+        "detail": "専門家がエージェントに人と対処する方法を教えるために1時間あたり100ユーロまで「会話はチャットボットによって行われます」"
+      }
+    },
+    {
+      "id": "9ef912248ba5dc8825f54838",
+      "date": "2026-12-28T01:00:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/27/news/biohacker_vita_digiuno_pillole_ozono_eta-425829376",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Diario di un biohacker: “Digiuno, pillole, ozono. Voglio arrivare a 120 anni”",
+        "summary": "Fabio Pietrosanti si dice convinto che il protocollo che applica possa rallentare l’invecchiamento: “In Italia ci sono ancora resistenze, ma è il futuro”"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "バイオハッカーの日記「ダイヤモンド、錠剤、オゾン・・・私は120歳になりたい」",
+        "summary": "ファビオ・ペトロサンティは、彼が実施するプロトコルが老化を遅らせる可能性があると確信していると述べています:「イタリアにはまだ抵抗がありますが、それは未来です」"
+      }
+    },
+    {
+      "id": "f3cb3ceea6b569e2e018d5f9",
+      "date": "2026-12-28T01:00:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/28/news/subasic_intervista_sarajevo_cecchini_safari_umani-425829357",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Lo 007 bosniaco Subasic: “La verità sui safari umani di Sarajevo è negli archivi dell’ex Sismi”",
+        "summary": "L’accusa da cui è partita l’indagine sui viaggi organizzati per sparare alla gente.",
+        "detail": "L’accusa da cui è partita l’indagine sui viaggi organizzati per sparare alla gente. Presto sarà interrogato a Milano"
+      },
+      "tags": [
+        "Milano",
+        "ミラノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ボスニアの007サバシック「サラエフの人間サファリについての真実は元シスミのアーカイブにある」",
+        "summary": "人々を射殺するために行われた旅の捜査が始まりました。",
+        "detail": "民間人を射殺するために行われた旅行の捜査が始まった容疑者は、すぐにミラノで尋問される。"
+      }
+    },
+    {
+      "id": "1bfe746d08d128a3ad90f359",
+      "date": "2026-12-28T01:00:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/27/news/biohacking_intervista_nicola_veronese_rischi-425829387",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Biohacking, il medico: “Non esistono formule magiche. Sulla longevità troppo fai da te”",
+        "summary": "Nicola Veronese dell’Ulss 3 Serenissima di Venezia, e docente all’Unicamillus, commenta l’insieme di pratiche per rallentare l’invecchiamento"
+      },
+      "tags": [
+        "Venezia",
+        "ヴェネツィア"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "バイオハッキング、医師:「魔法の公式は存在しません。",
+        "summary": "ニコラ・ヴェロネス(Ulss 3 Serenissima de Venezia)とユニカミルスの教師は、老化を遅らせるための実践のセットについてコメントしています。"
+      }
+    },
+    {
+      "id": "acbb886804395307dc71b621",
+      "date": "2026-12-28T01:00:00+01:00",
+      "url": "https://milano.repubblica.it/cronaca/2026/12/28/news/riccardo_argint_morte_autopsia_ucciso_coltellata_milano_funerali-425829408",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Oggi i funerali di Riccardo Argint, ucciso con una coltellata: “Non è riuscito a difendersi”",
+        "summary": "I risultati dell’autopsia sul sedicenne morto durante un diverbio con due pusher.",
+        "detail": "I risultati dell’autopsia sul sedicenne morto durante un diverbio con due pusher. Nel pomeriggio la cerimonia nel suo quartiere, vicino al parco dove ha perso la vita"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "リカルド・アルギントの葬儀は、ナイフで殺された「自らを守ることができなかった」",
+        "summary": "オートピアの結果は、17歳の男性が2つのプッシャーで衝突中に死亡した。",
+        "detail": "オートピアの結果は、17歳が2つのプッシャーとの衝突中に死亡した。午後、彼の近所で、公園の近くで、彼は命を失った儀式"
+      }
+    },
+    {
+      "id": "544d69ac224e4d09bb2bd109",
+      "date": "2026-12-28T01:00:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/28/news/mensa_proletaria_bambini_napoli-425829414",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Quella mensa proletaria per i bambini di Napoli. “Un’utopia ancora viva”",
+        "summary": "Fondata da militanti di Lotta continua nel quartiere Montesanto, offriva un pasto ma anche attività educative e ludiche a centinaia di ragazzini che vivevano in povertà e degrado.",
+        "detail": "Fondata da militanti di Lotta continua nel quartiere Montesanto, offriva un pasto ma anche attività educative e ludiche a centinaia di ragazzini che vivevano in povertà e degrado. Da Elsa Morante a Goffredo Fofi a Eduardo De Filippo decine di intellettuali sostennero quel..."
+      },
+      "tags": [
+        "Napoli",
+        "ナポリ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ナポリの子どもたちのためのプロレタリア料理「まだ生きているユートピア」",
+        "summary": "モンテサント地区の継続闘争活動家によって設立され、何百人もの貧困や衰退に苦しんでいた少年たちに食事を提供した。",
+        "detail": "モンテサント地区の継続的な闘争の武装勢力によって設立され、何百人もの貧困や衰退に苦しんでいた少年のための食事や教育活動を提供しました。"
+      }
+    },
+    {
+      "id": "c27c6f9dfce51fdcb0989045",
+      "date": "2026-12-27T22:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/new-media/2026/12/hantarex-monitor-storia-videoarte",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Hantarex. Storia dei leggendari monitor di cui la videoarte non può fare a meno",
+        "summary": ""
+      },
+      "tags": [
+        "Firenze",
+        "フィレンツェ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "Hantarex. ビデオアートが欠かせない伝説のモニターの物語",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6669dfdafe8679ef918de554",
+      "date": "2026-12-27T20:52:39+01:00",
+      "url": "https://www.repubblica.it/economia/2026/12/27/news/dompe_intervista-425829222",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Dompé: “Giovani e tech gli investimenti obbligati. L’Europa ha potenzialità”",
+        "summary": "L’imprenditore farmaceutico: “L’intelligenza artificiale nella ricerca è un’opportunità.",
+        "detail": "L’imprenditore farmaceutico: “L’intelligenza artificiale nella ricerca è un’opportunità. Gli italiani si distinguono per capacità e passione”"
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "「若者とテクノロジーは投資を義務付け、ヨーロッパには潜在能力がある」",
+        "summary": "「人工知能は研究におけるチャンスです。",
+        "detail": "「人工知能は研究における機会であり、イタリア人は能力と情熱によって区別される」"
+      }
+    },
+    {
+      "id": "ee84b559798d6bec344963d5",
+      "date": "2026-12-27T18:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/2026/12/tiziano-mostra-milano",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Una Madonna di Tiziano arriva a Milano. Resterà al Poldi Pezzoli per 10 anni",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ミラノに到着するTizianoのMadonnaは10年間ポルディ・ペズーリに滞在します",
+        "summary": ""
+      }
+    },
+    {
+      "id": "f7c8ad30a87f5e0f5cdbb914",
+      "date": "2026-12-27T18:04:49+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/27/news/engwe-o20-boost-recensione-bici-elettrica-pieghevole-425828763",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Engwe O20 Boost, la prova: elettrica e pieghevole, con uno sprint che va oltre la città",
+        "summary": "La bicicletta elettrica pieghevole di Engwe coniuga la maneggevolezza delle ruote da 20 pollici con una coppia motrice di 75 Nm.",
+        "detail": "La bicicletta elettrica pieghevole di Engwe coniuga la maneggevolezza delle ruote da 20 pollici con una coppia motrice di 75 Nm. Si ripiega in un minuto, ha una batteria generosa e una riserva di potenza che sorprende soprattutto in salita. Qualche dettaglio costruttivo…"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "Engwe O20 Boost、テスト:電気とスプリントで、街を超えるスプリンタ",
+        "summary": "Engweの電気自転車は、20インチの車輪を75Nmのエンジンカップルと組み合わせています。",
+        "detail": "Engweの電気自転車は、75Nmのエンジンカップルと20インチの車輪の操作性を組み合わせ、1分で回復し、寛大なバッテリーとパワーリゾートを持っており、特に上昇時に驚きます。"
+      }
+    },
+    {
+      "id": "99180f82f9f4f6e000f1b0ee",
+      "date": "2026-12-27T17:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/2026/12/angelo-zanelli-roma-avana",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Dall’Altare della Patria di Roma al Capitolio Nacional dell’Avana. Lo scultore che conquistò Cuba",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ローマの祖国の高原からアバナ国立首都まで、キューバを征服した彫刻家",
+        "summary": ""
+      }
+    },
+    {
+      "id": "f0612e0ae03d63d32dbf2100",
+      "date": "2026-12-27T16:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/24-musei-arte-contemporanea-laboratori-gratis-feste-natale-capodanno-2026",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Avvicinarsi all’arte contemporanea tra Natale e Capodanno 2026: iniziative gratis in 24 musei",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "クリスマスと新年2026年の間に現代芸術に近づく:24の博物館で無料のイニシアチブ",
+        "summary": ""
+      }
+    },
+    {
+      "id": "91acaaee60a5282e895f419c",
+      "date": "2026-12-27T15:39:20+00:00",
+      "url": "https://cinecittanews.it/da-toto-a-milani-oltre-70-anni-di-sanita-nella-commedia-italiana",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Da Totò a Milani: oltre 70 anni di sanità nella commedia italiana",
+        "summary": ""
+      },
+      "tags": [
+        "lavoro"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "イタリアのコメディで70年以上の健康状態",
+        "summary": ""
+      }
+    },
+    {
+      "id": "60983cd39575a00088e1ba3e",
+      "date": "2026-12-27T13:48:42+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/sveglia-pizzeria-taglio-vegana-roma-fermaggio",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "A Roma apre una pizzeria al taglio dove anche supplì e filetti di baccalà sono vegani",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ローマでは、カットピザリーがオープンし、ミルクやバカラのフィレットもベガンです。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "af8c7bb54b00d39507f57ee9",
+      "date": "2026-12-27T13:33:30+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/storie/pipasener-dolce-mantovano-cenere-nadia-santini",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Il dolce mantovano che cuoceva tutta la notte sotto la cenere e che Nadia Santini portò nell’alta cucina",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "砂の下で一晩中調理し、ナディア・サンティーニが高級キッチンに連れて行った甘いお菓子。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "700764af976bbe7a21f7ae60",
+      "date": "2026-12-27T13:01:51+00:00",
+      "url": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/vini-piwi-le-carline-pramaggiore",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Conoscere i vini Piwi direttamente in cantina: a Le Carline una degustazione fuori dagli schemi",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ピウイのワインをカンティーナで直接知る:レ・カーラインではスケジュールから抜け出した味わい",
+        "summary": ""
+      }
+    },
+    {
+      "id": "045749eb5b4a142ca79dbef0",
+      "date": "2026-12-27T12:55:58+00:00",
+      "url": "https://www.gamberorosso.it/vino/degustazioni/tre-bicchieri-2027-prea-bianco-valpolicella",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Il nonno piantò 3mila ciliegi, il nipote investì nella terra e oggi produce un vino premiato",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "おじいちゃんは3千円を植え、孫が土地に投資し、今日はワインを生産しています。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "9d51924ac0d076f9695bdd5f",
+      "date": "2026-12-27T12:36:38+00:00",
+      "url": "https://cinecittanews.it/capri-hollywood-nicola-prosatore-e-il-regista-dellanno",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Capri Hollywood, Nicola Prosatore è il regista dell’anno",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "カプリ・ハリウッド、ニコラ・プロサトールが今年の監督",
+        "summary": ""
+      }
+    },
+    {
+      "id": "860cdb0f5e038ab2f14b80ac",
+      "date": "2026-12-27T11:00:00+00:00",
+      "url": "https://www.vogue.it/article/amanda-lear-in-the-bag",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Amanda Lear, In the Bag: tra portafortuna, occhiali da sole e ricordi di una vita da film",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "アマンダ・リーア In the Bag: 幸運の間、サングラスと映画生活の思い出",
+        "summary": ""
+      }
+    },
+    {
+      "id": "43375a8aba4943cc9081c2ad",
+      "date": "2026-12-27T09:54:09+00:00",
+      "url": "https://cinecittanews.it/oswald-lo-storico-personaggio-disney-rivive-nel-trailer",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "‘Oswald’, lo storico personaggio Disney rivive nel trailer",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "『オスワルド』ディズニーの歴史的なキャラクターがトレーラーで復活",
+        "summary": ""
+      }
+    },
+    {
+      "id": "183d75de8637d005491b1534",
+      "date": "2026-12-27T09:22:27+00:00",
+      "url": "https://cinecittanews.it/harry-potter-la-serie-hbo-alla-prova-della-nostalgia",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Harry Potter, la serie HBO alla prova della nostalgia",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ハリー・ポッター、HBOのシリーズ",
+        "summary": ""
+      }
+    },
+    {
+      "id": "8a102dcbf1da3dc1bb4f366a",
+      "date": "2026-12-27T08:09:00+00:00",
+      "url": "https://www.vogue.it/article/lily-king-perche-ci-piacciono-cosi-tanto-i-suoi-romanzi",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Lily King: com'è che ci siamo tutti innamorati dei suoi libri leggeri e romantici",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "リリー・キング:私たちは皆、彼女の軽くてロマンチックな本に恋をしました。",
+        "summary": ""
+      }
+    },
+    {
       "id": "e1c9aff324d4cc2eb8467c5e",
       "date": "2026-12-27T05:30:00+00:00",
       "url": "https://www.vogue.it/moda/article/timothee-chalamet-stile-look",
