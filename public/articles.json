@@ -1,6 +1,545 @@
 {
   "articles": [
     {
+      "id": "cda9356d53792d4da90106e6",
+      "date": "2026-12-29T06:49:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/tempeste-e-caos-voli-negli-usa-el-nio-devasta-il-sudamerica-60e3b2c6-128f-4413-a532-a8276df09a6a.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Tempeste e caos voli negli Usa. El Niño devasta il Sudamerica",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "米国で暴風雨と混沌が起こり、エル・ニーノは南アメリカを破壊",
+        "summary": ""
+      }
+    },
+    {
+      "id": "260891b315d5391746e26a8a",
+      "date": "2026-12-29T06:42:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/cronaca-morte-roxana-horvath-la-procura-sequestra-il-telefono-edificio-abbandonato-7101edc2-59a0-4d49-ad8e-f1f66456fc93.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Morte Roxana Horvath trovata morta in edificio abbandonato, la Procura sequestra il telefono",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ロキサナ・ホルヴァッツ(Roxana Horvath)が亡くなり、捜査官が携帯電話を盗んだ。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "497f080a16372125c3df0f32",
+      "date": "2026-12-29T06:16:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/donna-uccisa-coltellate-in-casa-a-torino-marito-arrestato--4363620e-7333-4010-afee-ecdf1a269d17.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Torino, uccide la moglie a coltellate. Ai pm: \"Non accettava nostra figlia\"",
+        "summary": ""
+      },
+      "tags": [
+        "Torino",
+        "トリノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "トリノは妻をナイフで殺し、「私たちの娘を受け入れない」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "4700190df7e6b6ddbd12fe1e",
+      "date": "2026-12-29T06:10:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/dopo-lattacco-a-cuba-le-macerie-nella-zona-del-porto-bombardata-usa--a28470e7-6666-4674-a429-7a4ac8c48db0.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Dopo l'attacco a Cuba, le macerie nella zona del porto bombardata",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "キューバへの攻撃の後、港湾地区で爆弾が発生。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "0b366c5dc0da439674c362d3",
+      "date": "2026-12-29T06:00:00+00:00",
+      "url": "https://www.vogue.it/article/party-girl-ritorno-pista-da-ballo",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Party girl forever: perché avremo sempre una gran voglia di fare festa",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "パーティー・ガール永遠:なぜ私たちは常に大きな願望を持っているのか",
+        "summary": ""
+      }
+    },
+    {
+      "id": "0521f5a97b79f207fc6aecff",
+      "date": "2026-12-29T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/ai-intelligenza-artificiale-film-spielberg-spiegazione",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "AI Intelligenza Artificiale, il film di Spielberg nato da 900 fax di Kubrick aveva già capito tutto: spiegazione del finale (e cosa resta del Gigolo Joe di Jude Law)",
+        "summary": ""
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "AI 人工知能、キューブリックの900ファックスから生まれたスピルバーグ映画はすでにすべてを理解していた:決勝の説明(そしてジュード・ローウのジョー・ジョウの残り)",
+        "summary": ""
+      }
+    },
+    {
+      "id": "e269070f3e84642ababf112f",
+      "date": "2026-12-29T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/botox-prima-del-matrimonio",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Botox prima del matrimonio: quando farlo e quali risultati aspettarsi",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "結婚前のボトックス:いつ、どのような結果を期待するか",
+        "summary": ""
+      }
+    },
+    {
+      "id": "892cf3583a4b21ddd1678a9c",
+      "date": "2026-12-29T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/best-of-matrimoni-famosi-piu-belli-2026",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Matrimoni famosi 2026: le nozze delle star più belle dell’anno",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "2026年 最も美しいスターの結婚式",
+        "summary": ""
+      }
+    },
+    {
+      "id": "436dd1c07620b9a20decd169",
+      "date": "2026-12-29T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/estetica-whimsy-tendenza-trucco-glitter-cristalli",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "L'estetica Whimsy con make-up con glitter è tra le tendenze beauty 2027",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "Whimsyの美しさと輝くメイクは、2027年の美容トレンドの一つです。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "c869c537c33643e2c1c5a995",
+      "date": "2026-12-29T01:00:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2026/12/29/news/bambino_gesu_banca_latte_neonati_pretermine-425831802",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Le cento mamme che salvano i neonati degli altri donando il latte alla “Banca” del Bambino Gesù",
+        "summary": "Guglielmo Salvatori, responsabile della Banca del Latte: “I bambini pretermine o quelli molto malati a volte non riescono a succhiare.",
+        "detail": "Guglielmo Salvatori, responsabile della Banca del Latte: “I bambini pretermine o quelli molto malati a volte non riescono a succhiare. La generosità delle altre mamme gli salva la vita”"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "イエス・キリストの子どもの「銀行」にミルクを寄付して赤ちゃんを救う100人の母親",
+        "summary": "ミルク銀行の責任者であるGuglielmo Salvatori氏は、「幼児、あるいは非常に病気の人々は、時にはスイッチをすることができません。",
+        "detail": "ミルク銀行の責任者であるグリエルモ・サルバトリー氏は、「幼い子供たち、あるいは非常に病気の子どもたちは、時にはスイッチすることができず、他の母親の寛大さが彼の人生を救う」と述べた。"
+      }
+    },
+    {
+      "id": "2d6030e378e432c56bf6a104",
+      "date": "2026-12-29T01:00:00+01:00",
+      "url": "https://milano.repubblica.it/cronaca/2026/12/29/news/crans_montana_video_ragazzi_prima_strage_capodanno_elsa_ricordo_amici-425831792",
+      "source": "la Repubblica",
+      "category": "art",
+      "it": {
+        "title": "Elsa mostra il video inedito girato prima della strage a Crans: “Ogni attimo felice con voi”",
+        "summary": "La giovane sopravvissuta ricorda sui social gli amici che non ci sono più: le risate gli abbracci e le partite a biliardo al Constellation.",
+        "detail": "La giovane sopravvissuta ricorda sui social gli amici che non ci sono più: le risate gli abbracci e le partite a biliardo al Constellation. Le cicatrici come legame: “Quella notte ha rotto qualcosa dentro ognuno di noi”"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "エルサは、クランスのストライキの前に撮影されていないビデオを示す「あなたと一緒に幸せな瞬間」",
+        "summary": "生き残った少女は、もはや存在しない友人たちをソーシャルメディアで思い出させる:笑いが彼らを抱きしめてコンスタレーションのビリヤードゲーム。",
+        "detail": "若い生き残った女の子は、もはや存在しない友人たちをソーシャルメディアで思い出します:笑いが彼らを抱きしめてコンスタレーションのビリヤードゲーム。"
+      }
+    },
+    {
+      "id": "b53712f1b0119a5bd3b5f501",
+      "date": "2026-12-29T00:01:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/29/news/previsioni_meteo_oggi_29_dicembre-425831739",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Previsioni meteo, a San Silvestro e Capodanno peggioramento in arrivo",
+        "summary": "Ecco che tempo farà oggi, martedì 29 dicembre, e negli ultimi giorni del 2026"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "天気予報、サン・シルヴェストロと新年 到着の悪化",
+        "summary": "今日は12月29日の火曜日、2026年の最後の日。"
+      }
+    },
+    {
+      "id": "6608e4fbad7981786220131c",
+      "date": "2026-12-28T22:00:00+00:00",
+      "url": "https://www.artribune.com/editoria/2026/12/mercurio-casa-editrice-matteo-trevisani-intervista",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "La casa editrice romana che pubblicherà il Booker Prize 2026. La storia di Mercurio",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ローマ出版社が2026年ブッカー賞を発表。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "42e21867e1eb59724c5de1ca",
+      "date": "2026-12-28T20:11:12+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/28/news/claude_desktop_controlli_nascosti_computer-425830937",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Claude raccoglieva dati all'insaputa degli utenti, il caso privacy che travolge Anthropic",
+        "summary": "Anthropic ha interrotto un esperimento destinato a individuare chi rivende l’accesso al suo assistente IA.",
+        "detail": "Anthropic ha interrotto un esperimento destinato a individuare chi rivende l’accesso al suo assistente IA. Il caso riapre il dibattito sulla privacy, già al centro di controversie che coinvolgono OpenAI, Meta e altre aziende"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "クロードはユーザーの無知にデータを収集し、Anthropicが侵入するプライバシーケース",
+        "summary": "Anthropicは、AIアシスタントへのアクセスを誰が売却しているかを調べるための実験を中断しました。",
+        "detail": "Anthropicは、AIアシスタントへのアクセスを誰が売却しているかを調べるための実験を中断しました。事件はプライバシーに関する議論を再開し、すでにOpenAI、Metaおよびその他の企業に関与する紛争の中心となっています。"
+      }
+    },
+    {
+      "id": "53c0597ada25f3ab853f87c2",
+      "date": "2026-12-28T18:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/marialba-russo-mostra-roma",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "La grande fotografa napoletana Marialba Russo è in mostra a Roma",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ナポレタンの偉大な写真家マリアルバ・ロシュがローマで展示されている。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "be1c4502aeba1121cff7d9e5",
+      "date": "2026-12-28T17:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/2026/12/slavs-and-tatars-rotterdam",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "In una mostra a Rotterdam il collettivo Slavs and Tatars esplora il potere del linguaggio",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ロッテルダムの展覧会で、スラブ・アンド・タタルズ・コレクティブが言語の力を探索",
+        "summary": ""
+      }
+    },
+    {
+      "id": "e09fec0701dd90778114654e",
+      "date": "2026-12-28T16:43:30+00:00",
+      "url": "https://cinecittanews.it/il-pianista-il-film-con-adrien-brody-torna-in-sala",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "‘Il pianista’, il film con Adrien Brody torna in sala",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "映画『ピアニスト』、アドリアン・ブロディが復帰",
+        "summary": ""
+      }
+    },
+    {
+      "id": "7105c9a9975651f5fcf2b643",
+      "date": "2026-12-28T15:59:05+00:00",
+      "url": "https://cinecittanews.it/borghi-iblei-film-festival-tra-cinema-ia-e-territorio",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Borghi Iblei Film Festival, tra cinema, IA e territorio",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "Borghi Iblei Film Festival、映画、IAと領土の間で",
+        "summary": ""
+      }
+    },
+    {
+      "id": "88d1eb2c3a0c706c6996ec95",
+      "date": "2026-12-28T14:50:13+00:00",
+      "url": "https://cinecittanews.it/river-il-trailer-dello-slasher-fluviale-di-joshua-giuliano",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "‘River’, il trailer dello slasher fluviale di Joshua Giuliano",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "『川』、ジョシュア・ジュリアーノの流れスラッシャーのトレーラー",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6ba9c593b5e111c83107b768",
+      "date": "2026-12-28T15:43:36+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/28/news/ia_data_center_offshore_norvegia_2027_aikido-425830751",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "IA, data center in mare alimentati dal vento e dalle onde: nel 2027 il prototipo in Norvegia",
+        "summary": "È firmato dalla Aikido Technologies il primo modello galleggiante ancorato al fondale con turbina eolica"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "風と波による海上データセンター:2027年ノルウェーのプロトタイプ",
+        "summary": "アイキド・テクノロジーが署名したのは、風力タービンで背景に埋め込まれた最初のガレージモデルです。"
+      }
+    },
+    {
+      "id": "9af1d806eff10048301eb39d",
+      "date": "2026-12-28T14:32:48+00:00",
+      "url": "https://www.gamberorosso.it/notizie/attualita/beppe-battaglino-morto-oste-ristorante-bra",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Addio a Beppe Battaglino, l’oste dello storico ristorante di Bra aperto nel 1919",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "バタグリノ(Beppe Battaglino)は、1919年にオープンしたブラの歴史的なレストラン。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "d41ed849cdf38d0e61d7e46a",
+      "date": "2026-12-28T14:22:05+00:00",
+      "url": "https://cinecittanews.it/8-%c2%bd-di-federico-fellini-ritrovata-una-versione-alternativa-del-finale",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "‘8 ½’ di Federico Fellini, ritrovata una versione alternativa del finale",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "フェデリコ・フェリーニの『8 1⁄2』は、決勝戦の代替バージョンが見つかった。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "9debcd6a44575e0e45c3f3c5",
+      "date": "2026-12-28T14:10:33+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/storie/struffoli-napoletani-fatti-in-casa-tradizione-nonno",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Perché mio nonno si rifiutava di comprare gli struffoli in pasticceria",
+        "summary": ""
+      },
+      "tags": [
+        "Napoli",
+        "ナポリ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "なぜおじいちゃんがパスタを買うのを拒否したのか",
+        "summary": ""
+      }
+    },
+    {
+      "id": "841a504e513b4f003454ee0c",
+      "date": "2026-12-28T13:30:05+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/28/news/internet_2026_dati_open_fiber_italia-425830519",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Internet, nel 2026 in Italia il traffico cresce del 65% grazie a video, social e cloud. IA marginale",
+        "summary": "Open Fiber, che conta 4,6 milioni di linee su fibra, ha analizzato i flussi di traffico della propria infrastruttura.",
+        "detail": "Open Fiber, che conta 4,6 milioni di linee su fibra, ha analizzato i flussi di traffico della propria infrastruttura. YouTube, Netflix, Instagram, Facebook e TikTok, generano da sole oltre il 45% del traffico in download"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "インターネット、2026年にはイタリアのトラフィックはビデオ、ソーシャル、クラウドのおかげで65%増加します。",
+        "summary": "オープン・ファイバー(Open Fiber)は、4.6百万の繊維線を搭載しており、そのインフラストラクチャの流れを分析した。",
+        "detail": "オープンフィーバー(4.6百万の繊維線)は、そのインフラストラクチャのトラフィック流を分析しました. YouTube、Netflix、Instagram、FacebookおよびTikTokは、ダウンロードトラフィックスの45%以上を独自に生成しています。"
+      }
+    },
+    {
+      "id": "335b65150dd484c22bd26694",
+      "date": "2026-12-28T12:10:31+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/classifiche/migliori-lenticchie-supermercato-classifica",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Abbiamo assaggiato 17 lenticchie del supermercato: le migliori per il cenone di Capodanno",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "スーパーマーケットから17個のレンズを味わいました:新年のチョコレートに最適です",
+        "summary": ""
+      }
+    },
+    {
+      "id": "72c4a30057b13645b3335c2e",
+      "date": "2026-12-28T12:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/architettura/2026/12/nuove-chiese-roma-concorso",
+      "source": "Artribune",
+      "category": "design",
+      "it": {
+        "title": "Le nuove chiese di Roma sono firmate da grandi architetti: 5 progetti in 5 video",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ローマの新しい教会は偉大な建築家によって署名されました: 5プロジェクトで5ビデオ",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3a82a2d697cc7e3693fcf246",
+      "date": "2026-12-28T12:17:55+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/28/news/mistral_ai_vibe_violata_rischi_aziende-425830366",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Mistral, violati gli spazi di lavoro degli assistenti Vibe. A rischio codice e documenti dei clienti",
+        "summary": "L’attacco informatico ha colpito Vibe, il servizio di intelligenza artificiale di Mistral per lo sviluppo di software.",
+        "detail": "L’attacco informatico ha colpito Vibe, il servizio di intelligenza artificiale di Mistral per lo sviluppo di software. Gli intrusi potrebbero avere avuto accesso a codice sorgente, documenti riservati e credenziali degli utenti"
+      },
+      "tags": [
+        "intelligenza artificiale",
+        "lavoro"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ミストラル、Vibeアシスタントのワークスペースを侵害しました 危険なコードと顧客の文書",
+        "summary": "コンピュータ攻撃は、ソフトウェア開発のためのMistralの人工知能サービスVibeに影響を与えた。",
+        "detail": "コンピュータ攻撃は、ソフトウェア開発のためのMistralの人工知能サービスVibeに影響を与えました。侵入者はソースコード、機密文書、およびユーザー認証にアクセスした可能性があります。"
+      }
+    },
+    {
+      "id": "a104a80270b052563f8cf3b0",
+      "date": "2026-12-28T11:10:11+00:00",
+      "url": "https://www.istat.it/bando-di-gara/procedura-negoziata-sotto-soglia-licenze-sistema-integrato-di-cyber-security-con-funzionalita-edr-e-xdr-basato-sul-prodotto-acsia-sos",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Procedura negoziata sotto soglia- Licenze sistema integrato di Cyber Security con funzionalità EDR e XDR basato sul prodotto ACSIA SOS",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "制限下での交渉手続き - ACSIA SOS製品に基づくEDRおよびXDR機能を備えたサイバーセキュリティの統合システムライセンス",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6667b370c8d461f61bead223",
+      "date": "2026-12-28T10:06:16+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/storie/pizza-natale-marchigiana-pizza-fichi-storia-ricetta",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "La pizza dolce marchigiana che i contadini preparavano per augurare un buon anno",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "農民が祝う甘いマルチガンピザ",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6920b62c8840a08a2701a2b1",
+      "date": "2026-12-28T10:00:00+00:00",
+      "url": "https://www.istat.it/comunicato-stampa/la-struttura-del-costo-del-lavoro-in-italia-anno-2024",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "La struttura del costo del lavoro in Italia",
+        "summary": ""
+      },
+      "tags": [
+        "lavoro"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "イタリアにおける労働費の構造",
+        "summary": ""
+      }
+    },
+    {
       "id": "c88be277a7b9fef83addbd10",
       "date": "2026-12-28T05:55:00+00:00",
       "url": "https://www.rainews.it/articoli/2026/12/donna-uccisa-in-casa-a-torino-santa-rita-marito-arrestato-per-femminicidio-3accbfc7-8939-4fc2-9744-3cd35e7ebe7d.html",
