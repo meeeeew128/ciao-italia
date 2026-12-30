@@ -1,6 +1,542 @@
 {
   "articles": [
     {
+      "id": "47bd62eb0d9376bf85c3c9d2",
+      "date": "2026-12-30T06:00:00+00:00",
+      "url": "https://www.rainews.it/maratona/2026/12/ucraina-guerra-maratona-oggi-tregua-capodanno-scambio-prigionieri-governo-italiano-vara-aiuti-militari-a-kiev-salvini-assente-82519548-3915-4038-930c-f4fc9add9a9c.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Raffica di raid russi. Blackout in Ucraina, 223 minatori bloccati nel sottosuolo a Kryvyi Rih",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ロシア、ウクライナで223人の鉱業家が地下に閉じ込められた。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6b50d6c5a0a04b31c9d08385",
+      "date": "2026-12-30T06:00:00+00:00",
+      "url": "https://www.vogue.it/article/tornare-a-ballare-era-del-cringe",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Se ballare è cringe, come possiamo farlo? Consigli per una ribellione consapevole",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ダンスが怒っているなら、どうすればいいのでしょうか?意識的な反乱のためのアドバイス",
+        "summary": ""
+      }
+    },
+    {
+      "id": "b136d0a077db8783d9d5dcbd",
+      "date": "2026-12-30T06:00:00+00:00",
+      "url": "https://www.vogue.it/article/settembre-nuovo-inizio-gennaio-psicologia-abitudini",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Settembre nuovo inizio o Gennaio? La psicologia dietro al fenomeno",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "9月 新しい始まりか1月? 現象の背後にある心理学",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1c71b867902ffdeb0f136a64",
+      "date": "2026-12-30T05:33:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/grecia-dal-primo-gennaio-social-vietati-agli-under-15-e-il-primo-paese-dellue-302ea450-bc5a-43c8-9e08-607c907bd1d4.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Grecia, dal primo gennaio social vietati agli under 15. È il primo Paese dell’Ue",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ギリシャは1月1日から15歳未満に社会的に禁止され、欧州連合(EU)の最初の国となった。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "46dbadb7b6a228a42c9b928f",
+      "date": "2026-12-30T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/zaffiro-significato-colori-gioielli-piu-belli-red-carpet",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Perché lo zaffiro (o “occhio del cielo”) è la pietra talismano più amata dalle star, da Lady D a Sabrina Carpenter",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "なぜサフィール(あるいは「天の目」)は、レディー・Dからサブリーナ・カーペンターまで最も愛されているタリスマンの石なのか。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "fbc28aa828f630ec7694f39d",
+      "date": "2026-12-30T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/chiara-boni-ricami-gioiello-significato-fiore",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Chiara Boni, i ricami gioiello, a fiore, hanno un significato specifico. E trasformano i look festivi",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "明るい美しさ、花の宝石は、特定の意味を持っています。そして祝日の外観を変える",
+        "summary": ""
+      }
+    },
+    {
+      "id": "331c8cceb3fb878b98212292",
+      "date": "2026-12-30T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/trucco-capodanno-idee-foto",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Trucco Capodanno 2027: semplice, originale e con brillantini",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "新年トリック2027:シンプルでオリジナルで輝く",
+        "summary": ""
+      }
+    },
+    {
+      "id": "8456d11d6b928d67be5d940d",
+      "date": "2026-12-30T04:54:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/blackout-in-ucraina-223-minatori-bloccati-nel-sottosuolo-a-kryvyi-rih-corsa-contro-il-tempo-ab7425a1-d6aa-4356-b1bd-28d60f85a7e3.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Blackout in Ucraina, 223 minatori bloccati nel sottosuolo a Kryvyi Rih",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ウクライナ、クリヴィ・リフの地下に223人の鉱業家が閉鎖",
+        "summary": ""
+      }
+    },
+    {
+      "id": "eb61e1c8889e7976f48a5aad",
+      "date": "2026-12-30T05:14:40+01:00",
+      "url": "https://www.repubblica.it/politica/2026/12/29/news/gdf_sirico_nuovo_comandante_de_gennaro-425832838",
+      "source": "la Repubblica",
+      "category": "news",
+      "it": {
+        "title": "Umberto Sirico alla guida della Guardia di Finanza dopo lo scontro nel centrodestra",
+        "summary": "Chiusa la partita per la successione al comando delle Fiamme Gialle: i ministri Giorgetti e Crosetto portano il suo nome in Cdm"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ウムベルト・シリコ、中央右翼の衝突後財務警備隊を率いる",
+        "summary": "ジョルゲッティとクロセトの部長がCdmに彼の名前をもたらすために、黄色い炎の指揮を継続するための試合が終了しました。"
+      }
+    },
+    {
+      "id": "e9424769857e26def01fb5ea",
+      "date": "2026-12-30T03:06:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/sea-watch-5-a-bordo-due-persone-in-fin-di-vita-italia-rifiuta-evacuazione-medica-1b1058b3-0863-484b-a971-506cc19205f1.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Sea-Watch 5: \"A bordo due persone in fin di vita, l'Italia rifiuta l'evacuazione medica\"",
+        "summary": ""
+      },
+      "tags": [
+        "Bari",
+        "バーリ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "Sea-Watch 5: イタリアは医療避難を拒否",
+        "summary": ""
+      }
+    },
+    {
+      "id": "8077bd166987999dcd8b3fe3",
+      "date": "2026-12-30T01:00:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/2026/12/30/news/famosi_morti_2026_eleganza-425834140",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Da Valentino a Michael Caine, così tramonta l’anno in cui è morta l’eleganza",
+        "summary": "A qualcuno potrà sembrare una qualità secondaria, invece è un traguardo non comune.",
+        "detail": "A qualcuno potrà sembrare una qualità secondaria, invece è un traguardo non comune. E si manifesta in pensieri, parole e opere"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ヴァレンティーノからマイケル・カインまで、エレガンスが亡くなった年の日がこんな感じです。",
+        "summary": "どちらかというと、二次性の見た目になるかもしれないが、それは異常な発想である。",
+        "detail": "誰かに二次的な品質のように見えるかもしれないが、それは異常な発想であり、思考や言葉や作品で表現される。"
+      }
+    },
+    {
+      "id": "891a8fc7c13257f98988bf18",
+      "date": "2026-12-30T01:00:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2026/12/30/news/epilessia_grazie_alla_genetica_trattamenti_sempre_piu_mirati-425832745",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Epilessia: grazie alla genetica trattamenti sempre più mirati",
+        "summary": "Nicola Specchio, responsabile della Unità Operativa Complessa di Neurologia, Epilessia e Disturbi del Movimento dell’Ospedale Bambino Gesù spiega in che modo la diagnosi genetica…",
+        "detail": "Nicola Specchio, responsabile della Unità Operativa Complessa di Neurologia, Epilessia e Disturbi del Movimento dell’Ospedale Bambino Gesù spiega in che modo la diagnosi genetica delle epilessie sta aiutando a personalizzare i trattamenti e a migliorare la qualità di vita dei..."
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "エピレシア:遺伝学により、ますますターゲット治療",
+        "summary": "神経学、エピレシアおよびイエス・キリスト病院運動障害の複雑な操作ユニットの責任者であるNicola Specchioは、遺伝子診断がどのように行われているかを説明します。",
+        "detail": "ニコラ・スペッキオ(Nicola Specchio)は、神経学、エピレシアおよびイエスの児童病院運動障害の複雑な運用部門の責任者で、遺伝子診断が治療をカスタマイズし、人々の生活の質を向上させるのに役立つ方法を説明しています。"
+      }
+    },
+    {
+      "id": "72c46183ab49bb44f1b53c52",
+      "date": "2026-12-29T23:00:00+00:00",
+      "url": "https://www.repubblica.it/cultura/2026/12/30/news/intelligenza_artificiale_2027_sapere_conoscenza_ezio_mauro-425833736",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Conoscenza senza esperienza, così nel 2027 cambierà il nostro rapporto con il sapere",
+        "summary": "L’intelligenza artificiale inaugura una nuova era in cui le informazioni sono raccolte e rese disponibili a tutti.",
+        "detail": "L’intelligenza artificiale inaugura una nuova era in cui le informazioni sono raccolte e rese disponibili a tutti. Questa rivoluzione offre grandi opportunità, ma rischia di indebolire la capacità di ragionare e costruire autonomamente il pensiero"
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "知識は経験がないので、2027年には知識との関係が変わります。",
+        "summary": "人工知能は、情報が収集され、すべての人に利用できる新しい時代を迎えます。",
+        "detail": "人工知能は、情報が収集され、すべての人に利用できる新しい時代を迎えます。この革命は大きな機会を提供しますが、理性の能力を弱体化させ、思考を自発的に構築する可能性があります。"
+      }
+    },
+    {
+      "id": "f0ee01c7e304d74879198b4a",
+      "date": "2026-12-29T21:12:46+00:00",
+      "url": "https://cinecittanews.it/raoul-bova-dice-addio-a-don-matteo-non-una-mia-scelta",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Raoul Bova dice addio a Don Matteo: “Non una mia scelta”",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ラウル・ボーバ「ドン・マテオに別れを告げる」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "49deedb42da65689a48047a8",
+      "date": "2026-12-29T21:10:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/street-urban-art/2026/12/murale-femminista-ieda-1-roma-pigneto-raccolta-fondi-venus-urban-art",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Deturpato a Roma il murale femminista appena inaugurato. Al Pigneto i residenti si arrabbiano coi vandali",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ローマでは、新しく開設されたフェミニストの壁が破壊され、ピグネトの住民はヴァンダルに怒っている。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "df036e93ff559c5b0e0440f3",
+      "date": "2026-12-29T22:04:59+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/29/news/sony_privacy_playstation_ia-425834425",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Sony cambia le regole della privacy di PlayStation per addestrare le IA",
+        "summary": "Sony ha modificato le regole sulla privacy a settembre e ha informato gli utenti a dicembre.",
+        "detail": "Sony ha modificato le regole sulla privacy a settembre e ha informato gli utenti a dicembre. Restano da chiarire l’impiego delle conversazioni private e le modalità per impedire l’utilizzo dei propri dati"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ソニーがPlayStationのプライバシー規則を変更し、AIをトレーニング",
+        "summary": "ソニーは9月にプライバシー規則を変更し、12月にユーザーに通知した。",
+        "detail": "ソニーは9月にプライバシーに関する規則を変更し、12月にユーザーに通知しました。"
+      }
+    },
+    {
+      "id": "0f62c3a2dde80769440f6e4c",
+      "date": "2026-12-29T21:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/new-media/2026/12/forget-my-fate-opera-videoarte-intelligenza-artificiale",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Un video sull’intelligenza artificiale fatto senza intelligenza artificiale generativa. Qui in anteprima",
+        "summary": ""
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "人工知能についてのビデオは、生成性人工知恵なしで作られています。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "8c1b165898738e7b822519e0",
+      "date": "2026-12-29T19:51:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/capodanno-in-campania-boom-di-presenze-sulle-alpi-e-record-di-neve-e-sci-7117b3e6-f72e-4b27-bd6a-dfdbe3b429fd.html",
+      "source": "RaiNews",
+      "category": "art",
+      "it": {
+        "title": "Capodanno in Campania: boom di presenze, sulle Alpi è record di neve e sci",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "新年キャンペーン:出席のブーム、アルプスの雪とスキーの記録",
+        "summary": ""
+      }
+    },
+    {
+      "id": "fd070c659486216be62aa210",
+      "date": "2026-12-29T18:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/2026/12/balla-feu-dartifice-maxxi",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Una spettacolare opera immersiva di Giacomo Balla si può vedere ricostruita al MAXXI di Roma",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ジャコモ・バラの素晴らしいダイビング作品は、ローマのMAXXIで再構築されたものを見ることができます。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6a34b2965369002cd9685108",
+      "date": "2026-12-29T17:40:12+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/29/news/ia_fisica_mille_miliardi_valore_2035_studio_mckinsey-425833688",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "L’IA fisica potrebbe generare oltre mille miliardi di dollari di valore entro il 2035",
+        "summary": "Secondo lo studio “ Physical AI is breaking out of the box ” di McKinsey & Company gli investimenti si sono spostati dagli Usa alla Cina.",
+        "detail": "Secondo lo studio “ Physical AI is breaking out of the box ” di McKinsey & Company gli investimenti si sono spostati dagli Usa alla Cina. Implementazione e operazioni sul campo offriranno opportunità di crescita importanti"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "物理的AIは2035年までに1000億ドル以上の価値を生み出す可能性がある。",
+        "summary": "McKinsey&Companyの「Physical AI is breaking out of the box」によると、投資は米国から中国へ移行した。",
+        "detail": "マッキンシー&カンパニーの「物理的AIは箱から抜け出している」という研究によると、投資は米国から中国へ移行した。"
+      }
+    },
+    {
+      "id": "ec35fa860bcc6ad94926e18a",
+      "date": "2026-12-29T15:02:31+00:00",
+      "url": "https://cinecittanews.it/magari-unaltra-volta-il-trailer-del-film-con-aldo-giovanni-e-giacomo",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "‘Magari un’altra volta’, il trailer del film con Aldo, Giovanni e Giacomo",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "映画のトレーラーはアルド、ジョヴァン、ジャコブと共演。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3680dfccb3b45d4e484d6bba",
+      "date": "2026-12-29T14:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/2026/12/morto-piero-castiglioni-light-designer",
+      "source": "Artribune",
+      "category": "design",
+      "it": {
+        "title": "Muore l’architetto e celebre light designer Piero Castiglioni",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "建築家、ライトデザイナーのピエロ・カスティグリオンが亡くなった。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "18f577bc7b8755cfdba01959",
+      "date": "2026-12-29T12:35:07+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/storie/albura-bistrot-avezzano-francesco-dalessandro",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "In Abruzzo c’è un bistrot di 35 posti dove si mangia molto bene con 35 euro",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "アブリュッツには35席のビストロットがあり、35ユーロで美味しく食べられます。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5e8a5d22f4f7e9ddd369a066",
+      "date": "2026-12-29T11:24:29+00:00",
+      "url": "https://cinecittanews.it/harry-potter-e-la-pietra-filosofale-record-di-ascolti-su-hbo-max",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "‘Harry Potter e la pietra filosofale’, record di ascolti su HBO Max",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "『ハリー・ポッターと哲学の石』 HBO マックス",
+        "summary": ""
+      }
+    },
+    {
+      "id": "fd112b8ab4054f33c212b11e",
+      "date": "2026-12-29T11:00:35+00:00",
+      "url": "https://cinecittanews.it/angry-birds-3-la-saga-degli-uccelli-arrabbiati-non-si-ferma-mai",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "‘Angry Birds 3’, la saga degli Uccelli Arrabbiati non si ferma mai",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "『Angry Birds 3』『怒った鳥たち』は決して終わらない。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "aea32bd3a768113f412f96ad",
+      "date": "2026-12-29T10:05:00+00:00",
+      "url": "https://www.istat.it/bando-di-gara/cig-be7b1f2c2a-servizio-di-registrazione-su-supporti-informatici-dei-dati-dei-modelli-cartacei-ed-elettronici-e-servizi-strumentali-relativi-alle-indagini-statistiche-dellistat-della-durata",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "CIG BE7B1F2C2A – Servizio di registrazione su supporti informatici dei dati dei modelli cartacei ed elettronici e servizi strumentali relativi alle indagini statistiche dell’Istat della durata di 52 mesi",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "CIG BE7B1F2C2A - 52 か月の統計調査に関する紙および電子モデルのデータをコンピュータに記録するサービス",
+        "summary": ""
+      }
+    },
+    {
+      "id": "f0057d85865c66767206dc5a",
+      "date": "2026-12-29T10:02:38+00:00",
+      "url": "https://www.gamberorosso.it/notizie/attualita/gamberorosso-gennaio-2027",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Dal caffè alla cena, ecco come cambia il bar italiano. È in edicola il Gambero di gennaio",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "コーヒーからディナーまで、イタリアのバーが変わる方法です。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "830800f965858ceda35173ae",
+      "date": "2026-12-29T10:01:30+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/storie/amanda-melendez-cucina-cubana-food-truck-florida",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Mentre Cuba è in crisi, una cuoca conquista la Florida con le ricette della nonna",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "キューバが危機に直面している間、おばあちゃんのレシピでクッキーがフロリダを征服",
+        "summary": ""
+      }
+    },
+    {
+      "id": "81987ee93100df2a22bd17ee",
+      "date": "2026-12-29T10:00:00+00:00",
+      "url": "https://www.istat.it/tavole-di-dati/disuguaglianze-nella-mortalita-per-causa-in-italia-secondo-caratteristiche-demografiche-sociali-e-territoriali-anno-2023",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Disuguaglianze nella mortalità per causa in Italia secondo caratteristiche demografiche, sociali e territoriali – Anno 2023",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "イタリアにおける人口、社会および領土上の特徴による死亡率の不平等(2023年)",
+        "summary": ""
+      }
+    },
+    {
+      "id": "eebfb5a985085918462f93ee",
+      "date": "2026-12-29T09:49:53+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/storie/galantina-pollo-bolognese-ricetta-dante-casari",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Il cuoco bolognese che da cinquant’anni prepara la galantina, il piatto delle feste quasi scomparso",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "五十年にわたってギャランティンを準備してきたボルニア料理は、ほぼ消えたお祭りの料理です。",
+        "summary": ""
+      }
+    },
+    {
       "id": "cda9356d53792d4da90106e6",
       "date": "2026-12-29T06:49:00+00:00",
       "url": "https://www.rainews.it/articoli/2026/12/tempeste-e-caos-voli-negli-usa-el-nio-devasta-il-sudamerica-60e3b2c6-128f-4413-a532-a8276df09a6a.html",
