@@ -1,6 +1,531 @@
 {
   "articles": [
     {
+      "id": "45ca07ea516c15997ea18015",
+      "date": "2026-12-31T06:00:00+00:00",
+      "url": "https://www.vogue.it/article/come-sta-cambiando-nostro-modo-di-vedere-il-mondo-mike-thompson-intervista-artificial",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Come sta cambiando il nostro modo di vedere il mondo? Intervista a Mike Thompson, illustratore della locandina di Artificial",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "世界を見る方法がどのように変化しているか? マイク・トンプソン(Mike Thompson)のインタビュー",
+        "summary": ""
+      }
+    },
+    {
+      "id": "07486e3f7a5779942cfda8ff",
+      "date": "2026-12-31T06:00:00+00:00",
+      "url": "https://www.vogue.it/article/i-recap-annuali-ci-fanno-bene-o-male",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "I recap annuali ci fanno davvero bene?",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "年収は本当にうまくいくのか?",
+        "summary": ""
+      }
+    },
+    {
+      "id": "496d6765042c5246652fd6b1",
+      "date": "2026-12-31T05:53:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/bagliore-nella-notte-e-la-scia-meteorite-che-solca-il-cielo-sopra-piemonte-video-f4d01261-722e-4c70-b591-ea46406276a3.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Bagliore nella notte: è la scia del meteorite che solca il cielo sopra il Piemonte",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "夜の輝き:ピエモン上空を吹き飛ばす<メテロリット>",
+        "summary": ""
+      }
+    },
+    {
+      "id": "ed81a311530c59ae53511189",
+      "date": "2026-12-31T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/metodo-giapponese-oosouji-riordinare-casa-liberare-spazio-mente",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Metodo giapponese Oosouji di pulizia della casa e della mente a fine anno",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "日本のOosouji方法は、年末に家と心を掃除します。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "7a8ac88010ac239551c65b9a",
+      "date": "2026-12-31T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/carlo-colombo-design-intervista",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Carlo Colombo, in conversazione con l’architetto in una location speciale",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "カルロ・コロンボ、特別な場所で建築家と会話",
+        "summary": ""
+      }
+    },
+    {
+      "id": "d14bc735e04d486c0a9657ba",
+      "date": "2026-12-31T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/chantecler-maria-elena-aprea-fico-d-india-collezione-tu-sei-un-isola-intervista",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Per Chantecler e Maria Elena Aprea, anche il fico d'India dà forma al paesaggio di Capri: «La contaminazione tra universi lontani è l’essenza della creatività»",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "チャンテクラーとマリア・エレナ・アプライアにとって、インドのフィックもカプリの景色を形作る:「遠い宇宙間の汚染は創造性の本質である」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "4f54c06d80038583fd659fd9",
+      "date": "2026-12-31T05:24:00+00:00",
+      "url": "https://www.rainews.it/maratona/2026/12/gli-usa-attaccano-cuba-trump-lavana--0a355340-54fe-419e-8ad4-256a76722956.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Cia: i droni non potevano raggiungere Usa. Diaz-Canel sfida Trump, Cuba non si piegherà all'impero",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "CIA:ドローンは米国に到達できなかった ダイアズ・カネルがトランプ氏を挑戦し、キューバは帝国に投げ込まない",
+        "summary": ""
+      }
+    },
+    {
+      "id": "7014e29f01d9a86519ac73fd",
+      "date": "2026-12-31T05:14:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/piogge-torrenziali-in-california-auto-sommerse-evacuazioni-a-los-angeles-video-d72955d9-3db8-47da-bbe3-76ca6c0e5c36.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Piogge torrenziali in California, auto sommerse ed evacuazioni a Los Angeles",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "カリフォルニアで大雨、ロサンゼルスでの車の沈没と避難",
+        "summary": ""
+      }
+    },
+    {
+      "id": "d562074c4f2922f771f0c0f4",
+      "date": "2026-12-31T03:27:56+01:00",
+      "url": "https://www.repubblica.it/economia/2026/12/31/news/baldelli_mediobanca_2027_cautela_trend_positivi-425837273",
+      "source": "la Repubblica",
+      "category": "news",
+      "it": {
+        "title": "Baldelli (Mediobanca): “Il 2027 partirà con cautela ma i trend restano positivi”",
+        "summary": "Non escludo opportunità di Ipo per le belle aziende italiane di medio-grandi dimensioni che hanno previsioni di crescita nel medio termine"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "バルデリ(メディオバンカ):「2027年は慎重に始まりますが、傾向はポジティブです」",
+        "summary": "イタリアの企業は、中期的な成長予測を持っている美しい中小企業のためのIPOの機会を排除しません。"
+      }
+    },
+    {
+      "id": "7d49acd4acc3536abb446bca",
+      "date": "2026-12-31T00:50:00+00:00",
+      "url": "https://www.rainews.it/articoli/2026/12/anthropic-sventa-attacco-hacker-amodei-annuncia-piu-investimenti-in-sicurezza-f7a833a5-20ed-4c61-8649-882a5ed82e52.html",
+      "source": "RaiNews",
+      "category": "tech",
+      "it": {
+        "title": "Anthropic sventa attacco hacker: Amodei annuncia più investimenti in sicurezza",
+        "summary": ""
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "アントロピックがハッカー攻撃:アモデイはセキュリティへの投資を増やすことを発表",
+        "summary": ""
+      }
+    },
+    {
+      "id": "bb7e35970450c5b58092951d",
+      "date": "2026-12-31T01:00:00+01:00",
+      "url": "https://www.repubblica.it/economia/2026/12/31/news/governo_allarme_hacker_banche_energia-425837012",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Il governo alza l’allarme: banche, energia e tlc nel mirino degli hacker",
+        "summary": "Vertice a palazzo Chigi sulla cybersicurezza: si teme che i pirati informatici possano colpire a cavallo di Capodanno"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "政府は警報を上げている:銀行、エネルギー、TTCがハッカーの真ん中に",
+        "summary": "サイバーセキュリティに関するチジ宮殿のサミット:コンピュータ海賊が新年馬を襲う可能性があることを恐れている"
+      }
+    },
+    {
+      "id": "c64cfbe0c413579601670c6b",
+      "date": "2026-12-31T01:00:00+01:00",
+      "url": "https://www.repubblica.it/politica/2026/12/31/news/medici_processo_scudo_penale_sanita_governo_decreto-425837073",
+      "source": "la Repubblica",
+      "category": "news",
+      "it": {
+        "title": "Meno processi ai medici, lo scudo penale in sanità diventa permanente",
+        "summary": "La norma nel primo decreto dell’anno che sarà discusso in cdm il 12 gennaio.",
+        "detail": "La norma nel primo decreto dell’anno che sarà discusso in cdm il 12 gennaio. Sanitari punibili solo in caso di colpa grave"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "医師への手続きが少なくなり、医療における刑事シールドは永続的になる",
+        "summary": "1月12日にCDMで議論される今年の第1決議。",
+        "detail": "1月12日にCDMで議論される今年の第1号法令では、医療従事者は重大な罪の場合のみ罰せられる。"
+      }
+    },
+    {
+      "id": "2eeec5a88fbc99b198567483",
+      "date": "2026-12-30T22:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/architettura/2026/12/grottoni-del-campidoglio-roma-apertura",
+      "source": "Artribune",
+      "category": "design",
+      "it": {
+        "title": "A Roma aprono i Grottoni del Campidoglio. Un percorso sotterraneo per entrare nella storia della città",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "ローマの洞窟がオープンし、地下路線が街の歴史に入る。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5b531078cc5b2d6143ed9226",
+      "date": "2026-12-30T22:11:59+01:00",
+      "url": "https://www.repubblica.it/politica/2026/12/30/news/discorso_mattarella_fine_anno_temi-425836344",
+      "source": "la Repubblica",
+      "category": "art",
+      "it": {
+        "title": "La fiducia, i giovani e la pace: l’anticipazione del 12esimo discorso di fine 2026 di Mattarella",
+        "summary": "Sarà un messaggio breve, meno di un quarto d'ora, dalla Galleria dei Busti, e molto personale"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "信頼、若者と平和:マタレラの2026年末12回目の演説を予測",
+        "summary": "バスのギャラリーから短いメッセージ、4分の1未満で非常に個人的です。"
+      }
+    },
+    {
+      "id": "2f47dc02a708cd69f8736764",
+      "date": "2026-12-30T19:34:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/cyberattacchi-in-aumento-lintelligenza-artificiale-alimenta-la-minaccia-e8bc3c8d-df4a-47e0-a181-05eda07b69ab.html",
+      "source": "RaiNews",
+      "category": "tech",
+      "it": {
+        "title": "Cyberattacchi in aumento, l'intelligenza artificiale alimenta la minaccia",
+        "summary": ""
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "サイバー攻撃の増加、人工知能が脅威を引き起こす",
+        "summary": ""
+      }
+    },
+    {
+      "id": "66fc2d38c1d990548c638d45",
+      "date": "2026-12-30T18:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/design/2026/12/designer-presepe-dublino",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Il presepe che dopo le feste diventa una sciarpa: a Dublino 9 designer italiani reinventano la Natività",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "イタリアのデザイナー9人がドゥブリノで誕生を再発明",
+        "summary": ""
+      }
+    },
+    {
+      "id": "4e1604efd4df3d919064c76d",
+      "date": "2026-12-30T17:29:59+00:00",
+      "url": "https://www.istat.it/produzione-editoriale/listituto-nazionale-di-statistica-e-i-suoi-presidenti",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "L’Istituto nazionale di statistica e i suoi presidenti",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "国立統計局とその大統領",
+        "summary": ""
+      }
+    },
+    {
+      "id": "8fd7a58808ce28d96b63065c",
+      "date": "2026-12-30T17:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/arte-contemporanea/2026/12/alain-urrutia-reggio-emilia",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "È diventato pittore per errore. Ora a Reggio Emilia Alain Urrutia mostra come nascono i suoi quadri",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "今、レジオでエミリア・アラン・ウルルティアは彼女の絵がどのように生まれたかを示しています。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "25d01c0702427d84132adc62",
+      "date": "2026-12-30T16:21:37+00:00",
+      "url": "https://cinecittanews.it/anica-grazie-a-giuli-e-borgonzoni-per-lascolto",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Anica: “Grazie a Giuli e Borgonzoni per l’ascolto”",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "アニカ「聴くためにジュリウスとボルゴンソンに感謝」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3c4aba654211cb562ab164b2",
+      "date": "2026-12-30T16:15:47+00:00",
+      "url": "https://www.istat.it/bando-di-gara/procedura-negoziata-sotto-soglia-acquisizione-dei-certificati-di-firma-digitale-remota-infocert",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Procedura negoziata sotto soglia – Acquisizione dei certificati di Firma Digitale Remota Infocert",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "制限下での交渉手続き - 遠隔デジタル署名証明書の取得",
+        "summary": ""
+      }
+    },
+    {
+      "id": "62ee8291408afc0f5e104c0e",
+      "date": "2026-12-30T16:00:00+00:00",
+      "url": "https://www.artribune.com/editoria/fumetti/2026/12/nuovo-fumetto-zerocalcare-2027",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Nuovo fumetto per Zerocalcare che torna in libreria nel 2027. Ecco cosa sappiamo",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "2027年に図書館に戻るZerocalcareの新しい漫画。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "ffa5b0ef067a89dee1937a38",
+      "date": "2026-12-30T16:56:12+01:00",
+      "url": "https://www.repubblica.it/tecnologia/2026/12/30/news/alexandr_wang_meta_ai_esseri_umani_ritardati-425835434",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Wang, capo IA di Meta: “Esseri umani ritardati. Gli imprenditori saranno sostituiti”. Poi si scusa",
+        "summary": "Il Nyt ha pubblicato in esclusiva una registrazione relativa a un incontro di questa estate con i fondatori di alcune startup della Silicon Valley.",
+        "detail": "Il Nyt ha pubblicato in esclusiva una registrazione relativa a un incontro di questa estate con i fondatori di alcune startup della Silicon Valley. Lui si difende: “Estrapolata dal contesto”"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "メタのAI責任者であるワン氏は、「人類は遅れ、起業家は置き換えられる」と述べた。",
+        "summary": "ニュートは、シリコンバレーのスタートアップの一部の創設者との今年の夏の会談に関する記録を公開しました。",
+        "detail": "彼はシリコンバレーのいくつかのスタートアップの創設者との今年の夏の出会いに関する記録を公開しました。"
+      }
+    },
+    {
+      "id": "3be9f8d3248b2ee035b29a3f",
+      "date": "2026-12-30T15:31:15+00:00",
+      "url": "https://www.gamberorosso.it/notizie/ristoranti/erminia-cucina-agricola-alliste-salento",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Nove trulli tra le campagne del Salento e un ristorante che cucina ciò che coltiva",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "サレントの田舎と、栽培したものを調理するレストランの間の9つのトリウム",
+        "summary": ""
+      }
+    },
+    {
+      "id": "79052fd3192c40fa1c6bca33",
+      "date": "2026-12-30T15:04:01+00:00",
+      "url": "https://cinecittanews.it/cinetel-un-2026-da-658-milioni-di-incasso-il-piu-alto-dal-2016",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Cinetel: “Un 2026 da 658 milioni di incasso, il più alto dal 2016”",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "Cinetel: “658百万の収入から2026、2016年以来最高”",
+        "summary": ""
+      }
+    },
+    {
+      "id": "0aedb3c7b0ce6f2494c069ff",
+      "date": "2026-12-30T13:48:36+00:00",
+      "url": "https://www.gamberorosso.it/notizie/senza-categoria/a-pescara-ce-un-ristorante-coreano-che-cucina-con-il-maiale-nero-abruzzese",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Marito abruzzese e moglie coreana aprono a Pescara il primo ristorante coreano della regione",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "韓国の夫と妻がペスカラで初の韓国レストランをオープン",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3fa623ba63b56896d0f62aa9",
+      "date": "2026-12-30T11:46:38+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/storie/panko-pangrattato-giapponese-storia-invenzione-militare",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Il pangrattato giapponese che rende le fritture croccanti grazie a un’invenzione militare",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "日本のパンフレットは、軍事発明によってフレーズをクロックする。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "d5e8337a6efa1199ece8c67d",
+      "date": "2026-12-30T11:16:23+00:00",
+      "url": "https://cinecittanews.it/luci-nella-notte-mustang-nella-rassegna-di-cinema-in-carcere",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Luci nella Notte, ‘Mustang’ nella rassegna di cinema in carcere",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "『夜の光』『ムスタング』映画館で監獄",
+        "summary": ""
+      }
+    },
+    {
+      "id": "f771324479c37faed602e112",
+      "date": "2026-12-30T10:00:00+00:00",
+      "url": "https://www.istat.it/tavole-di-dati/conti-economici-delle-imprese-stima-anticipata-delle-imprese-con-dipendenti-anno-2025",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Conti economici delle imprese: stima anticipata delle imprese con dipendenti – Anno 2025",
+        "summary": ""
+      },
+      "tags": [
+        "lavoro"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "企業経済会計:従業員を有する企業の予測 - 2025年",
+        "summary": ""
+      }
+    },
+    {
+      "id": "8c695b7402fe66a2398cb067",
+      "date": "2026-12-30T09:46:12+00:00",
+      "url": "https://www.gamberorosso.it/notizie/ristoranti/caccia-ca-bugge-trattoria-campo-ligure",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Nell’entroterra ligure c’è una trattoria dove i primi costano al massimo 12 euro e i secondi 14",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "トレクトリアの内部には、最初は最大12ユーロで、2番目は14ユーロです。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "a65d2e52361b5340c3e59b62",
+      "date": "2026-12-30T09:00:00+00:00",
+      "url": "https://www.istat.it/comunicato-stampa/fiducia-dei-consumatori-e-delle-imprese-dicembre-2026",
+      "source": "Istat",
+      "category": "life",
+      "it": {
+        "title": "Fiducia dei consumatori e delle imprese – Dicembre 2026",
+        "summary": ""
+      },
+      "tags": [
+        "lavoro"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "消費者と企業の信頼 - 2026年12月",
+        "summary": ""
+      }
+    },
+    {
       "id": "47bd62eb0d9376bf85c3c9d2",
       "date": "2026-12-30T06:00:00+00:00",
       "url": "https://www.rainews.it/maratona/2026/12/ucraina-guerra-maratona-oggi-tregua-capodanno-scambio-prigionieri-governo-italiano-vara-aiuti-militari-a-kiev-salvini-assente-82519548-3915-4038-930c-f4fc9add9a9c.html",
