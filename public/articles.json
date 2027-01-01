@@ -1,6 +1,542 @@
 {
   "articles": [
     {
+      "id": "49c3e8203a7ca1a639205c6a",
+      "date": "2027-01-01T06:30:00+00:00",
+      "url": "https://www.vogue.it/article/film-al-cinema",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Film al cinema a Gennaio 2027: tutti i titoli più attesi e le date",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "2027年1月の映画:最も期待されるタイトルと日付",
+        "summary": ""
+      }
+    },
+    {
+      "id": "f7561faaf79242d6951f852f",
+      "date": "2027-01-01T06:00:00+00:00",
+      "url": "https://www.vogue.it/article/nuovi-film-netflix-da-vedere",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "9 nuovi film Netflix da vedere a Gennaio 2027",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "2027年1月に見る9つの新しいNetflix映画",
+        "summary": ""
+      }
+    },
+    {
+      "id": "73460ec73513004fb5f26aaa",
+      "date": "2027-01-01T05:39:00+00:00",
+      "url": "https://www.rainews.it/video/2027/01/laser-e-fuochi-dartificio-al-colosseo-per-salutare-il-2027-3929c130-1423-4a20-9b42-92b7c422ae17.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Laser e fuochi d’artificio al Colosseo per salutare il 2027",
+        "summary": ""
+      },
+      "tags": [
+        "Roma",
+        "ローマ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "2027年 コロセオで火とレーザーを発射",
+        "summary": ""
+      }
+    },
+    {
+      "id": "0b14c18411307e27ac334f75",
+      "date": "2027-01-01T05:30:00+00:00",
+      "url": "https://www.vogue.it/moda/article/open-day-scuole-di-moda-italia-date",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Tutti gli open day delle scuole di moda da conoscere se volete lavorare nel settore",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "すべてのオープンデーのファッションスクールは、あなたが業界で働きたいかどうかを知る",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5b58fc599851f84f9e5efd4c",
+      "date": "2027-01-01T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/neuroarchitettura-come-avere-una-casa-che-ci-fa-stare-bene",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Neuroarchitettura: come avere una casa che ci fa stare bene",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "神経建築:私たちを元気にする家を持つ方法",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5c9e0a86d6cdd76db19af6d2",
+      "date": "2027-01-01T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/swahili-fashion-week-2026-il-racconto-dell-evento",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Swahili Fashion Week 2026: a Dar es Salaam, la moda africana ha tutte le “porte aperte”",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "スワヒリファッション週間2026:ダル・エス・サラムでは、アフリカのファッションはすべて「オープンドア」を持っています。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "8d14d8428b0f4950ead94b06",
+      "date": "2027-01-01T05:00:00+00:00",
+      "url": "https://www.repubblica.it/cultura/2027/01/01/news/mostre_arte_2027_cosa_vedere_in_italia_in_europa-425838336",
+      "source": "la Repubblica",
+      "category": "art",
+      "it": {
+        "title": "Da Velázquez a Miró, le grandi mostre da non perdere in Italia e in Europa nel 2027",
+        "summary": "Le grandi dell’arte contemporanea, da Cindy Sherman a Louise Bourgeois.",
+        "detail": "Le grandi dell’arte contemporanea, da Cindy Sherman a Louise Bourgeois. I maestri del passato e le icone del Novecento. Ecco tutti gli appuntamenti da non mancare con la grande arte nel nostro Paese e all’estero"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ヴェラツケスからミロまで、2027年にイタリアとヨーロッパで見逃せない大きな展示会",
+        "summary": "シンディ・シャーマン(Cindy Sherman)からルイーズ・ブルジョイス(Louise Bourgeois)まで",
+        "detail": "現代芸術の偉大な人々、シンディ・シャーマンからルイーズ・ブルジョイズまで、過去のマスターと90年代のアイコン。"
+      }
+    },
+    {
+      "id": "bb8140c37ccb685e0b3ebc9a",
+      "date": "2027-01-01T04:13:00+00:00",
+      "url": "https://www.rainews.it/articoli/2027/01/vasco-rossi-saluta-il-2026-sopravvissuto-l8-gennaio-prima-folata-di-musica-7b3248a2-b815-49ec-a42f-277cc8e99291.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Vasco Rossi saluta il 2026 \"sopravvissuto\": l'8 gennaio prima folata di musica",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ヴァスコ・ロシーが2026年「生き残った」を祝福:音楽のファーストフラット1月8日",
+        "summary": ""
+      }
+    },
+    {
+      "id": "728b1caa4b7a912820c63cf5",
+      "date": "2027-01-01T03:50:00+00:00",
+      "url": "https://www.rainews.it/maratona/2026/12/zelensky-ucraina-leonessa-ferita-ma-continua-a-combattere-e-ce-la-fara-19e23660-177f-4726-b74e-57878589d942.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Zelensky: \"Ucraina leonessa ferita, ma continua a combattere e ce la farà\"",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ゼレンスキー「ウクライナは負傷したが、戦いを続けている」",
+        "summary": ""
+      }
+    },
+    {
+      "id": "753246908562604ae55b27cd",
+      "date": "2027-01-01T01:51:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/a-kharkiv-e-stata-violata-la-tregua-un-bambino-e-morto-per-droni-russi-due-i-feriti-e95ef717-ab91-46f3-9a6e-a71b764f4307.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "A Kharkiv è stata violata la tregua: un bambino è morto per droni russi, due i feriti",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ロシアのドローンで1人の子供が死亡、2人が負傷",
+        "summary": ""
+      }
+    },
+    {
+      "id": "8a84f20ee2e7eec6fd75dc7d",
+      "date": "2027-01-01T01:48:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/putin-alla-russia-insieme-vinceremo-rilanciata-la-retorica-bellicista-caf1c5c2-8a2e-4058-a2ba-e59b89cdd57b.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Messaggio di fine anno, Putin alla Russia: \"Insieme vinceremo\"",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "プーチン大統領、ロシアへの「共に勝つ」メッセージ",
+        "summary": ""
+      }
+    },
+    {
+      "id": "23d1c2078179a0dcf2c544d6",
+      "date": "2027-01-01T00:05:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2027/01/01/news/disturbi_alimentari_bambini_intervista_dottoressa_valeria_zanna_ospedale_pediatrico_bambino_gesu-425832593",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Disturbi alimentari, l’insoddisfazione corporea comincia già a otto anni",
+        "summary": "Aumentano le diagnosi di anoressia e bulimia in una fascia d’età sempre più giovane.",
+        "detail": "Aumentano le diagnosi di anoressia e bulimia in una fascia d’età sempre più giovane. Tra smartphone, modelli estetici irrealistici, insicurezza, solitudine e aspettative crescenti, l’infanzia sta cambiando. Ne abbiamo parlato con la dottoressa Valeria Zanna, responsabile..."
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "食事障害、体の不快感は8歳から始まります。",
+        "summary": "アノレシアとブリミアの診断は、年齢層が若くなりつつあります。",
+        "detail": "アノレシアとブルミアの診断はますます若い年齢層で増えています. スマートフォン、不現実的な美学モデル、不確実性、孤独、および期待の増加の中で、子供時代は変化しています。"
+      }
+    },
+    {
+      "id": "672174bbd3768a0e913da43b",
+      "date": "2027-01-01T00:01:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/2027/01/01/news/previsioni_meteo_capodanno_vento_neve-425838897",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Previsioni meteo: Capodanno ventoso, nel weekend arriva il freddo con neve a bassa quota",
+        "summary": "Ecco che tempo farà nei primi giorni del 2027"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "天気予報:新年は風が吹き、週末には雪が降る。",
+        "summary": "これが2027年の初めに起こる。"
+      }
+    },
+    {
+      "id": "2967db884ffaa394eac6ce67",
+      "date": "2026-12-31T22:00:00+00:00",
+      "url": "https://www.artribune.com/arti-performative/musica/2026/12/festival-musicali-concerti-2027-italia",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Festival musicali e concerti più attesi in Italia nel 2027. Guida a quelli da non perdere",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "イタリアで最も期待される音楽フェスティバルやコンサートは2027年です。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "df042e5d8364d042739c025f",
+      "date": "2026-12-31T21:33:37+01:00",
+      "url": "https://www.repubblica.it/politica/2026/12/31/news/mattarella_discorso_fine_anno_2026_cos_ha_detto_umanita_cannoniere_giovani_odio_intelligenza_artificiale-425838866",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Mattarella, discorso nel nome dell’umanità: “No alle cannoniere”. Ai giovani: paura diventi coraggio",
+        "summary": "Il presidente si rivolge per la dodicesima volta agli italiani.",
+        "detail": "Il presidente si rivolge per la dodicesima volta agli italiani. Sulle guerre e la prepotenza delle armi, il riferimento implicito a Cuba e Kiev. Non cita le prossime elezioni, ma dice “no all’odio politico”. E avverte sui rischi dell’intelligenza artificiale"
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "マタレラは、人類の名におけるスピーチで、「カノニヤーにノー」と語り、若者には「恐怖は勇気になる。",
+        "summary": "イタリアの大統領は12回目。",
+        "detail": "イタリアの大統領は12回、戦争や武器の強さについて、キューバとキエフへの暗示的な参照を行い、次の選挙を引用しないが、「政治的憎悪にノー」と言う。"
+      }
+    },
+    {
+      "id": "1ab9ff2904a38bd1d9967948",
+      "date": "2026-12-31T20:04:00+00:00",
+      "url": "https://www.rainews.it/video/2026/12/mattarella-discorso-integrale-fine-anno-2026-71b5a136-8ee7-4962-b6e0-2e3ba73df36e.html",
+      "source": "RaiNews",
+      "category": "tech",
+      "it": {
+        "title": "Mattarella, il discorso integrale di fine anno",
+        "summary": ""
+      },
+      "tags": [
+        "Sergio Mattarella",
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "マタレラ、年末総演説",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3ebe74a61723b42eb23ee802",
+      "date": "2026-12-31T20:30:00+01:00",
+      "url": "https://www.repubblica.it/politica/2026/12/31/news/testo_discorso_mattarella_presidente-425838858",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Il discorso di fine anno 2026 di Mattarella: ecco il testo integrale",
+        "summary": "Dal ricordo delle vittime di Crans all’allarme sull'intelligenza artificiale e sulle nuove logiche di dominio: il Presidente traccia i pilastri del 2027, chiedendo ai giovani di…",
+        "detail": "Dal ricordo delle vittime di Crans all’allarme sull'intelligenza artificiale e sulle nuove logiche di dominio: il Presidente traccia i pilastri del 2027, chiedendo ai giovani di riprendersi il futuro e all’Italia di opporre la solidarietà all’odio"
+      },
+      "tags": [
+        "intelligenza artificiale"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "マタレラの2026年末演説:これが全文です。",
+        "summary": "クランスの犠牲者の思い出から、人工知能の警告や新しい支配論理に至るまで、大統領は2027年の柱を追跡し、若者たちに対し...",
+        "detail": "クランスの犠牲者の思い出から、人工知能と新しい支配論理の警告まで:大統領は2027年の柱を追跡し、若者たちに未来を取り戻すよう呼びかけ、イタリアは憎悪に対する連帯に反対するよう求める。"
+      }
+    },
+    {
+      "id": "766ec6f076576b64b970fe90",
+      "date": "2026-12-31T20:20:41+01:00",
+      "url": "https://milano.repubblica.it/cronaca/2026/12/31/news/crans_david_vocat_comandante_vigili_fuoco_intervista-425838695",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Crans, il comandante dei vigili del fuoco: “Dopo la strage lascio questo lavoro, troppo dolore”",
+        "summary": "David Vocat è uno dei volti simbolo della strage al Constellation: “Tante cose mi fanno male, non voglio più vedere la morte ma la vita.",
+        "detail": "David Vocat è uno dei volti simbolo della strage al Constellation: “Tante cose mi fanno male, non voglio più vedere la morte ma la vita. Ho incontrato i familiari e i feriti, mi hanno ringraziato”"
+      },
+      "tags": [
+        "lavoro"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "消防団の指揮官であるクランス氏は「ストレージ後、私はこの仕事をやめ、痛みすぎる」と述べた。",
+        "summary": "デイヴィッド・ヴォカット(David Vocat)は「多くのことが私を傷つけ、私はもはや死ではなく人生を見たい。"
+      }
+    },
+    {
+      "id": "1a6d9440e4a86f183d01792e",
+      "date": "2026-12-31T19:46:41+01:00",
+      "url": "https://bologna.repubblica.it/cronaca/2026/12/31/news/rave_party_ex_caserma_stamoto_bologna_sgombero_polizia-425837776",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Rave all’ex Stamoto a Bologna, sgombero con ruspe e idranti. Scontri, bombe carta, 27 agenti feriti",
+        "summary": "Scontri durissimi tra i partecipanti e le forze dell’ordine sino al tardo pomeriggio.",
+        "detail": "Scontri durissimi tra i partecipanti e le forze dell’ordine sino al tardo pomeriggio. Duecento identificati. Lepore: “Ferma condanna”. Piantedosi: “I responsabili risponderanno della loro protervia e dei loro reati”"
+      },
+      "tags": [
+        "Bologna",
+        "ボローニャ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "バルセロナの元スタモトを襲い、クジラと水槽で爆発、紙爆弾、27人のエージェントが負傷",
+        "summary": "参加者と警備員との対決は、午後遅くまで続きます。",
+        "detail": "主人公は、この時点で何百人もの人々を殺し、何千人もの人を殺したが、その時点では何百人の人々が殺され、何百人が殺された。"
+      }
+    },
+    {
+      "id": "eca8681bab20f8e377afa89f",
+      "date": "2026-12-31T18:00:00+00:00",
+      "url": "https://www.artribune.com/attualita/2026/12/ricordo-rip-2026",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Da Corrado Augias a Giancarlo Politi: la lunga lista delle perdite nella cultura italiana del 2026",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "コラド・アギアスからジャンカルロ・ポリ:2026年のイタリア文化における損失の長いリスト",
+        "summary": ""
+      }
+    },
+    {
+      "id": "4ede9cf3037be29ff259ec53",
+      "date": "2026-12-31T17:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/2026/12/arte-anni-ottanta-lucca",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Gli Anni Ottanta sono protagonisti di una mostra che dialoga con le strade di Lucca",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "80年代は、ルカの通りと対話する展覧会の主人公です。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "284706a81b4bec88ed90d231",
+      "date": "2026-12-31T16:00:00+00:00",
+      "url": "https://www.artribune.com/arti-performative/cinema/2026/12/migliori-serie-tv-2026-best-of",
+      "source": "Artribune",
+      "category": "cinema",
+      "it": {
+        "title": "Le migliori serie tv che abbiamo visto nel 2026 (e voi?)",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "2026年に観た最高のテレビシリーズ(そしてあなた?)",
+        "summary": ""
+      }
+    },
+    {
+      "id": "46164d36d03cd9bf8a240c75",
+      "date": "2026-12-31T15:00:00+00:00",
+      "url": "https://www.artribune.com/editoria/2026/12/poesia-best-of-2026",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Il meglio accaduto nel 2026 nel mondo della poesia secondo Artribune",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "詩の世界で2026年に起こった最悪の出来事 Artribuneによると",
+        "summary": ""
+      }
+    },
+    {
+      "id": "c4efe4d1409c058a441bec23",
+      "date": "2026-12-31T13:29:11+00:00",
+      "url": "https://www.gamberorosso.it/notizie/ristoranti/trattoria-elfo-capracotta-molise-tagliolini-tartufo",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "In Molise c’è una trattoria a 1.421 metri di quota nelle cantine di un palazzo del Settecento",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "モリゼには、17世紀の宮殿の洞窟に1421メートルの長さのトレクトリアがあります。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "07bb639a9da51c5fcb139e03",
+      "date": "2026-12-31T13:22:33+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/storie/schuttelbrot-pane-alto-adige-storia-conservazione",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Il pane dell’Alto Adige che un tempo si faceva due volte l’anno e si conserva per 18 mesi",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "かつて1年に2回作られ、18ヶ月間保存されているハート・アディゲのパン。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "9adc67b981f811b909494539",
+      "date": "2026-12-31T13:20:24+00:00",
+      "url": "https://www.gamberorosso.it/notizie/vino/degustazioni/spumanti-italiani-insoliti-brindisi-2027",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "6 bollicine italiane fuori dai soliti circuiti da bere durante le feste (da 8 a 25 euro)",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "フェスティバルで飲む6つのイタリアのチョコレート(8〜25ユーロ)",
+        "summary": ""
+      }
+    },
+    {
+      "id": "50d6584b3eda995bdf3210e2",
+      "date": "2026-12-31T11:55:08+00:00",
+      "url": "https://cinecittanews.it/un-inizio-2027-in-salsa-thriller-con-leo-laurie-e-zeta-jones",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Un inizio 2027 in salsa thriller con Leo, Laurie e Zeta-Jones",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "2027年 ソルサ・トリラー『レオ、ローリー、ゼタジョーンズ』",
+        "summary": ""
+      }
+    },
+    {
+      "id": "2b0c1d1783f7e262efd67a13",
+      "date": "2026-12-31T11:53:45+00:00",
+      "url": "https://www.gamberorosso.it/notizie/vino/tre-bicchieri/amaro-italiano-mercato-cocktail-bolognafiere-amaro-show",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "BolognaFiere compra la Fiera dell’Amaro e scommette sulla crescita internazionale del settore",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "BolognaFiereがアマロ博覧会を買収し、業界の国際成長に賭ける",
+        "summary": ""
+      }
+    },
+    {
+      "id": "c79edcd08b653cff86d231a2",
+      "date": "2026-12-31T10:22:26+00:00",
+      "url": "https://cinecittanews.it/cinema-2027-ritorni-scommesse-e-nuove-frontiere",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Cinema 2027: ritorni, scommesse e nuove frontiere",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "映画2027:復帰、賭け、新たな国境",
+        "summary": ""
+      }
+    },
+    {
+      "id": "d52b50618ce6328eb06c58a7",
+      "date": "2026-12-31T09:41:57+00:00",
+      "url": "https://cinecittanews.it/capodanno-in-sala-tra-lupi-mannari-uccelli-arrabbiati-e-rocky",
+      "source": "Cinecittà News",
+      "category": "cinema",
+      "it": {
+        "title": "Capodanno in sala tra lupi mannari, uccelli arrabbiati e Rocky",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "新年はマナリウルク、怒った鳥とロッキーの間のホールで",
+        "summary": ""
+      }
+    },
+    {
       "id": "45ca07ea516c15997ea18015",
       "date": "2026-12-31T06:00:00+00:00",
       "url": "https://www.vogue.it/article/come-sta-cambiando-nostro-modo-di-vedere-il-mondo-mike-thompson-intervista-artificial",
