@@ -1,6 +1,543 @@
 {
   "articles": [
     {
+      "id": "9d6286eecce9437db0fb5410",
+      "date": "2027-01-02T05:49:17+00:00",
+      "url": "https://www.gamberorosso.it/notizie/ristoranti/futura-osteria-monteriggioni-via-francigena",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "In Toscana c’è un’osteria di 25 posti gestita da due soci dove si mangia con 25 euro",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "トスカナには2人のパートナーが運営する25席の宿泊施設があり、25ユーロで食事をしています。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "a9df09646b6b11936c54f836",
+      "date": "2027-01-02T05:37:00+00:00",
+      "url": "https://www.rainews.it/articoli/2027/01/attacco-alliran-teheran-risponde-su-tel-aviv-cosa-sta-succedendo-la-nuova-offensiva-392f96ce-a60d-4ed7-a887-49e735065587.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Attacco all'Iran, Teheran risponde su Tel Aviv: cosa sta succedendo",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "イランへの攻撃、テヘランはテルアビブに答える:何が起こっているのか",
+        "summary": ""
+      }
+    },
+    {
+      "id": "f40c53d29001ec6c31d71e13",
+      "date": "2027-01-02T05:34:00+00:00",
+      "url": "https://www.rainews.it/video/2027/01/timelapse-sullo-spazio-aereo-delliran-lo-svuotamento-dopo-la-ripresa-degli-attacchi-usa-video-64a76c59-00b0-4775-8600-479bb82d36a5.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Timelapse sullo spazio aereo dell'Iran: lo svuotamento dopo la ripresa degli attacchi Usa",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "イラン空域のタイムラップ:米国の攻撃が再開した後の爆発",
+        "summary": ""
+      }
+    },
+    {
+      "id": "084e19f91518d6068c685c4a",
+      "date": "2027-01-02T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/diastema-perche-non-ho-mai-voluto-chiudere-lo-spazio-tra-i-due-incisivi-centrali-superiori",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Diastema: perché non ho mai voluto chiudere lo spazio tra i due incisivi centrali superiori",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "タイトル(英名):Why I Never Wanted to Close the Space Between The Two Higher Central Incisives",
+        "summary": ""
+      }
+    },
+    {
+      "id": "a5ab6a3555658550e3d234c5",
+      "date": "2027-01-02T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/dry-january-smettere-di-bere-alcol-benefici-mese-gennaio",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Dry January, benefici di un mese di astinenza dall'alcol",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "乾燥した1月、1ヶ月のアルコール中止の利点",
+        "summary": ""
+      }
+    },
+    {
+      "id": "b536f55d656a4d8fd16ddc3b",
+      "date": "2027-01-02T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/julianne-moore-the-debut-intervista",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Julianne Moore in The Debut, la sua Mona (da Oscar) raccontata a Vogue Italia: «Io come lei, so cosa significa sentirsi invisibili»",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ジュリアン・ムーア(Julianne Moore)は『The Debut』で、彼女のモナ(オスカー)がVogue Italiaに語った「私はあなたと同じように、見えないと感じる意味を知っています。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "d5f0a60e48509d9bb03bd34c",
+      "date": "2027-01-02T05:30:00+00:00",
+      "url": "https://www.vogue.it/article/intervista-cindy-crawford-prima-ambassador-omega",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Il legame di Cindy Crawford e Omega dura da più di trent'anni, ma lei non è mai stata solo “un volto”. E ci ha raccontato il perché",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "シンディ・クラウフォードとオメガの結びつきは30年以上続いていますが、彼女は決して単なる「顔」ではありませんでした。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "74e875d92c9ce70cef4422f3",
+      "date": "2027-01-02T05:16:00+00:00",
+      "url": "https://www.rainews.it/video/2027/01/raid-aereo-israeliano-su-sito-militare-nelliran-occidentale-il-momento-della-deflagrazione-le-immagini-satellitari-86f0bd14-3e7c-4724-a36d-399ddd9d6b71.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Raid aereo israeliano su sito militare nell'Iran occidentale: il momento della deflagrazione",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "イスラエルの空爆、イラン西部の軍事拠点:デフラグレーションの時刻",
+        "summary": ""
+      }
+    },
+    {
+      "id": "a5795a2d103b582e926c9174",
+      "date": "2027-01-02T05:14:02+00:00",
+      "url": "https://www.rainews.it/rubriche/centralparkwest/video/2027/01/Central-Park-West-del-02012027-92edf5a8-d976-408c-a331-31456070ef23.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "Central Park West del 02/01/2027",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "セントラル・パーク・ウエスト 02/01/2027",
+        "summary": ""
+      }
+    },
+    {
+      "id": "2549799d514403f81eae4bf2",
+      "date": "2027-01-02T05:06:00+00:00",
+      "url": "https://www.rainews.it/video/2027/01/listante-dellesplosione-di-missili-iraniani-intercettati-sopra-israele-il-cielo-di-illumina-a-giorno-cc4e1c44-96df-4b1a-bbaa-a44f365f9c53.html",
+      "source": "RaiNews",
+      "category": "news",
+      "it": {
+        "title": "L'istante dell'esplosione di missili iraniani intercettati sopra Israele",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "イスラエルへのミサイル爆発の瞬間",
+        "summary": ""
+      }
+    },
+    {
+      "id": "88c1b5d3dd14716ac5d23ac9",
+      "date": "2027-01-02T01:05:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/dossier/avro-cura-di-te/2027/01/02/news/la_dieta_mediterranea_patrimonio_unesco_su_quelle_vegane_al_bambino_gesu_siamo_ancora_prudenti-425840021",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "“La dieta mediterranea patrimonio UNESCO, su quelle vegane al Bambino Gesù siamo ancora prudenti”",
+        "summary": "La dottoressa Livia Gargiullo e i cibi nell’infanzia e nell’adolescenza: “Nessun divieto, ci confrontiamo con tutte le famiglie.",
+        "detail": "La dottoressa Livia Gargiullo e i cibi nell’infanzia e nell’adolescenza: “Nessun divieto, ci confrontiamo con tutte le famiglie. E non dobbiamo convincere nessuno. Però alcune cose vanno dette...”"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "「地中海のダイエットはユネスコ遺産であり、ベビー・イエスのためのベガンについて私たちはまだ慎重です」",
+        "summary": "レヴィア・ガルジュール博士と幼児期と青少年期の食事: 「禁じられず、我々はすべての家族に直面しています。",
+        "detail": "幼児期と青春期のレヴィア・ガルジュール博士は、「禁じられず、家族全員に直面し、誰かを説得する必要はない。"
+      }
+    },
+    {
+      "id": "fbf3bf0d4e905983794d46e0",
+      "date": "2027-01-02T01:00:00+01:00",
+      "url": "https://www.repubblica.it/spettacoli/musica/2027/01/02/news/cristina_dona_l_arte_di_scomparire_album_tour-425839891",
+      "source": "la Repubblica",
+      "category": "cinema",
+      "it": {
+        "title": "Cristina Donà: una luce bellissima",
+        "summary": "Il nuovo album dell’artista, “L’arte di scomparire”, celebra trent’anni di carriera con intensità e poesia"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "クリスティーナ・ドナ:美しい光",
+        "summary": "アーティストの新アルバム「消滅する芸術」は、激しさと詩で30年のキャリアを祝います。"
+      }
+    },
+    {
+      "id": "7eb4c2bffdc43c3cf6ea6074",
+      "date": "2027-01-02T01:00:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/2027/01/02/news/albania_sentenza_rimpatrio_illegittimo_migrante_riportato_in_italia-425840254",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Il rimpatrio illegale di Amed dall’Albania in Algeria. Il giudice: riportatelo in Italia",
+        "summary": "La sentenza del tribunale di Roma: non rispettati i diritti del richiedente asilo. “È una persona fragile, va ospitato in un centro ad hoc”"
+      },
+      "tags": [
+        "Roma",
+        "ローマ",
+        "diritti"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "アメドがアルバニアからアルジェリアに帰国し、裁判官は彼をイタリアに戻す。",
+        "summary": "ローマ裁判所の判決:難民申請者の権利を尊重しない. 「それは脆弱な人であり、アドホックセンターに宿泊する必要があります」"
+      }
+    },
+    {
+      "id": "b2a9aebfcba56258527d93bb",
+      "date": "2027-01-02T01:00:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/2027/01/02/news/migranti_25_morti_mare_tunisia_bambini-425840427",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "“Alcuni sono andati giù subito, altri sono rimasti schiacciati”, nuova strage di bambini in mare",
+        "summary": "Venticinque vittime al largo della Tunisia.",
+        "detail": "Venticinque vittime al largo della Tunisia. Interviene Sea Watch. Schlein: cancellare norme che impediscono i salvataggi"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "「いくつかはすぐに降りて行ったが、他の人々は破壊された」 海で新たな子供のストライキ",
+        "summary": "チュニジア沿岸で25人が死亡。",
+        "detail": "チュニジア沿岸で25人が死亡 シェイ・ウォッチ(Sea Watch)が介入:救出を妨げるルールの廃止"
+      }
+    },
+    {
+      "id": "fb007bb5eadad0bc741734aa",
+      "date": "2027-01-02T01:00:00+01:00",
+      "url": "https://www.repubblica.it/cronaca/2027/01/02/news/migranti_vittime_aumento_rotte_lampedusa_numeri_unhcr-425840434",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Migranti, vittime in aumento su tutte le rotte: “Lampedusa resta la più letale”",
+        "summary": "Nel suo report di fine anno l’Unhcr invita la comunità internazionale “a non ignorare queste tragedie”"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "移民、すべてのルートでの犠牲者の増加:「ランペドゥーサは最も致命的である」",
+        "summary": "国際連合(UNHCR)の年末報告書では、国際社会に対し「これらの悲劇を無視しない」よう呼びかけている。"
+      }
+    },
+    {
+      "id": "6d90956bc23016a97abccba7",
+      "date": "2027-01-02T01:00:00+01:00",
+      "url": "https://milano.repubblica.it/cronaca/2027/01/02/news/francesca_nota_crans_montana_racconto_capodanno_abbraccio_superstiti_pianto_insieme-425840572",
+      "source": "la Repubblica",
+      "category": "life",
+      "it": {
+        "title": "Francesca e l’abbraccio con gli altri superstiti di Crans: “Abbiamo pianto, è stato liberatorio”",
+        "summary": "La ragazza racconta il Capodanno trascorso con gli amici rimasti feriti insieme a lei nell’incendio: “Sono tornati tanti pensieri legati a quella notte.",
+        "detail": "La ragazza racconta il Capodanno trascorso con gli amici rimasti feriti insieme a lei nell’incendio: “Sono tornati tanti pensieri legati a quella notte. E tutta la tristezza per chi non c’è più”"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "フランシスカとクランズの他の生存者とのアブラッシュ:「我々は泣いた、それは解放された」",
+        "summary": "彼女は、火災で負傷した友人たちと共に過ごした新年を語り、「その夜に関連する多くの思考が戻ってきた。",
+        "detail": "女の子は、火災で彼女と共に負傷した友人たちと一緒に過ごした新年を語り、「あの夜に関連する多くの思考が戻って来た。"
+      }
+    },
+    {
+      "id": "a46a26a0cc8f66cfc92e1d01",
+      "date": "2027-01-01T22:30:00+00:00",
+      "url": "https://www.artribune.com/editoria/2027/01/10-articoli-piu-letti-artribune-2026",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "I 10 articoli più letti su Artribune nel 2026",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "2026年のアートリブンで最も読まれた10の記事",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6663449858b657359cb3b1ed",
+      "date": "2027-01-01T23:18:56+01:00",
+      "url": "https://www.repubblica.it/economia/2027/01/01/news/banche_allarme_cybersicurezza_colpite_mediolanum_e_ifis-425840219",
+      "source": "la Repubblica",
+      "category": "tech",
+      "it": {
+        "title": "Banche, allarme cybersicurezza colpite Mediolanum, Ifis e Poste",
+        "summary": "Il gruppo postale: stiamo verificando.",
+        "detail": "Il gruppo postale: stiamo verificando. Intrusioni hacker di fine anno negli altri due istituti che avvertono i clienti: sottratti i dati personali. Mediobanca Premier blocca i bonifici istantanei"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "銀行、サイバーセキュリティ警報が影響を受けたMediolanum、IFISおよびポスト",
+        "summary": "郵便局:検査中です。",
+        "detail": "郵便グループ:我々はチェックしている。年末のハッカーの侵入は、顧客に警告する他の2つの機関:個人データを削除します。"
+      }
+    },
+    {
+      "id": "dd16e599ef52ae234064a362",
+      "date": "2027-01-01T22:00:00+00:00",
+      "url": "https://www.artribune.com/turismo/2027/01/pordenone-capitale-italiana-cultura-2027-programma",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Pordenone è pronta per essere Capitale italiana della Cultura 2027. Ecco il programma",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ポルデノンは2027年のイタリア文化の首都になる準備ができています。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "e04e9451b6494b14f0036d23",
+      "date": "2027-01-01T21:38:25+00:00",
+      "url": "https://www.vogue.it/article/monica-barbaro-beauty-secrets-skincare-francese-make-up-sopracciglia",
+      "source": "Vogue Italia",
+      "category": "style",
+      "it": {
+        "title": "Monica Barbaro Beauty Secrets tra skincare francese e sopracciglia «sorelle ma non gemelle»",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "モニカ・バーバロの美しさの秘密は、フランス語のスイッチと「姉妹ではなく双子」の間で",
+        "summary": ""
+      }
+    },
+    {
+      "id": "ec078ca9f60e8f66944badf6",
+      "date": "2027-01-01T18:00:00+00:00",
+      "url": "https://www.artribune.com/arti-visive/fotografia/2027/01/mario-de-biasi-milano",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "La realtà oltre l’immagine: il grande fotografo Mario De Biasi in mostra a Milano",
+        "summary": ""
+      },
+      "tags": [
+        "Milano",
+        "ミラノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "写真を超える現実:マリオ・デ・ビアシ大手カメラマンがミラノで展示",
+        "summary": ""
+      }
+    },
+    {
+      "id": "784a05bc93c45bd5fa62382e",
+      "date": "2027-01-01T18:19:34+01:00",
+      "url": "https://www.repubblica.it/spettacoli/musica/2027/01/01/news/adriano_celentano_claudia_mori_dalla_via_gluck_alla_luna_mostra_milano-425839860",
+      "source": "la Repubblica",
+      "category": "cinema",
+      "it": {
+        "title": "Tutto cominciò nella via Gluck: Celentano compie 89 anni e trasforma la sua biografia in un evento",
+        "summary": "Una mostra immersiva tutta dedicata alla sua vita e alla sua carriera, organizzata con Claudia Mori, aprirà il 27 febbraio alla Fabbrica del vapore di Milano.",
+        "detail": "Una mostra immersiva tutta dedicata alla sua vita e alla sua carriera, organizzata con Claudia Mori, aprirà il 27 febbraio alla Fabbrica del vapore di Milano. L’ennesima trovata di un grande veterano che ha scelto, come Mina, di non comparire, riuscendo però a non scomparire"
+      },
+      "tags": [
+        "Milano",
+        "ミラノ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "グラック・ロードで始まった:セレンタノは89歳を迎え、生物学をイベントに変える",
+        "summary": "クラウディア・モリと共に、彼の人生とキャリアに捧げられた素晴らしい展示会が2月27日にミラノの蒸気工場で開かれます。",
+        "detail": "彼の生活やキャリアに捧げられた素晴らしい展示会、クラウディア・モリと共に開催され、2月27日にミラノの蒸気工場でオープンします。"
+      }
+    },
+    {
+      "id": "69d026fb5cac86742312dea8",
+      "date": "2027-01-01T17:00:00+00:00",
+      "url": "https://www.artribune.com/arti-performative/teatro-danza/2027/01/spettacolo-diari-carla-lonzi",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "I diari femministi di Carla Lonzi sono diventati uno spettacolo teatrale",
+        "summary": ""
+      },
+      "tags": [
+        "Bologna",
+        "ボローニャ"
+      ],
+      "machine": true,
+      "ja": {
+        "title": "カラ・ロンジの女性新聞が劇場公演となった。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "31fd788b7a4fe34744d7a8a5",
+      "date": "2027-01-01T16:00:00+00:00",
+      "url": "https://www.artribune.com/progettazione/2027/01/giorgio-caporale-modelli-architettonici-tattili-museo-varese",
+      "source": "Artribune",
+      "category": "art",
+      "it": {
+        "title": "Nel laboratorio dell’artigiano che crea modelli architettonici tattili in legno come nel Rinascimento",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "木製の建築モデルを作る芸術家の実験室では、復興のような",
+        "summary": ""
+      }
+    },
+    {
+      "id": "0d1148e43a2019e47a78279f",
+      "date": "2027-01-01T16:58:23+01:00",
+      "url": "https://www.repubblica.it/spettacoli/rubriche/multischermo/2027/01/01/news/capodanno_tv_rai_mediaset-425839867",
+      "source": "la Repubblica",
+      "category": "cinema",
+      "it": {
+        "title": "Il capodanno in tv: solito copione per il brindisi collettivo",
+        "summary": "Gli show per salutare l’arrivo del 2027 non hanno regalato particolari sorprese"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "テレビの新年:通常、コレクティブドリンクのコピー",
+        "summary": "2027年の到着を歓迎するショーは、特別なサプライズを与えなかった。"
+      }
+    },
+    {
+      "id": "755f627d416901b914da1715",
+      "date": "2027-01-01T14:48:21+00:00",
+      "url": "https://www.gamberorosso.it/notizie/ristoranti/dove-mangiare-trieste-30-euro-trattorie-buffet",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "Dove mangiare bene a Trieste con 30 euro: 8 indirizzi tra buffet storici e trattorie",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "トリエストで30ユーロで食べる場所:歴史的なバフェットとトラクトリアの間の8つのアドレス",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3b0699e57981cac839a3549f",
+      "date": "2027-01-01T14:45:24+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/storie/black-bun-dolce-capodanno-scozia-tradizione",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "In Scozia a Capodanno si regala una torta nera per non soffrire mai la fame",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "スコットランドでは、決して飢えに苦しむことなく黒いケーキを贈る。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "4a8f6ce0bb24d2f9bea8a2dd",
+      "date": "2027-01-01T15:00:00+01:00",
+      "url": "https://www.repubblica.it/spettacoli/tv-radio/2027/01/01/news/stasera_in_tv_film_programmi_serie_di_oggi_venerdi_1_gennaio-425837485",
+      "source": "la Repubblica",
+      "category": "cinema",
+      "it": {
+        "title": "Stasera in TV: film, programmi e serie di oggi venerdì 1 gennaio",
+        "summary": "Le serie e i film in tv in prima e seconda serata.",
+        "detail": "Le serie e i film in tv in prima e seconda serata. La guida tv completa di Rai, Mediaset"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "今夜のテレビ:映画、番組と今日のシリーズ 1月1日金曜日",
+        "summary": "テレビシリーズと映画は、夜の1番目と2番目。",
+        "detail": "テレビのシリーズと映画は、最初と2日の夜に。"
+      }
+    },
+    {
+      "id": "c40d862347007a0c1f05546b",
+      "date": "2027-01-01T13:11:10+00:00",
+      "url": "https://www.gamberorosso.it/notizie/rubriche/storie/biscotti-san-lorenzello-barbieri-storia-doppia-cottura",
+      "source": "Gambero Rosso",
+      "category": "travel",
+      "it": {
+        "title": "I biscotti campani che si bollono prima di infornarli e che una famiglia produce dal 1886",
+        "summary": ""
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ケーキを調理する前に、家族が1886年から生産しているクッキー。",
+        "summary": ""
+      }
+    },
+    {
+      "id": "fd0b4c0f5d1a84ccd7e6781d",
+      "date": "2027-01-01T12:46:12+01:00",
+      "url": "https://www.repubblica.it/spettacoli/musica/2027/01/01/news/louie_perez_morto_los_lobos_la_bamba-425839242",
+      "source": "la Repubblica",
+      "category": "cinema",
+      "it": {
+        "title": "Louie Pérez, morto il cantante che con i Los Lobos trasformò “La bamba” in una hit planetaria",
+        "summary": "Il cantautore e musicista aveva 73 anni.",
+        "detail": "Il cantautore e musicista aveva 73 anni. La nascita della band, il successo con la reinterpretazione del brano di Ritchie Valens, le collaborazioni di prestigio"
+      },
+      "tags": [],
+      "machine": true,
+      "ja": {
+        "title": "ルイ・ペレス(Louie Pérez)は、ロス・ロボスの歌手で「ラ・バンバ」を惑星のヒットに変えた。",
+        "summary": "歌手とミュージシャンは73歳。",
+        "detail": "歌手とミュージシャンは73歳でした バンドの誕生、リッチー・ヴァレンズの曲の再解釈との成功、有名な協力"
+      }
+    },
+    {
       "id": "49c3e8203a7ca1a639205c6a",
       "date": "2027-01-01T06:30:00+00:00",
       "url": "https://www.vogue.it/article/film-al-cinema",
